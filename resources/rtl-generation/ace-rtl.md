@@ -69,7 +69,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [NVlabs/ACE-RTL](https://github.com/NVlabs/ACE-RTL) | 50 | 2026-09-20T16:55:46Z | 2026-11-22T21:38:14Z | Snapshot / 快照 |
+| [NVlabs/ACE-RTL](https://github.com/NVlabs/ACE-RTL) | 51 | 2026-09-20T16:55:46Z | 2026-11-29T22:35:32Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

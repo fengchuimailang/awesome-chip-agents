@@ -23,55 +23,55 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[ScaleBench](../../resources/rtl-generation/scalebench.md)**<br>提供 200 项规格到 RTL 任务及形式等价评测材料。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [形式验证](../../resources/tags/formal.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [hkust-zhiyao/CorrectRTL](https://github.com/hkust-zhiyao/CorrectRTL) | 5 | 2026-10-20<br>采集 2026-11-22 |
+| **[ScaleBench](../../resources/rtl-generation/scalebench.md)**<br>提供 200 项规格到 RTL 任务及形式等价评测材料。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [形式验证](../../resources/tags/formal.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [hkust-zhiyao/CorrectRTL](https://github.com/hkust-zhiyao/CorrectRTL) | 6 | 2026-10-20<br>采集 2026-11-29 |
 
 ### 2026-09
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[GRADE-RTL](../../resources/rtl-generation/grade-rtl.md)**<br>评测生成 RTL 的代码和配套材料，覆盖功能等价、模块完整性和 QoR，而不只是编译。 | [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.25335) · [引用: 1 · OpenAlex](https://openalex.org/W7214100608)<br>采集 2026-11-24 | [hsc-research/GRADE-RTL](https://github.com/hsc-research/GRADE-RTL) | 0 | 2026-10-12<br>采集 2026-11-22 |
+| **[GRADE-RTL](../../resources/rtl-generation/grade-rtl.md)**<br>评测生成 RTL 的代码和配套材料，覆盖功能等价、模块完整性和 QoR，而不只是编译。 | [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.25335) · [引用: 1 · OpenAlex](https://openalex.org/W7214100608)<br>采集 2026-11-24 | [hsc-research/GRADE-RTL](https://github.com/hsc-research/GRADE-RTL) | 0 | 2026-11-29<br>采集 2026-11-29 |
 
 ### 2026-06
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[RTL-BenchLS](../../resources/rtl-generation/rtl-benchls.md)**<br>提供一万多个经过形式验证的 Verilog 设计，用于往返推理、掩码内容推理和仓库问题修复，并提供数据和评测代码。 | [RTL](../../resources/tags/rtl.md) · [形式验证](../../resources/tags/formal.md) · [数据集](../../resources/tags/dataset.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2606.08976) · [引用: 5 · OpenAlex](https://openalex.org/W7164053248)<br>采集 2026-11-24 | [hkust-zhiyao/RTL-BenchLS](https://github.com/hkust-zhiyao/RTL-BenchLS) | 6 | 2026-06-08<br>采集 2026-11-22 |
+| **[RTL-BenchLS](../../resources/rtl-generation/rtl-benchls.md)**<br>提供一万多个经过形式验证的 Verilog 设计，用于往返推理、掩码内容推理和仓库问题修复，并提供数据和评测代码。 | [RTL](../../resources/tags/rtl.md) · [形式验证](../../resources/tags/formal.md) · [数据集](../../resources/tags/dataset.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2606.08976) · [引用: 5 · OpenAlex](https://openalex.org/W7164053248)<br>采集 2026-11-24 | [hkust-zhiyao/RTL-BenchLS](https://github.com/hkust-zhiyao/RTL-BenchLS) | 6 | 2026-06-08<br>采集 2026-11-29 |
 
 ### 2026-01
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[ChipBench](../../resources/rtl-generation/chipbench.md)**<br>面向较真实的层次化硬件模块，评测 Verilog 生成、调试和参考模型生成。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [调试](../../resources/tags/debugging.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2601.21448) · [引用: 18 · OpenAlex](https://openalex.org/W7126243518)<br>采集 2026-11-24 | [zhongkaiyu/ChipBench](https://github.com/zhongkaiyu/ChipBench) | 53 | 2026-11-22<br>采集 2026-11-22 |
+| **[ChipBench](../../resources/rtl-generation/chipbench.md)**<br>面向较真实的层次化硬件模块，评测 Verilog 生成、调试和参考模型生成。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [调试](../../resources/tags/debugging.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2601.21448) · [引用: 18 · OpenAlex](https://openalex.org/W7126243518)<br>采集 2026-11-24 | [zhongkaiyu/ChipBench](https://github.com/zhongkaiyu/ChipBench) | 54 | 2026-11-23<br>采集 2026-11-29 |
 
 ### 2026 · 月份待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[SynthAgentic-Eval](../../resources/rtl-generation/synthagentic-eval.md)**<br>记录 32 个模型在 202 项 Verilog 任务上的综合感知评测结果。 | [RTL](../../resources/tags/rtl.md) · [评测](../../resources/tags/evaluation.md) · [数据集](../../resources/tags/dataset.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>基准 / 数据集 | — | [owenfucell/SynthAgentic](https://github.com/owenfucell/SynthAgentic) | 0 | 2026-05-10<br>采集 2026-11-22 |
-| **[RTL-BenchMT](../../resources/rtl-generation/rtl-benchmt.md)**<br>面向 Agent 辅助 RTL 基准维护的公开数据集和评测代码。 | [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md)<br>基准 / 数据集 | — | [hkust-zhiyao/RTL-BenchMT](https://github.com/hkust-zhiyao/RTL-BenchMT) | 6 | 2026-09-03<br>采集 2026-11-22 |
+| **[SynthAgentic-Eval](../../resources/rtl-generation/synthagentic-eval.md)**<br>记录 32 个模型在 202 项 Verilog 任务上的综合感知评测结果。 | [RTL](../../resources/tags/rtl.md) · [评测](../../resources/tags/evaluation.md) · [数据集](../../resources/tags/dataset.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>基准 / 数据集 | — | [owenfucell/SynthAgentic](https://github.com/owenfucell/SynthAgentic) | 0 | 2026-05-10<br>采集 2026-11-29 |
+| **[RTL-BenchMT](../../resources/rtl-generation/rtl-benchmt.md)**<br>面向 Agent 辅助 RTL 基准维护的公开数据集和评测代码。 | [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md)<br>基准 / 数据集 | — | [hkust-zhiyao/RTL-BenchMT](https://github.com/hkust-zhiyao/RTL-BenchMT) | 6 | 2026-09-03<br>采集 2026-11-29 |
 
 ### 2025-03
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[TuRTLe](../../resources/rtl-generation/turtle.md)**<br>统一多套 RTL 生成基准，借助 EDA 工具评估语法、功能、可综合性、PPA 和代码补全。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>论文 / 开源项目 / 工具 / 平台 | [论文](https://arxiv.org/abs/2504.01986) | [HPAI-BSC/TuRTLe](https://github.com/HPAI-BSC/TuRTLe) | 53 | 2026-07-22<br>采集 2026-11-22 |
+| **[TuRTLe](../../resources/rtl-generation/turtle.md)**<br>统一多套 RTL 生成基准，借助 EDA 工具评估语法、功能、可综合性、PPA 和代码补全。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>论文 / 开源项目 / 工具 / 平台 | [论文](https://arxiv.org/abs/2504.01986) | [HPAI-BSC/TuRTLe](https://github.com/HPAI-BSC/TuRTLe) | 53 | 2026-07-22<br>采集 2026-11-29 |
 | **[OpenLLM-RTL](../../resources/rtl-generation/openllm-rtl.md)**<br>汇集 RTLLM 2.0、AssertEval 以及用于 RTL 生成和断言生成的数据集。 | [RTL](../../resources/tags/rtl.md) · [数据集](../../resources/tags/dataset.md) · [基准](../../resources/tags/benchmark.md) · [验证](../../resources/tags/verification.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2503.15112) | — | — | — |
 
 ### 2024 · 月份待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[RTL-Repo](../../resources/rtl-generation/rtl-repo.md)**<br>面向仓库级 Verilog 补全的基准，包含 4,000 多个 GitHub 代码样本及完整仓库上下文。 | [RTL](../../resources/tags/rtl.md) · [仓库级任务](../../resources/tags/repository-level.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [AUCOHL/RTL-Repo](https://github.com/AUCOHL/RTL-Repo) | 35 | 2024-06-05<br>采集 2026-11-22 |
+| **[RTL-Repo](../../resources/rtl-generation/rtl-repo.md)**<br>面向仓库级 Verilog 补全的基准，包含 4,000 多个 GitHub 代码样本及完整仓库上下文。 | [RTL](../../resources/tags/rtl.md) · [仓库级任务](../../resources/tags/repository-level.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [AUCOHL/RTL-Repo](https://github.com/AUCOHL/RTL-Repo) | 35 | 2024-06-05<br>采集 2026-11-29 |
 
 ### 日期待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[VerilogEval](../../resources/rtl-generation/verilogeval.md)**<br>基于 HDLBits 的 Verilog 生成评测基准和工具，使用仿真检查功能正确性。 | [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [仿真](../../resources/tags/simulation.md)<br>基准 / 数据集 | — | [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 495 | 2025-07-14<br>采集 2026-11-22 |
-| **[SCORE](../../resources/rtl-generation/score.md)**<br>汇集由 SoC 生成器和硬件构造语言一致生成的 Verilog RTL，可用于可复现的综合、验证和 Agent 评测，但本身不是 Agent 基准。 | [RTL](../../resources/tags/rtl.md) · [数据集](../../resources/tags/dataset.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | — | [SJTU-YONGFU-RESEARCH-GRP/score](https://github.com/SJTU-YONGFU-RESEARCH-GRP/score) | 11 | 2026-11-19<br>采集 2026-11-22 |
-| **[RTLLM](../../resources/rtl-generation/rtllm.md)**<br>开源 RTL 生成基准与评测代码，包含设计描述、测试平台和评测脚本。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>开源项目 / 基准 / 数据集 | — | [hkust-zhiyao/RTLLM](https://github.com/hkust-zhiyao/RTLLM) | 245 | 2026-08-15<br>采集 2026-11-22 |
-| **[CVDP](../../resources/rtl-generation/cvdp.md)**<br>评测 RTL 编码与验证任务，可通过 Si2 的 LBC-bench 排行榜查看 CVDP 结果。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [调试](../../resources/tags/debugging.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [NVlabs/cvdp_benchmark](https://github.com/NVlabs/cvdp_benchmark) | 263 | 2026-06-08<br>采集 2026-11-22 |
-| **[ArchXBench](../../resources/rtl-generation/archxbench.md)**<br>面向复杂 RTL 任务的基准，包含多周期、流水线和层次化设计，覆盖多个应用领域。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [sureshpurini/ArchXBench](https://github.com/sureshpurini/ArchXBench) | 18 | 2026-07-26<br>采集 2026-11-22 |
+| **[VerilogEval](../../resources/rtl-generation/verilogeval.md)**<br>基于 HDLBits 的 Verilog 生成评测基准和工具，使用仿真检查功能正确性。 | [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [仿真](../../resources/tags/simulation.md)<br>基准 / 数据集 | — | [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 497 | 2025-07-14<br>采集 2026-11-29 |
+| **[SCORE](../../resources/rtl-generation/score.md)**<br>汇集由 SoC 生成器和硬件构造语言一致生成的 Verilog RTL，可用于可复现的综合、验证和 Agent 评测，但本身不是 Agent 基准。 | [RTL](../../resources/tags/rtl.md) · [数据集](../../resources/tags/dataset.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | — | [SJTU-YONGFU-RESEARCH-GRP/score](https://github.com/SJTU-YONGFU-RESEARCH-GRP/score) | 12 | 2026-11-28<br>采集 2026-11-29 |
+| **[RTLLM](../../resources/rtl-generation/rtllm.md)**<br>开源 RTL 生成基准与评测代码，包含设计描述、测试平台和评测脚本。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>开源项目 / 基准 / 数据集 | — | [hkust-zhiyao/RTLLM](https://github.com/hkust-zhiyao/RTLLM) | 246 | 2026-08-15<br>采集 2026-11-29 |
+| **[CVDP](../../resources/rtl-generation/cvdp.md)**<br>评测 RTL 编码与验证任务，可通过 Si2 的 LBC-bench 排行榜查看 CVDP 结果。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [调试](../../resources/tags/debugging.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [NVlabs/cvdp_benchmark](https://github.com/NVlabs/cvdp_benchmark) | 266 | 2026-06-08<br>采集 2026-11-29 |
+| **[ArchXBench](../../resources/rtl-generation/archxbench.md)**<br>面向复杂 RTL 任务的基准，包含多周期、流水线和层次化设计，覆盖多个应用领域。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [sureshpurini/ArchXBench](https://github.com/sureshpurini/ArchXBench) | 18 | 2026-07-26<br>采集 2026-11-29 |
 
 <a id="verification-debugging"></a>
 
@@ -81,14 +81,14 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[HWRE-Bench](../../resources/verification-debugging/hwre-bench.md)**<br>提出面向硬件逆向工程 Agent 的早期基准，要求可执行交付物，并设置防止复制所给网表得分的对照。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [规格推断](../../resources/tags/specification.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2611.30422) | — | — | — |
-| **[ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md)**<br>通过引脚级实验、隐藏逐周期测试及以正确性为前提的 PPA 评分，评测 Agent 在 18 项电路重建任务中的表现。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [规格推断](../../resources/tags/specification.md) · [仿真](../../resources/tags/simulation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2611.31082) | — | — | — |
+| **[HWRE-Bench](../../resources/verification-debugging/hwre-bench.md)**<br>提出面向硬件逆向工程 Agent 的早期基准，要求可执行交付物，并设置防止复制所给网表得分的对照。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [规格推断](../../resources/tags/specification.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2611.30422) · [引用: 0 · OpenAlex](https://openalex.org/W7239384586)<br>采集 2026-11-29 | — | — | — |
+| **[ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md)**<br>通过引脚级实验、隐藏逐周期测试及以正确性为前提的 PPA 评分，评测 Agent 在 18 项电路重建任务中的表现。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [规格推断](../../resources/tags/specification.md) · [仿真](../../resources/tags/simulation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2611.31082) · [引用: 0 · OpenAlex](https://openalex.org/W7239351018)<br>采集 2026-11-29 | — | — | — |
 
 ### 2026-09
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[VeriBugBench](../../resources/verification-debugging/veribugbench.md)**<br>用于构建真实感 Verilog 调试任务的基准代码，包含变异和基于执行的筛选。 | [RTL](../../resources/tags/rtl.md) · [调试](../../resources/tags/debugging.md) · [基准](../../resources/tags/benchmark.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.18022) · [引用: 2 · OpenAlex](https://openalex.org/W7213502839)<br>采集 2026-11-24 | [wndif/VeriBugBench](https://github.com/wndif/VeriBugBench) | 3 | 2026-09-01<br>采集 2026-11-22 |
+| **[VeriBugBench](../../resources/verification-debugging/veribugbench.md)**<br>用于构建真实感 Verilog 调试任务的基准代码，包含变异和基于执行的筛选。 | [RTL](../../resources/tags/rtl.md) · [调试](../../resources/tags/debugging.md) · [基准](../../resources/tags/benchmark.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.18022) · [引用: 2 · OpenAlex](https://openalex.org/W7213502839)<br>采集 2026-11-24 | [wndif/VeriBugBench](https://github.com/wndif/VeriBugBench) | 3 | 2026-09-01<br>采集 2026-11-29 |
 
 ### 2026-07
 
@@ -100,14 +100,14 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[HierSVA](../../resources/verification-debugging/hiersva.md)**<br>提供层次化 RTL 断言数据，并从证明、空洞性、规格忠实度和变异覆盖等维度评测生成的 SVA。 | [形式验证](../../resources/tags/formal.md) · [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2606.13706) · [引用: 1 · OpenAlex](https://openalex.org/W7164826673)<br>采集 2026-11-24 | [HierSVAAnon/HierSVACodeAndArtifacts](https://github.com/HierSVAAnon/HierSVACodeAndArtifacts) | 3 | 2026-11-03<br>采集 2026-11-22 |
+| **[HierSVA](../../resources/verification-debugging/hiersva.md)**<br>提供层次化 RTL 断言数据，并从证明、空洞性、规格忠实度和变异覆盖等维度评测生成的 SVA。 | [形式验证](../../resources/tags/formal.md) · [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2606.13706) · [引用: 1 · OpenAlex](https://openalex.org/W7164826673)<br>采集 2026-11-24 | [HierSVAAnon/HierSVACodeAndArtifacts](https://github.com/HierSVAAnon/HierSVACodeAndArtifacts) | 3 | 2026-11-03<br>采集 2026-11-29 |
 
 ### 2026-04
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
 | **[DRAMBench / memory autoformalization](../../resources/verification-debugging/drambench.md)**<br>评测 Agent 将 DRAM 规格转为带时序 Petri 网的能力，提供协议行为与时序约束指标。 | [规格推断](../../resources/tags/specification.md) · [形式验证](../../resources/tags/formal.md) · [验证](../../resources/tags/verification.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2605.00058) · [引用: 0 · OpenAlex](https://openalex.org/W7160183707)<br>采集 2026-11-24 | — | — | — |
-| **[HWE-Bench · Bug repair](../../resources/verification-debugging/hwe-bench-bug-repair.md)**<br>面向仓库级硬件 Bug 修复的基准，包含来自六个开源硬件项目的 417 个 fail-to-pass 任务。 | [RTL](../../resources/tags/rtl.md) · [调试](../../resources/tags/debugging.md) · [仓库级任务](../../resources/tags/repository-level.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2604.14709) · [引用: 17 · OpenAlex](https://openalex.org/W7154689853)<br>采集 2026-11-24 | [pku-liang/hwe-bench](https://github.com/pku-liang/hwe-bench) | 76 | 2026-11-11<br>采集 2026-11-22 |
+| **[HWE-Bench · Bug repair](../../resources/verification-debugging/hwe-bench-bug-repair.md)**<br>面向仓库级硬件 Bug 修复的基准，包含来自六个开源硬件项目的 417 个 fail-to-pass 任务。 | [RTL](../../resources/tags/rtl.md) · [调试](../../resources/tags/debugging.md) · [仓库级任务](../../resources/tags/repository-level.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2604.14709) · [引用: 17 · OpenAlex](https://openalex.org/W7154689853)<br>采集 2026-11-24 | [pku-liang/hwe-bench](https://github.com/pku-liang/hwe-bench) | 78 | 2026-11-27<br>采集 2026-11-29 |
 
 <a id="physical-design"></a>
 
@@ -117,7 +117,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md)**<br>以验证器引导的 Agent 进行宏单元布局，并提供使用布线后 PPA 与 DRC 评测的开放基准。 | [物理设计](../../resources/tags/physical-design.md) · [多 Agent](../../resources/tags/multi-agent.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.21263) · [引用: 1 · OpenAlex](https://openalex.org/W7213876703)<br>采集 2026-11-24 | [fenggev56/PlaceReasoner-Beta](https://github.com/fenggev56/PlaceReasoner-Beta) | 2 | 2026-10-22<br>采集 2026-11-22 |
+| **[PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md)**<br>以验证器引导的 Agent 进行宏单元布局，并提供使用布线后 PPA 与 DRC 评测的开放基准。 | [物理设计](../../resources/tags/physical-design.md) · [多 Agent](../../resources/tags/multi-agent.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.21263) · [引用: 1 · OpenAlex](https://openalex.org/W7213876703)<br>采集 2026-11-24 | [fenggev56/PlaceReasoner-Beta](https://github.com/fenggev56/PlaceReasoner-Beta) | 4 | 2026-10-22<br>采集 2026-11-29 |
 
 ### 2026-06
 
@@ -141,7 +141,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[CircuitNet](../../resources/physical-design/circuitnet.md)**<br>开源 EDA 数据集，涵盖拥塞、DRC、IR drop 和时序预测等任务，可用于物理设计机器学习评测，但本身不是 Agent 基准。 | [物理设计](../../resources/tags/physical-design.md) · [数据集](../../resources/tags/dataset.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | — | [circuitnet/CircuitNet](https://github.com/circuitnet/CircuitNet) | 523 | 2026-05-17<br>采集 2026-11-22 |
+| **[CircuitNet](../../resources/physical-design/circuitnet.md)**<br>开源 EDA 数据集，涵盖拥塞、DRC、IR drop 和时序预测等任务，可用于物理设计机器学习评测，但本身不是 Agent 基准。 | [物理设计](../../resources/tags/physical-design.md) · [数据集](../../resources/tags/dataset.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | — | [circuitnet/CircuitNet](https://github.com/circuitnet/CircuitNet) | 522 | 2026-05-17<br>采集 2026-11-29 |
 
 <a id="analog-rf"></a>
 
@@ -151,7 +151,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[SLIC](../../resources/analog-rf/slic.md)**<br>训练可本地部署的小语言模型，通过仿真反馈优化模拟电路尺寸，并跨放大器拓扑和工艺节点评测。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [电路尺寸优化](../../resources/tags/sizing.md) · [仿真](../../resources/tags/simulation.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2611.13452) · [引用: 0 · OpenAlex](https://openalex.org/W7225832018)<br>采集 2026-11-24 | [slic-agent/slic-agent](https://github.com/slic-agent/slic-agent) | — | 指标暂不可用 |
+| **[SLIC](../../resources/analog-rf/slic.md)**<br>训练可本地部署的小语言模型，通过仿真反馈优化模拟电路尺寸，并跨放大器拓扑和工艺节点评测。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [电路尺寸优化](../../resources/tags/sizing.md) · [仿真](../../resources/tags/simulation.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2611.13452) · [引用: 0 · OpenAlex](https://openalex.org/W7225832018)<br>采集 2026-11-24 | [slic-agent/slic-agent](https://github.com/slic-agent/slic-agent) | 10 | 2026-11-22<br>采集 2026-11-29 |
 
 ### 2026-09
 
@@ -163,7 +163,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[Razavi-Bench](../../resources/analog-rf/razavi-bench.md)**<br>使用改编自 Razavi 文章的 50 道多模态题评测模拟电路推理，支持直接问答与 Agent 评测，并提供可选的 ngspice/Sky130 工具。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [工具调用](../../resources/tags/tool-use.md) · [仿真](../../resources/tags/simulation.md)<br>基准 / 数据集 | — | [Arcadia-1/razavi-bench](https://github.com/Arcadia-1/razavi-bench) | 110 | 2026-11-10<br>采集 2026-11-22 |
+| **[Razavi-Bench](../../resources/analog-rf/razavi-bench.md)**<br>使用改编自 Razavi 文章的 50 道多模态题评测模拟电路推理，支持直接问答与 Agent 评测，并提供可选的 ngspice/Sky130 工具。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [工具调用](../../resources/tags/tool-use.md) · [仿真](../../resources/tags/simulation.md)<br>基准 / 数据集 | — | [Arcadia-1/razavi-bench](https://github.com/Arcadia-1/razavi-bench) | 115 | 2026-11-10<br>采集 2026-11-29 |
 
 <a id="architecture-hls-codesign"></a>
 
@@ -173,20 +173,20 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[AgenticBBO-Bench](../../resources/architecture-hls-codesign/agentic-bbo-bench.md)**<br>建立有限预算的 Agent 黑盒优化基准，覆盖包括芯片设计在内的五个领域。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [架构探索](../../resources/tags/architecture.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2610.12183) · [引用: 0 · OpenAlex](https://openalex.org/W7221155578)<br>采集 2026-11-24 | [lamda-bbo/agentic-bbo](https://github.com/lamda-bbo/agentic-bbo) | 5 | 2026-10-12<br>采集 2026-11-22 |
+| **[AgenticBBO-Bench](../../resources/architecture-hls-codesign/agentic-bbo-bench.md)**<br>建立有限预算的 Agent 黑盒优化基准，覆盖包括芯片设计在内的五个领域。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [架构探索](../../resources/tags/architecture.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2610.12183) · [引用: 0 · OpenAlex](https://openalex.org/W7221155578)<br>采集 2026-11-24 | [lamda-bbo/agentic-bbo](https://github.com/lamda-bbo/agentic-bbo) | 6 | 2026-10-12<br>采集 2026-11-29 |
 
 ### 2026-09
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[HLSFactory-Agent](../../resources/architecture-hls-codesign/hlsfactory-agent.md)**<br>从仓库中抽取并评测 Agentic HLS 任务，构建可复现的大规模数据集。 | [HLS](../../resources/tags/hls.md) · [数据集](../../resources/tags/dataset.md) · [仓库级任务](../../resources/tags/repository-level.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2609.09519) · [引用: 0 · OpenAlex](https://openalex.org/W7212106900)<br>采集 2026-11-24 | [sharc-lab/hlsfactory-agent](https://github.com/sharc-lab/hlsfactory-agent) | 2 | 2026-11-19<br>采集 2026-11-22 |
-| **[HLS-Eval](../../resources/architecture-hls-codesign/hls-eval.md)**<br>评测 Agentic HLS 设计任务、编译器自验证和 Agent 轨迹的框架。 | [HLS](../../resources/tags/hls.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.09526) · [引用: 1 · OpenAlex](https://openalex.org/W7212187774)<br>采集 2026-11-24 | [sharc-lab/HLS-Eval](https://github.com/sharc-lab/HLS-Eval) | 29 | 2026-11-14<br>采集 2026-11-22 |
+| **[HLSFactory-Agent](../../resources/architecture-hls-codesign/hlsfactory-agent.md)**<br>从仓库中抽取并评测 Agentic HLS 任务，构建可复现的大规模数据集。 | [HLS](../../resources/tags/hls.md) · [数据集](../../resources/tags/dataset.md) · [仓库级任务](../../resources/tags/repository-level.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2609.09519) · [引用: 0 · OpenAlex](https://openalex.org/W7212106900)<br>采集 2026-11-24 | [sharc-lab/hlsfactory-agent](https://github.com/sharc-lab/hlsfactory-agent) | 2 | 2026-11-23<br>采集 2026-11-29 |
+| **[HLS-Eval](../../resources/architecture-hls-codesign/hls-eval.md)**<br>评测 Agentic HLS 设计任务、编译器自验证和 Agent 轨迹的框架。 | [HLS](../../resources/tags/hls.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.09526) · [引用: 1 · OpenAlex](https://openalex.org/W7212187774)<br>采集 2026-11-24 | [sharc-lab/HLS-Eval](https://github.com/sharc-lab/HLS-Eval) | 29 | 2026-11-29<br>采集 2026-11-29 |
 
 ### 2026 · 月份待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[HWE Bench · RISC-V design](../../resources/architecture-hls-codesign/hwe-bench-riscv.md)**<br>通过形式验证与仿真检查迭代优化 RV32IM CPU；V2 结合 FPGA 厂商时序分析和隐藏程序评分。 | [RISC-V](../../resources/tags/risc-v.md) · [形式验证](../../resources/tags/formal.md) · [FPGA](../../resources/tags/fpga.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [FeSens/auto-arch-tournament](https://github.com/FeSens/auto-arch-tournament) | 214 | 2026-11-21<br>采集 2026-11-22 |
+| **[HWE Bench · RISC-V design](../../resources/architecture-hls-codesign/hwe-bench-riscv.md)**<br>通过形式验证与仿真检查迭代优化 RV32IM CPU；V2 结合 FPGA 厂商时序分析和隐藏程序评分。 | [RISC-V](../../resources/tags/risc-v.md) · [形式验证](../../resources/tags/formal.md) · [FPGA](../../resources/tags/fpga.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | — | [FeSens/auto-arch-tournament](https://github.com/FeSens/auto-arch-tournament) | 216 | 2026-11-27<br>采集 2026-11-29 |
 | **[DPC4](../../resources/architecture-hls-codesign/dpc4.md)**<br>CPU 数据预取器设计竞赛，使用 ChampSim 评估。 | [架构探索](../../resources/tags/architecture.md) · [仿真](../../resources/tags/simulation.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | [原始来源](https://sites.google.com/view/dpc4-2026/home) | — | — | — |
 
 <a id="board-system-design"></a>

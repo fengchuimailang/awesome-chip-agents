@@ -184,6 +184,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "chiprogrambench": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.31082",
+    "last_attempt_at": "2026-11-29T22:36:39Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7239351018",
+    "title": "ChiProgramBench: Can LLM Agents Rebuild Efficient Circuits from Pin-Level Experiments?",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-11-29T22:36:39Z",
+    "fetch_error": null
+  },
   "correcthdl": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2511.16395",
@@ -447,6 +460,32 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "hwre-bench": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.30422",
+    "last_attempt_at": "2026-11-29T22:36:39Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7239384586",
+    "title": "HWRE-Bench: Can LLM Agents Understand Hardware They Did Not Design?",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-11-29T22:36:39Z",
+    "fetch_error": null
+  },
+  "kolpona": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.33973",
+    "last_attempt_at": "2026-11-29T22:36:39Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7240048940",
+    "title": "Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-11-29T22:36:39Z",
+    "fetch_error": null
+  },
   "lace": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2608.02915",
@@ -466,6 +505,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "layered-formal-guidance": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.30766",
+    "last_attempt_at": "2026-11-29T22:36:39Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7239425981",
+    "title": "Bridging the Semantic Gap from Natural Language Specifications to RTL with Layered Formal Guidance",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-11-29T22:36:39Z",
     "fetch_error": null
   },
   "llms-for-eda-survey": {
@@ -641,6 +693,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "rtldetective": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.31709",
+    "last_attempt_at": "2026-11-29T22:36:39Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7239798743",
+    "title": "RTLDetective: Agentic RTL Debugging through Dataflow Analysis and Simulation-Guided Fault Localization",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-11-29T22:36:39Z",
     "fetch_error": null
   },
   "rtlfixer": {
