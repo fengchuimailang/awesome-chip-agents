@@ -10,6 +10,7 @@ Newest publication month first. Cross-references share the original record; repo
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
+| **[NEVA](../../resources/architecture-hls-codesign/neva.md)**<br>Evolves joint natural-language specifications for cache replacement and prefetching using research-derived ideas, hardware constraints and simulator feedback. | [Architecture exploration](../../resources/tags/architecture.md) · [Specifications](../../resources/tags/specification.md) · [Tool use](../../resources/tags/tool-use.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper | [Paper](https://arxiv.org/abs/2611.33346) · [Citations: 0 · OpenAlex](https://openalex.org/W7240036095)<br>Fetched 2026-11-30 | — | — | — |
 | **[FPGA-GEN](../../resources/architecture-hls-codesign/fpga-gen.md)**<br>Uses bounded tool-feedback loops and target-aware candidate selection to generate and validate HLS C/C++ for FPGA designs. | [HLS](../../resources/tags/hls.md) · [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [FPGA](../../resources/tags/fpga.md) · [Verification](../../resources/tags/verification.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper | [Paper](https://arxiv.org/abs/2611.25351) · [Citations: 0 · OpenAlex](https://openalex.org/W7237076033)<br>Fetched 2026-11-24 | — | — | — |
 
 ## 2026-10

@@ -28,13 +28,13 @@ Each record has one primary direction. Cross-references link to the same detail 
 
 | Direction | Primary resources |
 | --- | ---: |
-| [RTL Generation and Editing](resources/rtl-generation/README.md) | 28 |
+| [RTL Generation and Editing](resources/rtl-generation/README.md) | 30 |
 | [Verification, Debugging and Specifications](resources/verification-debugging/README.md) | 21 |
 | [Physical Design and EDA Flows](resources/physical-design/README.md) | 15 |
 | [Analog and RF Design](resources/analog-rf/README.md) | 10 |
-| [Architecture, HLS and Hardware/Software Co-design](resources/architecture-hls-codesign/README.md) | 18 |
+| [Architecture, HLS and Hardware/Software Co-design](resources/architecture-hls-codesign/README.md) | 19 |
 | [Agent Infrastructure and Overviews](resources/agent-infrastructure/README.md) | 26 |
-| [Board, Packaging and System Design](resources/board-system-design/README.md) | 4 |
+| [Board, Packaging and System Design](resources/board-system-design/README.md) | 5 |
 
 ## Other Indexes
 

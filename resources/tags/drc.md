@@ -8,3 +8,4 @@
 | --- | --- | --- |
 | [PostEDA-Bench](../../resources/physical-design/posteda-bench.md) | 2026-05 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [DRCHealer](../../resources/physical-design/drchealer.md) | Unknown / 待核实 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [AutoKiCad](../../resources/board-system-design/autokicad.md) | Unknown / 待核实 | Board, Packaging and System Design / 板级、封装与系统设计 |

@@ -170,6 +170,15 @@
     "last_attempt_at": "2026-11-29T22:35:32Z",
     "fetch_error": null
   },
+  "frontiereval/aichipbench": {
+    "full_name": "frontiereval/AIChipBench",
+    "stars": 5,
+    "pushed_at": "2026-11-25T23:15:04Z",
+    "fetched_at": "2026-11-30T01:27:46Z",
+    "archived": false,
+    "last_attempt_at": "2026-11-30T01:27:46Z",
+    "fetch_error": null
+  },
   "ghensley/circuit-sim-mcp": {
     "full_name": "ghensley/circuit-sim-mcp",
     "stars": 1,
@@ -305,6 +314,15 @@
     "last_attempt_at": "2026-11-29T22:35:32Z",
     "fetch_error": null
   },
+  "notazie/hwc": {
+    "full_name": "NotAzie/hwc",
+    "stars": 0,
+    "pushed_at": "2026-11-29T19:47:06Z",
+    "fetched_at": "2026-11-30T01:27:46Z",
+    "archived": false,
+    "last_attempt_at": "2026-11-30T01:27:46Z",
+    "fetch_error": null
+  },
   "nvlabs/ace-rtl": {
     "full_name": "NVlabs/ACE-RTL",
     "stars": 51,
@@ -348,6 +366,15 @@
     "fetched_at": "2026-11-29T22:35:32Z",
     "archived": false,
     "last_attempt_at": "2026-11-29T22:35:32Z",
+    "fetch_error": null
+  },
+  "ohnope/autokicad": {
+    "full_name": "OHNope/AutoKiCad",
+    "stars": 0,
+    "pushed_at": "2026-11-29T14:37:44Z",
+    "fetched_at": "2026-11-30T01:27:46Z",
+    "archived": false,
+    "last_attempt_at": "2026-11-30T01:27:46Z",
     "fetch_error": null
   },
   "openroad-assistant/openroad-agent": {

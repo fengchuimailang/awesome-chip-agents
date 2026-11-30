@@ -4,11 +4,11 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-35 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+36 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
-| [RTL Generation and Editing](#rtl-generation) | 14 |
+| [RTL Generation and Editing](#rtl-generation) | 15 |
 | [Verification, Debugging and Specifications](#verification-debugging) | 7 |
 | [Physical Design and EDA Flows](#physical-design) | 5 |
 | [Analog and RF Design](#analog-rf) | 3 |
@@ -18,6 +18,12 @@
 <a id="rtl-generation"></a>
 
 ## RTL Generation and Editing
+
+### 2026-11
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[AIChipBench](../../resources/rtl-generation/aichipbench.md)**<br>Evaluates agents building and optimizing decoder RTL, with checks of stored state, unseen token sequences, resets and memory stalls. | [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [RTL](../../resources/tags/rtl.md) · [Verification](../../resources/tags/verification.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.33093) · [Citations: 0 · OpenAlex](https://openalex.org/W7239830798)<br>Fetched 2026-11-30 | [frontiereval/AIChipBench](https://github.com/frontiereval/AIChipBench) | 5 | 2026-11-25<br>Fetched 2026-11-30 |
 
 ### 2026-10
 

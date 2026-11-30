@@ -9046,6 +9046,300 @@
       "retrieved_at": "2026-11-29T22:40:06Z",
       "nodes": [],
       "edges": []
+    },
+    "authors:aichipbench": {
+      "url": "https://arxiv.org/abs/2611.33093",
+      "retrieved_at": "2026-11-30T01:28:26Z",
+      "nodes": [
+        {
+          "id": "person:aichipbench:aecd88eacbf2",
+          "kind": "person",
+          "label": [
+            "Wang, Guangyuan",
+            "Wang, Guangyuan"
+          ],
+          "recorded_at": "2026-11-30T01:28:26Z",
+          "attributes": {
+            "identity_scope": "resource:aichipbench",
+            "author_position": 1,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33093",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:26Z"
+            }
+          ]
+        },
+        {
+          "id": "person:aichipbench:3bb348ea2d9b",
+          "kind": "person",
+          "label": [
+            "Li, Chengran",
+            "Li, Chengran"
+          ],
+          "recorded_at": "2026-11-30T01:28:26Z",
+          "attributes": {
+            "identity_scope": "resource:aichipbench",
+            "author_position": 2,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33093",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:26Z"
+            }
+          ]
+        },
+        {
+          "id": "person:aichipbench:45929645029f",
+          "kind": "person",
+          "label": [
+            "Luo, Minchen",
+            "Luo, Minchen"
+          ],
+          "recorded_at": "2026-11-30T01:28:26Z",
+          "attributes": {
+            "identity_scope": "resource:aichipbench",
+            "author_position": 3,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33093",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:26Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:aichipbench:aecd88eacbf2",
+          "target": "resource:aichipbench",
+          "date": null,
+          "recorded_at": "2026-11-30T01:28:26Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33093",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:26Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:aichipbench:3bb348ea2d9b",
+          "target": "resource:aichipbench",
+          "date": null,
+          "recorded_at": "2026-11-30T01:28:26Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33093",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:26Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:aichipbench:45929645029f",
+          "target": "resource:aichipbench",
+          "date": null,
+          "recorded_at": "2026-11-30T01:28:26Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33093",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:26Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:neva": {
+      "url": "https://arxiv.org/abs/2611.33346",
+      "retrieved_at": "2026-11-30T01:28:27Z",
+      "nodes": [
+        {
+          "id": "person:neva:df122b2a315e",
+          "kind": "person",
+          "label": [
+            "Le, Khoi",
+            "Le, Khoi"
+          ],
+          "recorded_at": "2026-11-30T01:28:27Z",
+          "attributes": {
+            "identity_scope": "resource:neva",
+            "author_position": 1,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33346",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:27Z"
+            }
+          ]
+        },
+        {
+          "id": "person:neva:6f7aaff74637",
+          "kind": "person",
+          "label": [
+            "Jana, Sayanti",
+            "Jana, Sayanti"
+          ],
+          "recorded_at": "2026-11-30T01:28:27Z",
+          "attributes": {
+            "identity_scope": "resource:neva",
+            "author_position": 2,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33346",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:27Z"
+            }
+          ]
+        },
+        {
+          "id": "person:neva:13e8ae321ea8",
+          "kind": "person",
+          "label": [
+            "DeLorenzo, Matthew",
+            "DeLorenzo, Matthew"
+          ],
+          "recorded_at": "2026-11-30T01:28:27Z",
+          "attributes": {
+            "identity_scope": "resource:neva",
+            "author_position": 3,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33346",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:27Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:neva:df122b2a315e",
+          "target": "resource:neva",
+          "date": null,
+          "recorded_at": "2026-11-30T01:28:27Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33346",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:27Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:neva:6f7aaff74637",
+          "target": "resource:neva",
+          "date": null,
+          "recorded_at": "2026-11-30T01:28:27Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33346",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:27Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:neva:13e8ae321ea8",
+          "target": "resource:neva",
+          "date": null,
+          "recorded_at": "2026-11-30T01:28:27Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.33346",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:27Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:frontiereval/aichipbench": {
+      "url": "https://api.github.com/repos/frontiereval/AIChipBench",
+      "retrieved_at": "2026-11-30T01:28:30Z",
+      "nodes": [
+        {
+          "id": "organization:github:357924761",
+          "kind": "organization",
+          "label": [
+            "frontiereval",
+            "frontiereval"
+          ],
+          "recorded_at": "2026-11-30T01:28:30Z",
+          "attributes": {
+            "github": "frontiereval",
+            "url": "https://github.com/frontiereval",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/frontiereval/AIChipBench",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:30Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:frontiereval/aichipbench",
+          "target": "organization:github:357924761",
+          "recorded_at": "2026-11-30T01:28:30Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/frontiereval/AIChipBench",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-11-30T01:28:30Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:notazie/hwc": {
+      "url": "https://api.github.com/repos/NotAzie/hwc",
+      "retrieved_at": "2026-11-30T01:28:31Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:ohnope/autokicad": {
+      "url": "https://api.github.com/repos/OHNope/AutoKiCad",
+      "retrieved_at": "2026-11-30T01:28:32Z",
+      "nodes": [],
+      "edges": []
     }
   }
 }

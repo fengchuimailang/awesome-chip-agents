@@ -4,11 +4,11 @@
 
 [首页](../../README_zh.md) · [English](README.md)
 
-共 35 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
+共 36 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
 
 | 方向 | 资源数 |
 | --- | ---: |
-| [RTL 生成与编辑](#rtl-generation) | 14 |
+| [RTL 生成与编辑](#rtl-generation) | 15 |
 | [验证、调试与规格推断](#verification-debugging) | 7 |
 | [物理设计与 EDA 流程](#physical-design) | 5 |
 | [模拟与 RF 电路](#analog-rf) | 3 |
@@ -18,6 +18,12 @@
 <a id="rtl-generation"></a>
 
 ## RTL 生成与编辑
+
+### 2026-11
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[AIChipBench](../../resources/rtl-generation/aichipbench.md)**<br>评测 Agent 构建与优化解码器 RTL 的能力，检查内部存储状态、未见 token 序列、复位与存储停顿。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [RTL](../../resources/tags/rtl.md) · [验证](../../resources/tags/verification.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2611.33093) · [引用: 0 · OpenAlex](https://openalex.org/W7239830798)<br>采集 2026-11-30 | [frontiereval/AIChipBench](https://github.com/frontiereval/AIChipBench) | 5 | 2026-11-25<br>采集 2026-11-30 |
 
 ### 2026-10
 
