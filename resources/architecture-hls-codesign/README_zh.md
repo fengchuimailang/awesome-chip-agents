@@ -10,6 +10,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
+| **[PILOT-Agent](../../resources/physical-design/pilot-agent.md)**<br>结合分阶段蒙特卡洛树搜索与 LLM 候选生成，调优物理设计流程以寻找满足约束的多目标 PPA 结果。 | [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [评测](../../resources/tags/evaluation.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>论文 · 跨方向索引 | [论文](https://arxiv.org/abs/2611.37032) | — | — | — |
 | **[NEVA](../../resources/architecture-hls-codesign/neva.md)**<br>结合论文知识、硬件约束与仿真反馈，联合演化缓存替换和预取策略的自然语言规格。 | [架构探索](../../resources/tags/architecture.md) · [规格推断](../../resources/tags/specification.md) · [工具调用](../../resources/tags/tool-use.md) · [评测](../../resources/tags/evaluation.md)<br>论文 | [论文](https://arxiv.org/abs/2611.33346) · [引用: 0 · OpenAlex](https://openalex.org/W7240036095)<br>采集 2026-11-30 | — | — | — |
 | **[FPGA-GEN](../../resources/architecture-hls-codesign/fpga-gen.md)**<br>通过受限工具反馈循环和面向目标器件的候选筛选，生成并验证 FPGA 设计用的 HLS C/C++。 | [HLS](../../resources/tags/hls.md) · [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [FPGA](../../resources/tags/fpga.md) · [验证](../../resources/tags/verification.md) · [评测](../../resources/tags/evaluation.md)<br>论文 | [论文](https://arxiv.org/abs/2611.25351) · [引用: 0 · OpenAlex](https://openalex.org/W7237076033)<br>采集 2026-11-24 | — | — | — |
 

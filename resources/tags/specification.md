@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [QiMeng-TheoremV](../../resources/verification-debugging/theoremv.md) | 2026-11-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [NEVA](../../resources/architecture-hls-codesign/neva.md) | 2026-11-24 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [Layered Formal Guidance](../../resources/rtl-generation/layered-formal-guidance.md) | 2026-11-23 | RTL Generation and Editing / RTL 生成与编辑 |
 | [HWRE-Bench](../../resources/verification-debugging/hwre-bench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |

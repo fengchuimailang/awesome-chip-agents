@@ -7,6 +7,10 @@
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
 | [hwc](../../resources/rtl-generation/hwc.md) | 2026-11-29 | RTL Generation and Editing / RTL 生成与编辑 |
+| [QiMeng-TheoremV](../../resources/verification-debugging/theoremv.md) | 2026-11-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [ChipArc](../../resources/rtl-generation/chiparc.md) | 2026-11-27 | RTL Generation and Editing / RTL 生成与编辑 |
+| [SecRTL-Bench](../../resources/verification-debugging/secrtl-bench.md) | 2026-11-26 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [AFRA](../../resources/verification-debugging/afra.md) | 2026-11-25 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [AIChipBench](../../resources/rtl-generation/aichipbench.md) | 2026-11-24 | RTL Generation and Editing / RTL 生成与编辑 |
 | [From FIPS to FPGA with LLM Agents](../../resources/verification-debugging/from-fips-to-fpga.md) | 2026-11-19 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [FPGA-GEN](../../resources/architecture-hls-codesign/fpga-gen.md) | 2026-11-19 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |

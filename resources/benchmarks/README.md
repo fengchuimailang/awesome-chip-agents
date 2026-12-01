@@ -4,12 +4,12 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-36 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+37 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
 | [RTL Generation and Editing](#rtl-generation) | 15 |
-| [Verification, Debugging and Specifications](#verification-debugging) | 7 |
+| [Verification, Debugging and Specifications](#verification-debugging) | 8 |
 | [Physical Design and EDA Flows](#physical-design) | 5 |
 | [Analog and RF Design](#analog-rf) | 3 |
 | [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 5 |
@@ -87,6 +87,7 @@
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
+| **[SecRTL-Bench](../../resources/verification-debugging/secrtl-bench.md)**<br>Benchmarks LLM detection, localization, and repair of security vulnerabilities in real IP-level RTL, with verification-backed vulnerability evidence. | [RTL](../../resources/tags/rtl.md) · [Verification](../../resources/tags/verification.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Multi-agent](../../resources/tags/multi-agent.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.35437) | [QianPeng369/SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) | — | Metadata unavailable |
 | **[HWRE-Bench](../../resources/verification-debugging/hwre-bench.md)**<br>Proposes an early hardware reverse-engineering agent benchmark with executable deliverables and controls against copying the supplied netlist. | [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Specifications](../../resources/tags/specification.md) · [Physical design](../../resources/tags/physical-design.md) · [Tool use](../../resources/tags/tool-use.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.30422) · [Citations: 0 · OpenAlex](https://openalex.org/W7239384586)<br>Fetched 2026-11-29 | — | — | — |
 | **[ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md)**<br>Evaluates agents on 18 circuit-reconstruction tasks using pin-level experiments, hidden cycle-exact tests, and correctness-gated PPA scoring. | [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Specifications](../../resources/tags/specification.md) · [Simulation](../../resources/tags/simulation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.31082) · [Citations: 0 · OpenAlex](https://openalex.org/W7239351018)<br>Fetched 2026-11-29 | — | — | — |
 

@@ -6,20 +6,20 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 60 |
-| [Code generation](generation.md) | 20 |
+| [RTL](rtl.md) | 64 |
+| [Code generation](generation.md) | 21 |
 | [Code editing](editing.md) | 4 |
-| [Verification](verification.md) | 25 |
+| [Verification](verification.md) | 29 |
 | [Debugging](debugging.md) | 21 |
-| [Formal verification](formal.md) | 17 |
+| [Formal verification](formal.md) | 19 |
 | [Simulation](simulation.md) | 23 |
 | [Testbench](testbench.md) | 8 |
 | [Waveforms](waveform.md) | 11 |
-| [Specifications](specification.md) | 6 |
-| [Physical design](physical-design.md) | 19 |
-| [PPA / QoR](ppa.md) | 20 |
+| [Specifications](specification.md) | 7 |
+| [Physical design](physical-design.md) | 20 |
+| [PPA / QoR](ppa.md) | 21 |
 | [DRC](drc.md) | 3 |
-| [EDA workflows](eda-flow.md) | 31 |
+| [EDA workflows](eda-flow.md) | 32 |
 | [Analog / RF](analog-rf.md) | 16 |
 | [Circuit sizing](sizing.md) | 5 |
 | [Architecture exploration](architecture.md) | 15 |
@@ -28,13 +28,13 @@
 | [RISC-V](risc-v.md) | 5 |
 | [FPGA](fpga.md) | 8 |
 | [Repository-level tasks](repository-level.md) | 4 |
-| [Multi-agent](multi-agent.md) | 26 |
+| [Multi-agent](multi-agent.md) | 29 |
 | [Tool use](tool-use.md) | 47 |
-| [Memory / experience](memory.md) | 1 |
+| [Memory / experience](memory.md) | 2 |
 | [Infrastructure](infrastructure.md) | 29 |
-| [Benchmark](benchmark.md) | 32 |
+| [Benchmark](benchmark.md) | 33 |
 | [Dataset](dataset.md) | 9 |
-| [Evaluation](evaluation.md) | 34 |
+| [Evaluation](evaluation.md) | 37 |
 | [Commercial platform](commercial.md) | 24 |
 | [Overview / tutorial](overview.md) | 4 |
 | [Board / PCB](board.md) | 4 |
