@@ -4,6 +4,12 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
+## 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md)**<br>Reports Synopsys AgentEngineer integration with NVIDIA Nemotron, NeMo evaluation and routing tools, and OpenShell for agentic EDA workflows. | [Announcement](../../resources/tags/news.md) · [Commercial platform](../../resources/tags/commercial.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Evaluation](../../resources/tags/evaluation.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | [Source](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA) | — | — | — |
+
 ## 2026-11
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |

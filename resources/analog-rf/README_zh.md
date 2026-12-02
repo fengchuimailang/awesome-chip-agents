@@ -83,3 +83,11 @@
 | **[EDA_MCP](../../resources/agent-infrastructure/eda-mcp.md)**<br>通过 MCP 向 Agent 开放远程 Virtuoso、Eldo 会话，并提供工作区同步和物理验证流程。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [模拟 / RF](../../resources/tags/analog-rf.md) · [仿真](../../resources/tags/simulation.md)<br>开源项目 / 工具 / 平台 · 跨方向索引 | — | [SiliCAD/EDA_MCP](https://github.com/SiliCAD/EDA_MCP) | 39 | 2026-10-27<br>采集 2026-11-29 |
 | **[circuit-sim-mcp](../../resources/agent-infrastructure/circuit-sim-mcp.md)**<br>基于 PySpice/ngspice 的 MCP 服务，支持电路构建、DC、AC、瞬态仿真和结果检查。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [模拟 / RF](../../resources/tags/analog-rf.md) · [仿真](../../resources/tags/simulation.md)<br>工具 / 平台 · 跨方向索引 | — | [ghensley/circuit-sim-mcp](https://github.com/ghensley/circuit-sim-mcp) | 1 | 2025-07-11<br>采集 2026-11-29 |
 | **[Cadence ViraStack](../../resources/analog-rf/cadence-virastack.md)**<br>Cadence 所述的定制与模拟设计 Agent 自动化，覆盖原理图创建、测试平台开发、电路优化和版图迁移。 | [商业平台](../../resources/tags/commercial.md) · [模拟 / RF](../../resources/tags/analog-rf.md) · [电路尺寸优化](../../resources/tags/sizing.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>工具 / 平台 | [原始来源](https://www.cadence.com/en_US/home/tools/custom-ic-analog-rf-design/virastack-ai-super-agent.html) | — | — | — |
+
+# 相关动态与视频
+
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[ChipAgents analog design webinar](../../resources/analog-rf/chipagents-analog-webinar-2026.md)**<br>ChipAgents 与 EE Times 介绍 IC-star 在模拟设计、仿真、验证和行为模型生成中的工作流。 | [演讲 / 视频](../../resources/tags/video.md) · [模拟 / RF](../../resources/tags/analog-rf.md) · [仿真](../../resources/tags/simulation.md) · [验证](../../resources/tags/verification.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>演讲 / 视频 | [原始来源](https://chipagents.ai/events/analog-design-webinar-2026) | — | — | — |

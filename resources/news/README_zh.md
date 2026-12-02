@@ -4,6 +4,12 @@
 
 [首页](../../README_zh.md) · [English](README.md)
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md)**<br>介绍 Synopsys AgentEngineer 与 NVIDIA Nemotron、NeMo 评测和路由工具及 OpenShell 集成，用于 Agentic EDA 工作流。 | [公告](../../resources/tags/news.md) · [商业平台](../../resources/tags/commercial.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [评测](../../resources/tags/evaluation.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA) | — | — | — |
+
 ## 2026-11
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |

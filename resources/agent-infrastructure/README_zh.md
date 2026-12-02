@@ -104,6 +104,13 @@
 
 # 相关动态与视频
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md)**<br>介绍 Synopsys AgentEngineer 与 NVIDIA Nemotron、NeMo 评测和路由工具及 OpenShell 集成，用于 Agentic EDA 工作流。 | [公告](../../resources/tags/news.md) · [商业平台](../../resources/tags/commercial.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [评测](../../resources/tags/evaluation.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA) | — | — | — |
+| **[Chip design and frontier models podcast](../../resources/agent-infrastructure/chip-design-frontier-models-podcast-2026.md)**<br>由 ChipAgents 赞助的 EE Times 播客，讨论芯片设计 Agent 所需的工程知识、客户工作流和物理反馈。 | [演讲 / 视频](../../resources/tags/video.md) · [综述 / 教程](../../resources/tags/overview.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>演讲 / 视频 | [原始来源](https://www.eetimes.com/podcasts/chip-design-needs-more-than-frontier-models/) | — | — | — |
+
 ## 2026-11
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |

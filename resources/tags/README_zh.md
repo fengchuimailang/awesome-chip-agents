@@ -6,21 +6,21 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 64 |
-| [代码生成](generation.md) | 21 |
+| [RTL](rtl.md) | 65 |
+| [代码生成](generation.md) | 22 |
 | [代码编辑](editing.md) | 4 |
-| [验证](verification.md) | 29 |
-| [调试](debugging.md) | 21 |
+| [验证](verification.md) | 31 |
+| [调试](debugging.md) | 22 |
 | [形式验证](formal.md) | 19 |
-| [仿真](simulation.md) | 23 |
+| [仿真](simulation.md) | 25 |
 | [测试平台](testbench.md) | 8 |
 | [波形分析](waveform.md) | 11 |
 | [规格推断](specification.md) | 7 |
 | [物理设计](physical-design.md) | 20 |
 | [PPA / QoR](ppa.md) | 21 |
 | [DRC](drc.md) | 3 |
-| [EDA 流程](eda-flow.md) | 32 |
-| [模拟 / RF](analog-rf.md) | 16 |
+| [EDA 流程](eda-flow.md) | 34 |
+| [模拟 / RF](analog-rf.md) | 17 |
 | [电路尺寸优化](sizing.md) | 5 |
 | [架构探索](architecture.md) | 15 |
 | [HLS](hls.md) | 6 |
@@ -34,12 +34,12 @@
 | [基础设施](infrastructure.md) | 29 |
 | [基准](benchmark.md) | 33 |
 | [数据集](dataset.md) | 9 |
-| [评测](evaluation.md) | 37 |
-| [商业平台](commercial.md) | 24 |
-| [综述 / 教程](overview.md) | 4 |
+| [评测](evaluation.md) | 38 |
+| [商业平台](commercial.md) | 25 |
+| [综述 / 教程](overview.md) | 5 |
 | [板级 / PCB](board.md) | 4 |
 | [封装 / 3D IC](packaging.md) | 2 |
 | [系统设计](system.md) | 4 |
-| [厂商报告](vendor-report.md) | 43 |
-| [公告](news.md) | 16 |
-| [演讲 / 视频](video.md) | 5 |
+| [厂商报告](vendor-report.md) | 46 |
+| [公告](news.md) | 17 |
+| [演讲 / 视频](video.md) | 7 |

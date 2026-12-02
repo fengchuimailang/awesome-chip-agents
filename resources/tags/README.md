@@ -6,21 +6,21 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 64 |
-| [Code generation](generation.md) | 21 |
+| [RTL](rtl.md) | 65 |
+| [Code generation](generation.md) | 22 |
 | [Code editing](editing.md) | 4 |
-| [Verification](verification.md) | 29 |
-| [Debugging](debugging.md) | 21 |
+| [Verification](verification.md) | 31 |
+| [Debugging](debugging.md) | 22 |
 | [Formal verification](formal.md) | 19 |
-| [Simulation](simulation.md) | 23 |
+| [Simulation](simulation.md) | 25 |
 | [Testbench](testbench.md) | 8 |
 | [Waveforms](waveform.md) | 11 |
 | [Specifications](specification.md) | 7 |
 | [Physical design](physical-design.md) | 20 |
 | [PPA / QoR](ppa.md) | 21 |
 | [DRC](drc.md) | 3 |
-| [EDA workflows](eda-flow.md) | 32 |
-| [Analog / RF](analog-rf.md) | 16 |
+| [EDA workflows](eda-flow.md) | 34 |
+| [Analog / RF](analog-rf.md) | 17 |
 | [Circuit sizing](sizing.md) | 5 |
 | [Architecture exploration](architecture.md) | 15 |
 | [HLS](hls.md) | 6 |
@@ -34,12 +34,12 @@
 | [Infrastructure](infrastructure.md) | 29 |
 | [Benchmark](benchmark.md) | 33 |
 | [Dataset](dataset.md) | 9 |
-| [Evaluation](evaluation.md) | 37 |
-| [Commercial platform](commercial.md) | 24 |
-| [Overview / tutorial](overview.md) | 4 |
+| [Evaluation](evaluation.md) | 38 |
+| [Commercial platform](commercial.md) | 25 |
+| [Overview / tutorial](overview.md) | 5 |
 | [Board / PCB](board.md) | 4 |
 | [Packaging / 3D IC](packaging.md) | 2 |
 | [System design](system.md) | 4 |
-| [Vendor-reported](vendor-report.md) | 43 |
-| [Announcement](news.md) | 16 |
-| [Talk / video](video.md) | 5 |
+| [Vendor-reported](vendor-report.md) | 46 |
+| [Announcement](news.md) | 17 |
+| [Talk / video](video.md) | 7 |
