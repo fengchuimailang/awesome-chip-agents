@@ -4,11 +4,11 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-37 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+38 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
-| [RTL Generation and Editing](#rtl-generation) | 15 |
+| [RTL Generation and Editing](#rtl-generation) | 16 |
 | [Verification, Debugging and Specifications](#verification-debugging) | 8 |
 | [Physical Design and EDA Flows](#physical-design) | 5 |
 | [Analog and RF Design](#analog-rf) | 3 |
@@ -18,6 +18,12 @@
 <a id="rtl-generation"></a>
 
 ## RTL Generation and Editing
+
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[VeriScope](../../resources/rtl-generation/veriscope.md)**<br>Benchmarks 568 Verilog tasks with functional execution plus RTL- and artifact-level review using waveform and circuit evidence. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md) · [Verification](../../resources/tags/verification.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.01356) | [zwpride/VeriScope](https://github.com/zwpride/VeriScope) | — | Metadata unavailable |
 
 ### 2026-11
 

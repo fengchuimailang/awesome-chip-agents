@@ -6,10 +6,10 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 65 |
+| [RTL](rtl.md) | 68 |
 | [Code generation](generation.md) | 22 |
 | [Code editing](editing.md) | 4 |
-| [Verification](verification.md) | 31 |
+| [Verification](verification.md) | 33 |
 | [Debugging](debugging.md) | 22 |
 | [Formal verification](formal.md) | 19 |
 | [Simulation](simulation.md) | 25 |
@@ -17,24 +17,24 @@
 | [Waveforms](waveform.md) | 11 |
 | [Specifications](specification.md) | 7 |
 | [Physical design](physical-design.md) | 20 |
-| [PPA / QoR](ppa.md) | 21 |
+| [PPA / QoR](ppa.md) | 23 |
 | [DRC](drc.md) | 3 |
 | [EDA workflows](eda-flow.md) | 34 |
 | [Analog / RF](analog-rf.md) | 17 |
 | [Circuit sizing](sizing.md) | 5 |
-| [Architecture exploration](architecture.md) | 15 |
+| [Architecture exploration](architecture.md) | 16 |
 | [HLS](hls.md) | 6 |
 | [HW/SW co-design](codesign.md) | 6 |
 | [RISC-V](risc-v.md) | 5 |
 | [FPGA](fpga.md) | 8 |
 | [Repository-level tasks](repository-level.md) | 4 |
 | [Multi-agent](multi-agent.md) | 29 |
-| [Tool use](tool-use.md) | 47 |
+| [Tool use](tool-use.md) | 49 |
 | [Memory / experience](memory.md) | 2 |
 | [Infrastructure](infrastructure.md) | 29 |
-| [Benchmark](benchmark.md) | 33 |
-| [Dataset](dataset.md) | 9 |
-| [Evaluation](evaluation.md) | 38 |
+| [Benchmark](benchmark.md) | 34 |
+| [Dataset](dataset.md) | 10 |
+| [Evaluation](evaluation.md) | 41 |
 | [Commercial platform](commercial.md) | 25 |
 | [Overview / tutorial](overview.md) | 5 |
 | [Board / PCB](board.md) | 4 |

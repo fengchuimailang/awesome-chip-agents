@@ -6,6 +6,13 @@
 
 按发布月份倒序排列。跨方向索引共用原始详情；仓库动态不影响排序。
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[VeriPower](../../resources/verification-debugging/veripower.md)**<br>提供面向 Coding Agent 的插件，在共享需求和产物依赖下迭代芯片设计、验证与 PPA 检查。 | [RTL](../../resources/tags/rtl.md) · [验证](../../resources/tags/verification.md) · [PPA / QoR](../../resources/tags/ppa.md) · [工具调用](../../resources/tags/tool-use.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 · 跨方向索引 | [论文](https://arxiv.org/abs/2612.01084) | 1. [chipweaver/veripower](https://github.com/chipweaver/veripower)<br><br>2. [chipweaver/veripower-bench](https://github.com/chipweaver/veripower-bench) | 1. —<br><br>2. — | 1. 指标暂不可用<br><br>2. 指标暂不可用 |
+| **[Beyond Equivalence](../../resources/architecture-hls-codesign/beyond-equivalence.md)**<br>研究任务级验证下的 LLM Agent RTL 优化，在允许改变时序和内部架构的同时评估面积、运行时间与能耗。 | [RTL](../../resources/tags/rtl.md) · [架构探索](../../resources/tags/architecture.md) · [PPA / QoR](../../resources/tags/ppa.md) · [工具调用](../../resources/tags/tool-use.md) · [评测](../../resources/tags/evaluation.md)<br>论文 | [论文](https://arxiv.org/abs/2612.01783) | — | — | — |
+
 ## 2026-11
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |

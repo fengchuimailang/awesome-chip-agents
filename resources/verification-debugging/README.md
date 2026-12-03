@@ -6,6 +6,14 @@
 
 Newest publication month first. Cross-references share the original record; repository activity does not affect ordering.
 
+## 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[VeriScope](../../resources/rtl-generation/veriscope.md)**<br>Benchmarks 568 Verilog tasks with functional execution plus RTL- and artifact-level review using waveform and circuit evidence. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md) · [Verification](../../resources/tags/verification.md)<br>Paper / Benchmark / dataset · cross-reference | [Paper](https://arxiv.org/abs/2612.01356) | [zwpride/VeriScope](https://github.com/zwpride/VeriScope) | — | Metadata unavailable |
+| **[VeriPower](../../resources/verification-debugging/veripower.md)**<br>Provides a coding-agent plugin that iterates chip design, verification, and PPA checks under shared requirements and artifact dependencies. | [RTL](../../resources/tags/rtl.md) · [Verification](../../resources/tags/verification.md) · [PPA / QoR](../../resources/tags/ppa.md) · [Tool use](../../resources/tags/tool-use.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Open-source project | [Paper](https://arxiv.org/abs/2612.01084) | 1. [chipweaver/veripower](https://github.com/chipweaver/veripower)<br><br>2. [chipweaver/veripower-bench](https://github.com/chipweaver/veripower-bench) | 1. —<br><br>2. — | 1. Metadata unavailable<br><br>2. Metadata unavailable |
+| **[Beyond Equivalence](../../resources/architecture-hls-codesign/beyond-equivalence.md)**<br>Studies LLM-agent RTL optimization under task-level verification, allowing schedule and internal architecture changes while measuring area, runtime, and energy. | [RTL](../../resources/tags/rtl.md) · [Architecture exploration](../../resources/tags/architecture.md) · [PPA / QoR](../../resources/tags/ppa.md) · [Tool use](../../resources/tags/tool-use.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper · cross-reference | [Paper](https://arxiv.org/abs/2612.01783) | — | — | — |
+
 ## 2026-11
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
