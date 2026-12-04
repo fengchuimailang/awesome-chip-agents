@@ -6,6 +6,12 @@
 
 Newest publication month first. Cross-references share the original record; repository activity does not affect ordering.
 
+## 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[svlang-sdk](../../resources/agent-infrastructure/svlang-sdk.md)**<br>Describes a shared incremental hardware compiler SDK with MCP tools for agent access to design hierarchy, connectivity, lint and transactional edits. | [Infrastructure](../../resources/tags/infrastructure.md) · [Tool use](../../resources/tags/tool-use.md) · [RTL](../../resources/tags/rtl.md) · [Verification](../../resources/tags/verification.md)<br>Paper | [Paper](https://arxiv.org/abs/2612.03431) | — | — | — |
+
 ## 2026-11
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |

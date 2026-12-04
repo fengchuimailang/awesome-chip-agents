@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [TSUMIKI](../../resources/analog-rf/tsumiki.md) | 2026-12-02 | Analog and RF Design / 模拟与 RF 电路 |
 | [VeriScope](../../resources/rtl-generation/veriscope.md) | 2026-12-01 | RTL Generation and Editing / RTL 生成与编辑 |
 | [VeriPower](../../resources/verification-debugging/veripower.md) | 2026-12-01 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

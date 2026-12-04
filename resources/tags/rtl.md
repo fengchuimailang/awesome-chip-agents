@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [svlang-sdk](../../resources/agent-infrastructure/svlang-sdk.md) | 2026-12-02 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [VeriScope](../../resources/rtl-generation/veriscope.md) | 2026-12-01 | RTL Generation and Editing / RTL 生成与编辑 |
 | [VeriPower](../../resources/verification-debugging/veripower.md) | 2026-12-01 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Beyond Equivalence](../../resources/architecture-hls-codesign/beyond-equivalence.md) | 2026-12-01 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |

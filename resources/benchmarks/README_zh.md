@@ -4,14 +4,14 @@
 
 [首页](../../README_zh.md) · [English](README.md)
 
-共 38 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
+共 39 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
 
 | 方向 | 资源数 |
 | --- | ---: |
 | [RTL 生成与编辑](#rtl-generation) | 16 |
 | [验证、调试与规格推断](#verification-debugging) | 8 |
 | [物理设计与 EDA 流程](#physical-design) | 5 |
-| [模拟与 RF 电路](#analog-rf) | 3 |
+| [模拟与 RF 电路](#analog-rf) | 4 |
 | [架构探索、HLS 与软硬件协同设计](#architecture-hls-codesign) | 5 |
 | [板级、封装与系统设计](#board-system-design) | 1 |
 
@@ -159,6 +159,12 @@
 <a id="analog-rf"></a>
 
 ## 模拟与 RF 电路
+
+### 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>使用本地开源权重 LLM 生成模拟版图意图，经编译生成 GDS，并通过 DRC、LVS 和版图后仿真迭代验证。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.03056) | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | — | 指标暂不可用 |
 
 ### 2026-11
 

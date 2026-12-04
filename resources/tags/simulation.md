@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [Gradus](../../resources/verification-debugging/gradus.md) | 2026-12-02 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [ChipAgents analog design webinar](../../resources/analog-rf/chipagents-analog-webinar-2026.md) | 2026-12-01 | Analog and RF Design / 模拟与 RF 电路 |
 | [RTLuminate](../../resources/rtl-generation/rtluminate.md) | 2026-11-30 | RTL Generation and Editing / RTL 生成与编辑 |
 | [Kolpona](../../resources/rtl-generation/kolpona.md) | 2026-11-25 | RTL Generation and Editing / RTL 生成与编辑 |

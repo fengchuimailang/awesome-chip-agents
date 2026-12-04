@@ -6,6 +6,12 @@
 
 按发布月份倒序排列。跨方向索引共用原始详情；仓库动态不影响排序。
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>使用本地开源权重 LLM 生成模拟版图意图，经编译生成 GDS，并通过 DRC、LVS 和版图后仿真迭代验证。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 / 基准 / 数据集 · 跨方向索引 | [论文](https://arxiv.org/abs/2612.03056) | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | — | 指标暂不可用 |
+
 ## 2026-11
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |

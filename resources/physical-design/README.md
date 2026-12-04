@@ -6,6 +6,12 @@
 
 Newest publication month first. Cross-references share the original record; repository activity does not affect ordering.
 
+## 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>Generates analog layout intent with local open-weight LLMs, then compiles and verifies GDS through DRC, LVS and post-layout simulation. | [Analog / RF](../../resources/tags/analog-rf.md) · [Physical design](../../resources/tags/physical-design.md) · [Tool use](../../resources/tags/tool-use.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Open-source project / Benchmark / dataset · cross-reference | [Paper](https://arxiv.org/abs/2612.03056) | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | — | Metadata unavailable |
+
 ## 2026-11
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
