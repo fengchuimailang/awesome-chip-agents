@@ -10,13 +10,13 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>使用本地开源权重 LLM 生成模拟版图意图，经编译生成 GDS，并通过 DRC、LVS 和版图后仿真迭代验证。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 / 基准 / 数据集 · 跨方向索引 | [论文](https://arxiv.org/abs/2612.03056) | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | — | 指标暂不可用 |
+| **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>使用本地开源权重 LLM 生成模拟版图意图，经编译生成 GDS，并通过 DRC、LVS 和版图后仿真迭代验证。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 / 基准 / 数据集 · 跨方向索引 | [论文](https://arxiv.org/abs/2612.03056) · [引用: 0 · OpenAlex](https://openalex.org/W7242346233)<br>采集 2026-12-06 | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | 21 | 2026-12-06<br>采集 2026-12-06 |
 
 ## 2026-11
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[PILOT-Agent](../../resources/physical-design/pilot-agent.md)**<br>结合分阶段蒙特卡洛树搜索与 LLM 候选生成，调优物理设计流程以寻找满足约束的多目标 PPA 结果。 | [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [评测](../../resources/tags/evaluation.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>论文 | [论文](https://arxiv.org/abs/2611.37032) | — | — | — |
+| **[PILOT-Agent](../../resources/physical-design/pilot-agent.md)**<br>结合分阶段蒙特卡洛树搜索与 LLM 候选生成，调优物理设计流程以寻找满足约束的多目标 PPA 结果。 | [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [评测](../../resources/tags/evaluation.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>论文 | [论文](https://arxiv.org/abs/2611.37032) · [引用: 0 · OpenAlex](https://openalex.org/W7241608132)<br>采集 2026-12-06 | — | — | — |
 | **[HWRE-Bench](../../resources/verification-debugging/hwre-bench.md)**<br>提出面向硬件逆向工程 Agent 的早期基准，要求可执行交付物，并设置防止复制所给网表得分的对照。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [规格推断](../../resources/tags/specification.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 基准 / 数据集 · 跨方向索引 | [论文](https://arxiv.org/abs/2611.30422) · [引用: 0 · OpenAlex](https://openalex.org/W7239384586)<br>采集 2026-11-29 | — | — | — |
 | **[Meta-RTL](../../resources/physical-design/meta-rtl.md)**<br>在固定模型、EDA 流程和单设计预算的条件下，迭代优化 RTL 优化 Agent 的可执行搜索流程。 | [RTL](../../resources/tags/rtl.md) · [代码编辑](../../resources/tags/editing.md) · [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [评测](../../resources/tags/evaluation.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>论文 | [论文](https://arxiv.org/abs/2611.25891) · [引用: 0 · OpenAlex](https://openalex.org/W7237264229)<br>采集 2026-11-24 | — | — | — |
 
@@ -24,16 +24,16 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[LATCH](../../resources/physical-design/latch.md)**<br>在 16 个设计上研究用于 FPGA 布局布线后时序收敛的 LLM 编排策略。 | [FPGA](../../resources/tags/fpga.md) · [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [工具调用](../../resources/tags/tool-use.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2610.16625) · [引用: 0 · OpenAlex](https://openalex.org/W7221770318)<br>采集 2026-11-24 | [aprilaihub/LATCH](https://github.com/aprilaihub/LATCH) | 1 | 2026-10-14<br>采集 2026-11-29 |
-| **[CoreSmith](../../resources/physical-design/coresmith.md)**<br>通过 Agent 与工具反馈修复循环，编排规格、RTL、验证、综合和物理设计。 | [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [RTL](../../resources/tags/rtl.md) · [多 Agent](../../resources/tags/multi-agent.md) · [工具调用](../../resources/tags/tool-use.md)<br>开源项目 / 工具 / 平台 | — | [facebookexperimental/coresmith](https://github.com/facebookexperimental/coresmith) | 52 | 2026-11-14<br>采集 2026-11-29 |
+| **[LATCH](../../resources/physical-design/latch.md)**<br>在 16 个设计上研究用于 FPGA 布局布线后时序收敛的 LLM 编排策略。 | [FPGA](../../resources/tags/fpga.md) · [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [工具调用](../../resources/tags/tool-use.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2610.16625) · [引用: 0 · OpenAlex](https://openalex.org/W7221770318)<br>采集 2026-11-24 | [aprilaihub/LATCH](https://github.com/aprilaihub/LATCH) | 1 | 2026-10-14<br>采集 2026-12-06 |
+| **[CoreSmith](../../resources/physical-design/coresmith.md)**<br>通过 Agent 与工具反馈修复循环，编排规格、RTL、验证、综合和物理设计。 | [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [RTL](../../resources/tags/rtl.md) · [多 Agent](../../resources/tags/multi-agent.md) · [工具调用](../../resources/tags/tool-use.md)<br>开源项目 / 工具 / 平台 | — | [facebookexperimental/coresmith](https://github.com/facebookexperimental/coresmith) | 55 | 2026-11-14<br>采集 2026-12-06 |
 
 ## 2026-09
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[agentic-asic](../../resources/agent-infrastructure/agentic-asic.md)**<br>作为 MCP 客户端编排 RTL 审查、仿真、形式验证、综合、布局布线、GDS 检查及 FPGA 流程，并生成结构化报告。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [RTL](../../resources/tags/rtl.md) · [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 工具 / 平台 · 跨方向索引 | — | [zesun33/agentic-asic](https://github.com/zesun33/agentic-asic) | 1 | 2026-10-05<br>采集 2026-11-29 |
-| **[PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md)**<br>以验证器引导的 Agent 进行宏单元布局，并提供使用布线后 PPA 与 DRC 评测的开放基准。 | [物理设计](../../resources/tags/physical-design.md) · [多 Agent](../../resources/tags/multi-agent.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.21263) · [引用: 1 · OpenAlex](https://openalex.org/W7213876703)<br>采集 2026-11-24 | [fenggev56/PlaceReasoner-Beta](https://github.com/fenggev56/PlaceReasoner-Beta) | 4 | 2026-10-22<br>采集 2026-11-29 |
-| **[GRADE-RTL](../../resources/rtl-generation/grade-rtl.md)**<br>评测生成 RTL 的代码和配套材料，覆盖功能等价、模块完整性和 QoR，而不只是编译。 | [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 · 跨方向索引 | [论文](https://arxiv.org/abs/2609.25335) · [引用: 1 · OpenAlex](https://openalex.org/W7214100608)<br>采集 2026-11-24 | [hsc-research/GRADE-RTL](https://github.com/hsc-research/GRADE-RTL) | 0 | 2026-11-29<br>采集 2026-11-29 |
+| **[agentic-asic](../../resources/agent-infrastructure/agentic-asic.md)**<br>作为 MCP 客户端编排 RTL 审查、仿真、形式验证、综合、布局布线、GDS 检查及 FPGA 流程，并生成结构化报告。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [RTL](../../resources/tags/rtl.md) · [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 工具 / 平台 · 跨方向索引 | — | [zesun33/agentic-asic](https://github.com/zesun33/agentic-asic) | 1 | 2026-10-05<br>采集 2026-12-06 |
+| **[PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md)**<br>以验证器引导的 Agent 进行宏单元布局，并提供使用布线后 PPA 与 DRC 评测的开放基准。 | [物理设计](../../resources/tags/physical-design.md) · [多 Agent](../../resources/tags/multi-agent.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.21263) · [引用: 1 · OpenAlex](https://openalex.org/W7213876703)<br>采集 2026-11-24 | [fenggev56/PlaceReasoner-Beta](https://github.com/fenggev56/PlaceReasoner-Beta) | 5 | 2026-10-22<br>采集 2026-12-06 |
+| **[GRADE-RTL](../../resources/rtl-generation/grade-rtl.md)**<br>评测生成 RTL 的代码和配套材料，覆盖功能等价、模块完整性和 QoR，而不只是编译。 | [RTL](../../resources/tags/rtl.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 · 跨方向索引 | [论文](https://arxiv.org/abs/2609.25335) · [引用: 1 · OpenAlex](https://openalex.org/W7214100608)<br>采集 2026-11-24 | [hsc-research/GRADE-RTL](https://github.com/hsc-research/GRADE-RTL) | 0 | 2026-11-29<br>采集 2026-12-06 |
 
 ## 2026-08
 
@@ -45,7 +45,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[hw-agent-tooling](../../resources/agent-infrastructure/hw-agent-tooling.md)**<br>硬件 Agent 工具组合的入口页，链接九个分别发布的 RTL、验证、物理设计、FPGA 与 SPICE MCP 服务。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [综述 / 教程](../../resources/tags/overview.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 综述 / 教程 · 跨方向索引 | — | [zesun33/hw-agent-tooling](https://github.com/zesun33/hw-agent-tooling) | 0 | 2026-10-05<br>采集 2026-11-29 |
+| **[hw-agent-tooling](../../resources/agent-infrastructure/hw-agent-tooling.md)**<br>硬件 Agent 工具组合的入口页，链接九个分别发布的 RTL、验证、物理设计、FPGA 与 SPICE MCP 服务。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [综述 / 教程](../../resources/tags/overview.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 综述 / 教程 · 跨方向索引 | — | [zesun33/hw-agent-tooling](https://github.com/zesun33/hw-agent-tooling) | 0 | 2026-10-05<br>采集 2026-12-06 |
 | **[PDAgent-Bench](../../resources/physical-design/pdagent-bench.md)**<br>评测 VLSI 物理设计工作流中的上下文 grounding、任务执行和 Agent 架构选择。 | [物理设计](../../resources/tags/physical-design.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2606.17253) · [引用: 10 · OpenAlex](https://openalex.org/W7164992111)<br>采集 2026-11-24 | — | — | — |
 
 ## 2026-05
@@ -65,7 +65,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[OpenROAD MCP](../../resources/agent-infrastructure/openroad-mcp.md)**<br>通过 MCP 会话、Tcl 命令、指标和报告图像检查，将 Agent 连接到 OpenROAD 与 ORFS。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 工具 / 平台 · 跨方向索引 | — | [The-OpenROAD-Project/OpenROAD-MCP](https://github.com/The-OpenROAD-Project/OpenROAD-MCP) | 39 | 2026-11-23<br>采集 2026-11-29 |
+| **[OpenROAD MCP](../../resources/agent-infrastructure/openroad-mcp.md)**<br>通过 MCP 会话、Tcl 命令、指标和报告图像检查，将 Agent 连接到 OpenROAD 与 ORFS。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 工具 / 平台 · 跨方向索引 | — | [The-OpenROAD-Project/OpenROAD-MCP](https://github.com/The-OpenROAD-Project/OpenROAD-MCP) | 40 | 2026-12-03<br>采集 2026-12-06 |
 
 ## 2026 · 月份待核实
 
@@ -85,33 +85,33 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[MCP4EDA](../../resources/agent-infrastructure/mcp4eda.md)**<br>基于 MCP 的 RTL-to-GDSII 框架，集成综合、仿真、OpenLane，并利用后端反馈优化综合。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [RTL](../../resources/tags/rtl.md) · [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>论文 / 开源项目 / 工具 / 平台 · 跨方向索引 | [论文](https://arxiv.org/abs/2507.19570) | [NellyW8/MCP4EDA](https://github.com/NellyW8/MCP4EDA) | 113 | 2025-07-29<br>采集 2026-11-29 |
+| **[MCP4EDA](../../resources/agent-infrastructure/mcp4eda.md)**<br>基于 MCP 的 RTL-to-GDSII 框架，集成综合、仿真、OpenLane，并利用后端反馈优化综合。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [RTL](../../resources/tags/rtl.md) · [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>论文 / 开源项目 / 工具 / 平台 · 跨方向索引 | [论文](https://arxiv.org/abs/2507.19570) | [NellyW8/MCP4EDA](https://github.com/NellyW8/MCP4EDA) | 114 | 2025-07-29<br>采集 2026-12-06 |
 
 ## 2025-06
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[ORFS-agent](../../resources/physical-design/orfs-agent.md)**<br>使用 LLM Agent 迭代调整 OpenROAD Flow Scripts 参数，以改善物理设计指标。 | [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 | [论文](https://arxiv.org/abs/2506.08332) | [ABKGroup/ORFS-Agent](https://github.com/ABKGroup/ORFS-Agent) | 40 | 2026-06-18<br>采集 2026-11-29 |
+| **[ORFS-agent](../../resources/physical-design/orfs-agent.md)**<br>使用 LLM Agent 迭代调整 OpenROAD Flow Scripts 参数，以改善物理设计指标。 | [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 | [论文](https://arxiv.org/abs/2506.08332) | [ABKGroup/ORFS-Agent](https://github.com/ABKGroup/ORFS-Agent) | 40 | 2026-06-18<br>采集 2026-12-06 |
 
 ## 2025 · 月份待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[OpenROAD Agent](../../resources/physical-design/openroad-agent.md)**<br>生成 OpenROAD 脚本，并根据工具反馈自动修正。 | [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 开源项目 | — | [OpenROAD-Assistant/OpenROAD-Agent](https://github.com/OpenROAD-Assistant/OpenROAD-Agent) | 39 | 2025-07-24<br>采集 2026-11-29 |
+| **[OpenROAD Agent](../../resources/physical-design/openroad-agent.md)**<br>生成 OpenROAD 脚本，并根据工具反馈自动修正。 | [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 开源项目 | — | [OpenROAD-Assistant/OpenROAD-Agent](https://github.com/OpenROAD-Assistant/OpenROAD-Agent) | 39 | 2025-07-24<br>采集 2026-12-06 |
 
 ## 2024 · 月份待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[ChatEDA](../../resources/physical-design/chateda.md)**<br>使用 LLM Agent 分解 EDA 任务、生成脚本并执行从 RTL 到 GDSII 的设计流程。 | [EDA 流程](../../resources/tags/eda-flow.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 开源项目 | [论文](https://doi.org/10.1109/TCAD.2024.3383347) · [引用: 335 · OpenAlex](https://openalex.org/W4393305455)<br>采集 2026-11-24 | [wuhy68/ChatEDA](https://github.com/wuhy68/ChatEDA) | 65 | 2025-05-21<br>采集 2026-11-29 |
+| **[ChatEDA](../../resources/physical-design/chateda.md)**<br>使用 LLM Agent 分解 EDA 任务、生成脚本并执行从 RTL 到 GDSII 的设计流程。 | [EDA 流程](../../resources/tags/eda-flow.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 开源项目 | [论文](https://doi.org/10.1109/TCAD.2024.3383347) · [引用: 335 · OpenAlex](https://openalex.org/W4393305455)<br>采集 2026-11-24 | [wuhy68/ChatEDA](https://github.com/wuhy68/ChatEDA) | 65 | 2025-05-21<br>采集 2026-12-06 |
 
 ## 日期待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[OpenROAD](../../resources/physical-design/openroad.md)**<br>开源 RTL-to-GDS 流程及研究平台，供 Agent 芯片设计和优化项目使用。 | [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [基础设施](../../resources/tags/infrastructure.md)<br>开源项目 | — | [The-OpenROAD-Project/OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) | 3,333 | 2026-11-29<br>采集 2026-11-29 |
-| **[DRCHealer](../../resources/physical-design/drchealer.md)**<br>面向物理验证的研究原型，将自然语言设计规则转换为 KLayout DRC 脚本，诊断 GDSII 违规，并执行有次数限制且重新验证的几何修复。 | [物理设计](../../resources/tags/physical-design.md) · [DRC](../../resources/tags/drc.md) · [验证](../../resources/tags/verification.md) · [工具调用](../../resources/tags/tool-use.md)<br>开源项目 | — | [burcgokden/DRCHealer](https://github.com/burcgokden/DRCHealer) | 1 | 2026-07-24<br>采集 2026-11-29 |
-| **[CircuitNet](../../resources/physical-design/circuitnet.md)**<br>开源 EDA 数据集，涵盖拥塞、DRC、IR drop 和时序预测等任务，可用于物理设计机器学习评测，但本身不是 Agent 基准。 | [物理设计](../../resources/tags/physical-design.md) · [数据集](../../resources/tags/dataset.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | — | [circuitnet/CircuitNet](https://github.com/circuitnet/CircuitNet) | 522 | 2026-05-17<br>采集 2026-11-29 |
+| **[OpenROAD](../../resources/physical-design/openroad.md)**<br>开源 RTL-to-GDS 流程及研究平台，供 Agent 芯片设计和优化项目使用。 | [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [基础设施](../../resources/tags/infrastructure.md)<br>开源项目 | — | [The-OpenROAD-Project/OpenROAD](https://github.com/The-OpenROAD-Project/OpenROAD) | 3,357 | 2026-12-06<br>采集 2026-12-06 |
+| **[DRCHealer](../../resources/physical-design/drchealer.md)**<br>面向物理验证的研究原型，将自然语言设计规则转换为 KLayout DRC 脚本，诊断 GDSII 违规，并执行有次数限制且重新验证的几何修复。 | [物理设计](../../resources/tags/physical-design.md) · [DRC](../../resources/tags/drc.md) · [验证](../../resources/tags/verification.md) · [工具调用](../../resources/tags/tool-use.md)<br>开源项目 | — | [burcgokden/DRCHealer](https://github.com/burcgokden/DRCHealer) | 1 | 2026-07-24<br>采集 2026-12-06 |
+| **[CircuitNet](../../resources/physical-design/circuitnet.md)**<br>开源 EDA 数据集，涵盖拥塞、DRC、IR drop 和时序预测等任务，可用于物理设计机器学习评测，但本身不是 Agent 基准。 | [物理设计](../../resources/tags/physical-design.md) · [数据集](../../resources/tags/dataset.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | — | [circuitnet/CircuitNet](https://github.com/circuitnet/CircuitNet) | 522 | 2026-05-17<br>采集 2026-12-06 |
 | **[Cadence InnoStack](../../resources/physical-design/cadence-innostack.md)**<br>Cadence 所述的数字实现与签核 Agent 工作流，覆盖从综合到布局布线的流程。 | [商业平台](../../resources/tags/commercial.md) · [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>工具 / 平台 | [原始来源](https://www.cadence.com/en_US/home/tools/system-design-and-verification/innostack-ai-superagent.html) | — | — | — |
 
 # 相关动态与视频

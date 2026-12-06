@@ -77,7 +77,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [NellyW8/MCP4EDA](https://github.com/NellyW8/MCP4EDA) | 113 | 2025-07-29T15:06:21Z | 2026-11-29T22:35:32Z | Snapshot / 快照 |
+| [NellyW8/MCP4EDA](https://github.com/NellyW8/MCP4EDA) | 114 | 2025-07-29T15:06:21Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

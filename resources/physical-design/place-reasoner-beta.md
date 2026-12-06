@@ -69,7 +69,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [fenggev56/PlaceReasoner-Beta](https://github.com/fenggev56/PlaceReasoner-Beta) | 4 | 2026-10-22T20:20:37Z | 2026-11-29T22:35:32Z | Snapshot / 快照 |
+| [fenggev56/PlaceReasoner-Beta](https://github.com/fenggev56/PlaceReasoner-Beta) | 5 | 2026-10-22T20:20:37Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

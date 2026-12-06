@@ -12,6 +12,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "afra": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.35233",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7241585331",
+    "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
+    "fetch_error": null
+  },
   "agentic-architect": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2604.25083",
@@ -145,6 +158,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "beyond-equivalence": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.01783",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7242178664",
+    "title": "Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
+    "fetch_error": null
+  },
   "chateda": {
     "provider": "openalex",
     "doi": "10.1109/tcad.2024.3383347",
@@ -169,6 +195,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "chiparc": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.37679",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7241627017",
+    "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
     "fetch_error": null
   },
   "chipbench": {
@@ -393,6 +432,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "gradus": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.03410",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7242391663",
+    "title": "Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
     "fetch_error": null
   },
   "hiersva": {
@@ -643,6 +695,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "pilot-agent": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.37032",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7241608132",
+    "title": "Phase-Aware Monte Carlo Tree Search with LLM-Guided Proposal for Multi-Objective Physical Design Tuning",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
+    "fetch_error": null
+  },
   "place-reasoner-beta": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2609.21263",
@@ -742,6 +807,32 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "rtluminate": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.41490",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7241982456",
+    "title": "RTLuminate: Illuminating RTL Code Generation with Assertion Feedback",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
+    "fetch_error": null
+  },
+  "secrtl-bench": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.35437",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7241592910",
+    "title": "SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
+    "fetch_error": null
+  },
   "slic": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2611.13452",
@@ -789,6 +880,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "svlang-sdk": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.03431",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 1,
+    "url": "https://openalex.org/W7242446615",
+    "title": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
+    "fetch_error": null
+  },
   "tacs-rf": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2610.31882",
@@ -802,6 +906,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "theoremv": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.36857",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7241620260",
+    "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
+    "fetch_error": null
+  },
   "tracedse": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2610.07191",
@@ -813,6 +930,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "tsumiki": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.03056",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7242346233",
+    "title": "TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
     "fetch_error": null
   },
   "turtle": {
@@ -855,6 +985,32 @@
     "last_attempt_at": "2026-11-24T02:53:34Z",
     "status": "not-found",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "veripower": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.01084",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7242198707",
+    "title": "VeriPower: A Spiral Approach to Agentic Chip Design and Verification",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
+    "fetch_error": null
+  },
+  "veriscope": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.01356",
+    "last_attempt_at": "2026-12-06T22:43:10Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7242122452",
+    "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-06T22:43:10Z",
     "fetch_error": null
   },
   "waveformqa": {

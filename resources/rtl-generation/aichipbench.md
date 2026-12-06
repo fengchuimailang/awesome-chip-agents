@@ -54,7 +54,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [frontiereval/AIChipBench](https://github.com/frontiereval/AIChipBench) | 5 | 2026-11-25T23:15:04Z | 2026-11-30T01:27:46Z | Snapshot / 快照 |
+| [frontiereval/AIChipBench](https://github.com/frontiereval/AIChipBench) | 5 | 2026-11-25T23:15:04Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

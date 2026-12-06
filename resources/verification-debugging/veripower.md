@@ -51,12 +51,23 @@
 - **Repository / 仓库：** [VeriPower open-source agent workflow](https://github.com/chipweaver/veripower)
 - **Repository / 仓库：** [VeriPower benchmark suite](https://github.com/chipweaver/veripower-bench)
 
+## Paper citations / 论文引用
+
+- **OpenAlex：** [0 citations / 次引用](https://openalex.org/W7242198707)
+- **DOI：** [10.48550/arxiv.2612.01084](https://doi.org/10.48550/arxiv.2612.01084)
+- **Fetched (UTC) / 采集时间：** 2026-12-06T22:43:10Z
+- **Indexed in / 收录来源：** arXiv
+
+Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
+
+按 DOI 精确匹配 OpenAlex，包含 arXiv 预印本。引用量受收录范围和发表时间影响，不代表质量评分或已通过同行评审。
+
 ## Repository activity / 仓库动态
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [chipweaver/veripower](https://github.com/chipweaver/veripower) | — | — | — | Unavailable / 暂不可用 |
-| [chipweaver/veripower-bench](https://github.com/chipweaver/veripower-bench) | — | — | — | Unavailable / 暂不可用 |
+| [chipweaver/veripower](https://github.com/chipweaver/veripower) | 14 | 2026-12-04T09:17:28Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
+| [chipweaver/veripower-bench](https://github.com/chipweaver/veripower-bench) | 3 | 2026-09-07T15:21:15Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

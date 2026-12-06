@@ -50,7 +50,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 497 | 2025-07-14T21:47:51Z | 2026-11-29T22:35:32Z | Snapshot / 快照 |
+| [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 499 | 2025-07-14T21:47:51Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 
