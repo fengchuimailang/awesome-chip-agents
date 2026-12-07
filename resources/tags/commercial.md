@@ -8,12 +8,16 @@
 | --- | --- | --- |
 | [Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [OpenAI chip design progress](../../resources/agent-infrastructure/openai-chip-design-2026.md) | 2026-11-18 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [GOWIN FabricPilot](../../resources/agent-infrastructure/gowin-fabricpilot.md) | 2026-11-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ChipAgents IC-star](../../resources/agent-infrastructure/chipagents-ic-star-announcement.md) | 2026-10-27 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Cadence Maestro](../../resources/agent-infrastructure/cadence-maestro-announcement.md) | 2026-10-26 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [QuartusIQ](../../resources/agent-infrastructure/quartusiq.md) | 2026-10-21 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [GPT-Synopsys partnership](../../resources/agent-infrastructure/gpt-synopsys-announcement.md) | 2026-09-30 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [AMD Ross](../../resources/agent-infrastructure/amd-ross.md) | 2026-09-30 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [AgentEngineer / Autopilot announcement](../../resources/agent-infrastructure/agentengineer-autopilot-announcement.md) | 2026-09-28 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Vivado MCP Server](../../resources/agent-infrastructure/vivado-mcp-server.md) | 2026-09-25 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ChipStack RTL / PPA announcement](../../resources/rtl-generation/chipstack-rtl-announcement.md) | 2026-09-22 | RTL Generation and Editing / RTL 生成与编辑 |
+| [Lattice Prompt](../../resources/agent-infrastructure/lattice-prompt.md) | 2026-09-16 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Synopsys / AMD / Microsoft](../../resources/physical-design/synopsys-amd-microsoft-2026.md) | 2026-07-27 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [ChipStack early access](../../resources/rtl-generation/chipstack-early-access.md) | 2026-02 | RTL Generation and Editing / RTL 生成与编辑 |
 | [Synopsys AgentEngineer / Autopilot](../../resources/agent-infrastructure/synopsys-agentengineer.md) | 2026 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

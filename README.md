@@ -33,7 +33,7 @@ Each record has one primary direction. Cross-references link to the same detail 
 | [Physical Design and EDA Flows](resources/physical-design/README.md) | 16 |
 | [Analog and RF Design](resources/analog-rf/README.md) | 11 |
 | [Architecture, HLS and Hardware/Software Co-design](resources/architecture-hls-codesign/README.md) | 20 |
-| [Agent Infrastructure and Overviews](resources/agent-infrastructure/README.md) | 27 |
+| [Agent Infrastructure and Overviews](resources/agent-infrastructure/README.md) | 33 |
 | [Board, Packaging and System Design](resources/board-system-design/README.md) | 5 |
 
 ## Other Indexes

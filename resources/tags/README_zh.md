@@ -19,7 +19,7 @@
 | [物理设计](physical-design.md) | 21 |
 | [PPA / QoR](ppa.md) | 23 |
 | [DRC](drc.md) | 3 |
-| [EDA 流程](eda-flow.md) | 34 |
+| [EDA 流程](eda-flow.md) | 40 |
 | [模拟 / RF](analog-rf.md) | 18 |
 | [电路尺寸优化](sizing.md) | 5 |
 | [架构探索](architecture.md) | 16 |
@@ -29,17 +29,17 @@
 | [FPGA](fpga.md) | 8 |
 | [仓库级任务](repository-level.md) | 4 |
 | [多 Agent](multi-agent.md) | 29 |
-| [工具调用](tool-use.md) | 52 |
+| [工具调用](tool-use.md) | 58 |
 | [记忆与经验](memory.md) | 3 |
-| [基础设施](infrastructure.md) | 30 |
+| [基础设施](infrastructure.md) | 36 |
 | [基准](benchmark.md) | 35 |
 | [数据集](dataset.md) | 10 |
 | [评测](evaluation.md) | 42 |
-| [商业平台](commercial.md) | 25 |
+| [商业平台](commercial.md) | 29 |
 | [综述 / 教程](overview.md) | 5 |
 | [板级 / PCB](board.md) | 4 |
 | [封装 / 3D IC](packaging.md) | 2 |
 | [系统设计](system.md) | 4 |
-| [厂商报告](vendor-report.md) | 46 |
+| [厂商报告](vendor-report.md) | 50 |
 | [公告](news.md) | 17 |
 | [演讲 / 视频](video.md) | 7 |
