@@ -10,6 +10,8 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
+| **[Agent Channel for KLayout](../../resources/agent-infrastructure/agent-channel-klayout.md)**<br>在 KLayout 中集成版图设计 Agent，提供参数化几何工具、视觉检查和 DRC 验证。 | [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [DRC](../../resources/tags/drc.md) · [基础设施](../../resources/tags/infrastructure.md)<br>开源项目 / 工具 / 平台 | — | [songtaoluo007-maker/agent-for-klayout](https://github.com/songtaoluo007-maker/agent-for-klayout) | — | 指标暂不可用 |
+| **[Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md)**<br>通过 MCP 桥接将 AI Agent 连接到 Cadence Virtuoso、Maestro、ViVA 和 Spectre，以检查设计、编辑和运行仿真。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [模拟 / RF](../../resources/tags/analog-rf.md) · [仿真](../../resources/tags/simulation.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 工具 / 平台 | — | [cottman99/virtuoso-agent-bridge](https://github.com/cottman99/virtuoso-agent-bridge) | — | 指标暂不可用 |
 | **[svlang-sdk](../../resources/agent-infrastructure/svlang-sdk.md)**<br>介绍共享的增量硬件编译器 SDK，通过 MCP 工具支持 Agent 查询设计层次、连接关系和 lint 结果，并执行事务式编辑。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [RTL](../../resources/tags/rtl.md) · [验证](../../resources/tags/verification.md)<br>论文 | [论文](https://arxiv.org/abs/2612.03431) · [引用: 1 · OpenAlex](https://openalex.org/W7242446615)<br>采集 2026-12-06 | — | — | — |
 
 ## 2026-11

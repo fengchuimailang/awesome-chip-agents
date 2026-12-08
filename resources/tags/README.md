@@ -6,38 +6,38 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 69 |
-| [Code generation](generation.md) | 22 |
+| [RTL](rtl.md) | 70 |
+| [Code generation](generation.md) | 23 |
 | [Code editing](editing.md) | 4 |
-| [Verification](verification.md) | 35 |
+| [Verification](verification.md) | 37 |
 | [Debugging](debugging.md) | 22 |
-| [Formal verification](formal.md) | 20 |
-| [Simulation](simulation.md) | 26 |
-| [Testbench](testbench.md) | 8 |
+| [Formal verification](formal.md) | 21 |
+| [Simulation](simulation.md) | 28 |
+| [Testbench](testbench.md) | 9 |
 | [Waveforms](waveform.md) | 11 |
 | [Specifications](specification.md) | 7 |
-| [Physical design](physical-design.md) | 21 |
-| [PPA / QoR](ppa.md) | 23 |
-| [DRC](drc.md) | 3 |
-| [EDA workflows](eda-flow.md) | 40 |
-| [Analog / RF](analog-rf.md) | 18 |
+| [Physical design](physical-design.md) | 24 |
+| [PPA / QoR](ppa.md) | 24 |
+| [DRC](drc.md) | 5 |
+| [EDA workflows](eda-flow.md) | 42 |
+| [Analog / RF](analog-rf.md) | 19 |
 | [Circuit sizing](sizing.md) | 5 |
 | [Architecture exploration](architecture.md) | 16 |
 | [HLS](hls.md) | 6 |
 | [HW/SW co-design](codesign.md) | 6 |
 | [RISC-V](risc-v.md) | 5 |
-| [FPGA](fpga.md) | 8 |
+| [FPGA](fpga.md) | 9 |
 | [Repository-level tasks](repository-level.md) | 4 |
 | [Multi-agent](multi-agent.md) | 29 |
-| [Tool use](tool-use.md) | 58 |
+| [Tool use](tool-use.md) | 62 |
 | [Memory / experience](memory.md) | 3 |
-| [Infrastructure](infrastructure.md) | 36 |
+| [Infrastructure](infrastructure.md) | 38 |
 | [Benchmark](benchmark.md) | 35 |
 | [Dataset](dataset.md) | 10 |
-| [Evaluation](evaluation.md) | 42 |
+| [Evaluation](evaluation.md) | 45 |
 | [Commercial platform](commercial.md) | 29 |
 | [Overview / tutorial](overview.md) | 5 |
-| [Board / PCB](board.md) | 4 |
+| [Board / PCB](board.md) | 5 |
 | [Packaging / 3D IC](packaging.md) | 2 |
 | [System design](system.md) | 4 |
 | [Vendor-reported](vendor-report.md) | 50 |

@@ -6,6 +6,12 @@
 
 Newest publication month first. Cross-references share the original record; repository activity does not affect ordering.
 
+## 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[pcb-router](../../resources/board-system-design/pcb-router.md)**<br>Provides an agent-driven KiCad routing loop for BGA escape, FPGA pin swaps and bus routing, with KiCad DRC checks. | [Board / PCB](../../resources/tags/board.md) · [Physical design](../../resources/tags/physical-design.md) · [Tool use](../../resources/tags/tool-use.md) · [DRC](../../resources/tags/drc.md) · [FPGA](../../resources/tags/fpga.md)<br>Open-source project / Tool / platform | — | [embeddedci-com/pcb-router](https://github.com/embeddedci-com/pcb-router) | — | Metadata unavailable |
+
 ## 2026-03
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |

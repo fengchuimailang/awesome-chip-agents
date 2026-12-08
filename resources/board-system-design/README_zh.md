@@ -6,6 +6,12 @@
 
 按发布月份倒序排列。跨方向索引共用原始详情；仓库动态不影响排序。
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[pcb-router](../../resources/board-system-design/pcb-router.md)**<br>提供 Agent 驱动的 KiCad 布线循环，处理 BGA 扇出、FPGA 引脚交换和总线布线，并以 KiCad DRC 检查结果。 | [板级 / PCB](../../resources/tags/board.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [DRC](../../resources/tags/drc.md) · [FPGA](../../resources/tags/fpga.md)<br>开源项目 / 工具 / 平台 | — | [embeddedci-com/pcb-router](https://github.com/embeddedci-com/pcb-router) | — | 指标暂不可用 |
+
 ## 2026-03
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
