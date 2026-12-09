@@ -11,6 +11,7 @@
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
 | **[AION](../../resources/physical-design/aion.md)**<br>利用 LLM 绘制面向设计的 IHP SG13G2 标准单元，并通过形式验证、DRC、LVS 与可布线性检查后才纳入单元库。 | [物理设计](../../resources/tags/physical-design.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [PPA / QoR](../../resources/tags/ppa.md) · [评测](../../resources/tags/evaluation.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2612.07261) | [esl-epfl/aion_framework](https://github.com/esl-epfl/aion_framework) | — | 指标暂不可用 |
+| **[Agent Channel for KLayout](../../resources/physical-design/agent-for-klayout.md)**<br>KLayout 侧栏 Agent，支持参数化版图编辑、几何检查与 DRC。 | [物理设计](../../resources/tags/physical-design.md) · [DRC](../../resources/tags/drc.md) · [工具调用](../../resources/tags/tool-use.md)<br>开源项目 | — | [songtaoluo007-maker/agent-for-klayout](https://github.com/songtaoluo007-maker/agent-for-klayout) | — | 指标暂不可用 |
 | **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>使用本地开源权重 LLM 生成模拟版图意图，经编译生成 GDS，并通过 DRC、LVS 和版图后仿真迭代验证。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 / 基准 / 数据集 · 跨方向索引 | [论文](https://arxiv.org/abs/2612.03056) · [引用: 0 · OpenAlex](https://openalex.org/W7242346233)<br>采集 2026-12-06 | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | 21 | 2026-12-06<br>采集 2026-12-06 |
 
 ## 2026-11

@@ -4,14 +4,14 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-39 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+40 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
 | [RTL Generation and Editing](#rtl-generation) | 16 |
 | [Verification, Debugging and Specifications](#verification-debugging) | 8 |
 | [Physical Design and EDA Flows](#physical-design) | 5 |
-| [Analog and RF Design](#analog-rf) | 4 |
+| [Analog and RF Design](#analog-rf) | 5 |
 | [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 5 |
 | [Board, Packaging and System Design](#board-system-design) | 1 |
 
@@ -164,6 +164,7 @@
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
+| **[analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md)**<br>An agent skill for reviewing individual analog circuit benchmark items and their grading rubrics. | [Analog / RF](../../resources/tags/analog-rf.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Infrastructure](../../resources/tags/infrastructure.md)<br>Open-source project | — | [qpg93/analog-bench-audit](https://github.com/qpg93/analog-bench-audit) | — | Metadata unavailable |
 | **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>Generates analog layout intent with local open-weight LLMs, then compiles and verifies GDS through DRC, LVS and post-layout simulation. | [Analog / RF](../../resources/tags/analog-rf.md) · [Physical design](../../resources/tags/physical-design.md) · [Tool use](../../resources/tags/tool-use.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.03056) · [Citations: 0 · OpenAlex](https://openalex.org/W7242346233)<br>Fetched 2026-12-06 | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | 21 | 2026-12-06<br>Fetched 2026-12-06 |
 
 ### 2026-11

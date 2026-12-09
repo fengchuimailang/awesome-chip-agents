@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md) | 2026-12-08 | Analog and RF Design / 模拟与 RF 电路 |
 | [AION](../../resources/physical-design/aion.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [self-checking_tb_gen](../../resources/verification-debugging/self-checking-tb-gen.md) | 2026-12-06 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [LeanHardware](../../resources/verification-debugging/leanhardware.md) | 2026-12-03 | Verification, Debugging and Specifications / 验证、调试与规格推断 |

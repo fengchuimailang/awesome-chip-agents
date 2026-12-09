@@ -7,7 +7,9 @@
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
 | [pcb-router](../../resources/board-system-design/pcb-router.md) | 2026-12-07 | Board, Packaging and System Design / 板级、封装与系统设计 |
+| [EDA-RTL-Optimization-Agent](../../resources/rtl-generation/eda-rtl-optimization-agent.md) | 2026-12-07 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AION](../../resources/physical-design/aion.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [Agent Channel for KLayout](../../resources/physical-design/agent-for-klayout.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Agent Channel for KLayout](../../resources/agent-infrastructure/agent-channel-klayout.md) | 2026-12-07 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md) | 2026-12-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [TSUMIKI](../../resources/analog-rf/tsumiki.md) | 2026-12-02 | Analog and RF Design / 模拟与 RF 电路 |

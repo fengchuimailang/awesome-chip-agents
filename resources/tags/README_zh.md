@@ -6,21 +6,21 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 70 |
+| [RTL](rtl.md) | 71 |
 | [代码生成](generation.md) | 23 |
-| [代码编辑](editing.md) | 4 |
+| [代码编辑](editing.md) | 5 |
 | [验证](verification.md) | 37 |
 | [调试](debugging.md) | 22 |
-| [形式验证](formal.md) | 21 |
+| [形式验证](formal.md) | 22 |
 | [仿真](simulation.md) | 28 |
 | [测试平台](testbench.md) | 9 |
 | [波形分析](waveform.md) | 11 |
 | [规格推断](specification.md) | 7 |
-| [物理设计](physical-design.md) | 24 |
-| [PPA / QoR](ppa.md) | 24 |
-| [DRC](drc.md) | 5 |
+| [物理设计](physical-design.md) | 25 |
+| [PPA / QoR](ppa.md) | 25 |
+| [DRC](drc.md) | 6 |
 | [EDA 流程](eda-flow.md) | 42 |
-| [模拟 / RF](analog-rf.md) | 19 |
+| [模拟 / RF](analog-rf.md) | 20 |
 | [电路尺寸优化](sizing.md) | 5 |
 | [架构探索](architecture.md) | 16 |
 | [HLS](hls.md) | 6 |
@@ -29,12 +29,12 @@
 | [FPGA](fpga.md) | 9 |
 | [仓库级任务](repository-level.md) | 4 |
 | [多 Agent](multi-agent.md) | 29 |
-| [工具调用](tool-use.md) | 62 |
+| [工具调用](tool-use.md) | 64 |
 | [记忆与经验](memory.md) | 3 |
-| [基础设施](infrastructure.md) | 38 |
-| [基准](benchmark.md) | 35 |
+| [基础设施](infrastructure.md) | 39 |
+| [基准](benchmark.md) | 36 |
 | [数据集](dataset.md) | 10 |
-| [评测](evaluation.md) | 45 |
+| [评测](evaluation.md) | 46 |
 | [商业平台](commercial.md) | 29 |
 | [综述 / 教程](overview.md) | 5 |
 | [板级 / PCB](board.md) | 5 |

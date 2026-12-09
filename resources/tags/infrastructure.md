@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md) | 2026-12-08 | Analog and RF Design / 模拟与 RF 电路 |
 | [Agent Channel for KLayout](../../resources/agent-infrastructure/agent-channel-klayout.md) | 2026-12-07 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md) | 2026-12-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [svlang-sdk](../../resources/agent-infrastructure/svlang-sdk.md) | 2026-12-02 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

@@ -10,6 +10,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
+| **[analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md)**<br>用于审查单个模拟电路基准题目及其评分规则的 Agent skill。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [基础设施](../../resources/tags/infrastructure.md)<br>开源项目 | — | [qpg93/analog-bench-audit](https://github.com/qpg93/analog-bench-audit) | — | 指标暂不可用 |
 | **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>使用本地开源权重 LLM 生成模拟版图意图，经编译生成 GDS，并通过 DRC、LVS 和版图后仿真迭代验证。 | [模拟 / RF](../../resources/tags/analog-rf.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.03056) · [引用: 0 · OpenAlex](https://openalex.org/W7242346233)<br>采集 2026-12-06 | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | 21 | 2026-12-06<br>采集 2026-12-06 |
 
 ## 2026-11
