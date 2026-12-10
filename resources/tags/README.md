@@ -6,16 +6,16 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 71 |
+| [RTL](rtl.md) | 72 |
 | [Code generation](generation.md) | 23 |
 | [Code editing](editing.md) | 5 |
-| [Verification](verification.md) | 37 |
+| [Verification](verification.md) | 38 |
 | [Debugging](debugging.md) | 22 |
-| [Formal verification](formal.md) | 22 |
+| [Formal verification](formal.md) | 23 |
 | [Simulation](simulation.md) | 28 |
 | [Testbench](testbench.md) | 9 |
 | [Waveforms](waveform.md) | 11 |
-| [Specifications](specification.md) | 7 |
+| [Specifications](specification.md) | 8 |
 | [Physical design](physical-design.md) | 25 |
 | [PPA / QoR](ppa.md) | 25 |
 | [DRC](drc.md) | 6 |
@@ -34,7 +34,7 @@
 | [Infrastructure](infrastructure.md) | 39 |
 | [Benchmark](benchmark.md) | 36 |
 | [Dataset](dataset.md) | 10 |
-| [Evaluation](evaluation.md) | 46 |
+| [Evaluation](evaluation.md) | 47 |
 | [Commercial platform](commercial.md) | 29 |
 | [Overview / tutorial](overview.md) | 5 |
 | [Board / PCB](board.md) | 5 |

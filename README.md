@@ -29,7 +29,7 @@ Each record has one primary direction. Cross-references link to the same detail 
 | Direction | Primary resources |
 | --- | ---: |
 | [RTL Generation and Editing](resources/rtl-generation/README.md) | 34 |
-| [Verification, Debugging and Specifications](resources/verification-debugging/README.md) | 28 |
+| [Verification, Debugging and Specifications](resources/verification-debugging/README.md) | 29 |
 | [Physical Design and EDA Flows](resources/physical-design/README.md) | 18 |
 | [Analog and RF Design](resources/analog-rf/README.md) | 12 |
 | [Architecture, HLS and Hardware/Software Co-design](resources/architecture-hls-codesign/README.md) | 20 |

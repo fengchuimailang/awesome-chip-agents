@@ -6,16 +6,16 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 71 |
+| [RTL](rtl.md) | 72 |
 | [代码生成](generation.md) | 23 |
 | [代码编辑](editing.md) | 5 |
-| [验证](verification.md) | 37 |
+| [验证](verification.md) | 38 |
 | [调试](debugging.md) | 22 |
-| [形式验证](formal.md) | 22 |
+| [形式验证](formal.md) | 23 |
 | [仿真](simulation.md) | 28 |
 | [测试平台](testbench.md) | 9 |
 | [波形分析](waveform.md) | 11 |
-| [规格推断](specification.md) | 7 |
+| [规格推断](specification.md) | 8 |
 | [物理设计](physical-design.md) | 25 |
 | [PPA / QoR](ppa.md) | 25 |
 | [DRC](drc.md) | 6 |
@@ -34,7 +34,7 @@
 | [基础设施](infrastructure.md) | 39 |
 | [基准](benchmark.md) | 36 |
 | [数据集](dataset.md) | 10 |
-| [评测](evaluation.md) | 46 |
+| [评测](evaluation.md) | 47 |
 | [商业平台](commercial.md) | 29 |
 | [综述 / 教程](overview.md) | 5 |
 | [板级 / PCB](board.md) | 5 |
