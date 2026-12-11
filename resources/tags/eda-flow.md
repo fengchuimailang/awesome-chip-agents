@@ -6,6 +6,8 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [TU/e Spike-1 chip-design case](../../resources/physical-design/tue-spike-1-chip-design-2026.md) | 2026-12-10 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [IIC-OSIC-MCP](../../resources/agent-infrastructure/iic-osic-mcp.md) | 2026-12-10 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [AION](../../resources/physical-design/aion.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md) | 2026-12-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

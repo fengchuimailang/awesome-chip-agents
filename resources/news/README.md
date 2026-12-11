@@ -8,6 +8,7 @@
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
+| **[TU/e Spike-1 chip-design case](../../resources/physical-design/tue-spike-1-chip-design-2026.md)**<br>TU/e reports using open-weight-model agents on Spike-1 across design and pre-fabrication checks for a RISC-V neuromorphic chip. | [Announcement](../../resources/tags/news.md) · [Tool use](../../resources/tags/tool-use.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Verification](../../resources/tags/verification.md) · [RISC-V](../../resources/tags/risc-v.md)<br>News / announcement | [Source](https://www.tue.nl/nieuws-en-evenementen/nieuwsoverzicht/10-12-2026-tue-ontwerpt-complete-neuromorfe-chip-met-hulp-van-ai-agents-op-eigen-supercomputer) | — | — | — |
 | **[Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md)**<br>Reports Synopsys AgentEngineer integration with NVIDIA Nemotron, NeMo evaluation and routing tools, and OpenShell for agentic EDA workflows. | [Announcement](../../resources/tags/news.md) · [Commercial platform](../../resources/tags/commercial.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Evaluation](../../resources/tags/evaluation.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | [Source](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA) | — | — | — |
 
 ## 2026-11

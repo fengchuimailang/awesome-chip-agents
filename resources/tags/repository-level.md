@@ -10,3 +10,4 @@
 | [HORIZON](../../resources/rtl-generation/horizon.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [HWE-Bench · Bug repair](../../resources/verification-debugging/hwe-bench-bug-repair.md) | 2026-04 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [RTL-Repo](../../resources/rtl-generation/rtl-repo.md) | 2024 | RTL Generation and Editing / RTL 生成与编辑 |
+| [verilog-agent-mcp-docker](../../resources/agent-infrastructure/verilog-agent-mcp-docker.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

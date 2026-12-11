@@ -31,9 +31,9 @@
 | [RTL 生成与编辑](resources/rtl-generation/README_zh.md) | 34 |
 | [验证、调试与规格推断](resources/verification-debugging/README_zh.md) | 29 |
 | [物理设计与 EDA 流程](resources/physical-design/README_zh.md) | 18 |
-| [模拟与 RF 电路](resources/analog-rf/README_zh.md) | 12 |
+| [模拟与 RF 电路](resources/analog-rf/README_zh.md) | 13 |
 | [架构探索、HLS 与软硬件协同设计](resources/architecture-hls-codesign/README_zh.md) | 20 |
-| [Agent 基础设施与综述](resources/agent-infrastructure/README_zh.md) | 35 |
+| [Agent 基础设施与综述](resources/agent-infrastructure/README_zh.md) | 37 |
 | [板级、封装与系统设计](resources/board-system-design/README_zh.md) | 6 |
 
 ## 其他入口

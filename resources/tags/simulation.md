@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [Graph-grounded Analog Testbench Agent](../../resources/analog-rf/graph-grounded-analog-testbench.md) | 2026-12-09 | Analog and RF Design / 模拟与 RF 电路 |
 | [Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md) | 2026-12-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [self-checking_tb_gen](../../resources/verification-debugging/self-checking-tb-gen.md) | 2026-12-06 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Gradus](../../resources/verification-debugging/gradus.md) | 2026-12-02 | Verification, Debugging and Specifications / 验证、调试与规格推断 |

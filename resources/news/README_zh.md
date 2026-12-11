@@ -8,6 +8,7 @@
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
+| **[TU/e Spike-1 chip-design case](../../resources/physical-design/tue-spike-1-chip-design-2026.md)**<br>TU/e 报告在 Spike-1 上运行开放权重模型 Agent，辅助 RISC-V 神经形态芯片设计与制造前检查。 | [公告](../../resources/tags/news.md) · [工具调用](../../resources/tags/tool-use.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [验证](../../resources/tags/verification.md) · [RISC-V](../../resources/tags/risc-v.md)<br>新闻 / 公告 | [原始来源](https://www.tue.nl/nieuws-en-evenementen/nieuwsoverzicht/10-12-2026-tue-ontwerpt-complete-neuromorfe-chip-met-hulp-van-ai-agents-op-eigen-supercomputer) | — | — | — |
 | **[Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md)**<br>介绍 Synopsys AgentEngineer 与 NVIDIA Nemotron、NeMo 评测和路由工具及 OpenShell 集成，用于 Agentic EDA 工作流。 | [公告](../../resources/tags/news.md) · [商业平台](../../resources/tags/commercial.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [评测](../../resources/tags/evaluation.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA) | — | — | — |
 
 ## 2026-11
