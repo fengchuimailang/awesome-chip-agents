@@ -64,7 +64,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [Cognitohazard/ltspice-mcp](https://github.com/Cognitohazard/ltspice-mcp) | 99 | 2026-12-01T15:36:53Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
+| [Cognitohazard/ltspice-mcp](https://github.com/Cognitohazard/ltspice-mcp) | 106 | 2026-12-13T13:40:25Z | 2026-12-14T06:13:41Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

@@ -54,7 +54,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [Hana-ame/verilog-agent-mcp-docker](https://github.com/Hana-ame/verilog-agent-mcp-docker) | — | — | — | Unavailable / 暂不可用 |
+| [Hana-ame/verilog-agent-mcp-docker](https://github.com/Hana-ame/verilog-agent-mcp-docker) | 0 | 2026-12-10T22:50:56Z | 2026-12-14T06:13:41Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

@@ -6,13 +6,13 @@
       "repository": "cascode-ai/analog-canvas",
       "tag_prefix": "mcp-"
     },
-    "value": 9967,
+    "value": 11411,
     "period": "available-release-assets",
-    "asset_count": 604,
-    "release_count": 170,
+    "asset_count": 945,
+    "release_count": 196,
     "url": "https://github.com/cascode-ai/analog-canvas/releases",
-    "fetched_at": "2026-12-06T22:42:12Z",
-    "last_attempt_at": "2026-12-06T22:42:12Z",
+    "fetched_at": "2026-12-14T06:13:51Z",
+    "last_attempt_at": "2026-12-14T06:13:51Z",
     "fetch_error": null
   },
   "wavekit-mcp:pypi-month": {
@@ -22,11 +22,11 @@
       "package": "wavekit-mcp",
       "period": "month"
     },
-    "value": 94,
+    "value": 174,
     "period": "month",
     "url": "https://pypistats.org/api/packages/wavekit-mcp/recent",
-    "fetched_at": "2026-12-06T22:42:12Z",
-    "last_attempt_at": "2026-12-06T22:42:12Z",
+    "fetched_at": "2026-12-14T06:13:51Z",
+    "last_attempt_at": "2026-12-14T06:13:51Z",
     "fetch_error": null
   }
 }

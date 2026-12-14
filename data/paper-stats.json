@@ -90,6 +90,19 @@
     "fetched_at": "2026-11-30T01:27:47Z",
     "fetch_error": null
   },
+  "aion": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.07261",
+    "last_attempt_at": "2026-12-14T06:14:59Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7247340490",
+    "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-14T06:14:59Z",
+    "fetch_error": null
+  },
   "analogagent": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2603.23910",
@@ -114,6 +127,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "assertllm-agent": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.12814",
+    "last_attempt_at": "2026-12-14T06:14:59Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7249982948",
+    "title": "AssertLLM-Agent: From LLM-based Assertion Generation to Agentic Verification Improvement",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-14T06:14:59Z",
     "fetch_error": null
   },
   "autobench": {
@@ -447,6 +473,19 @@
     "fetched_at": "2026-12-06T22:43:10Z",
     "fetch_error": null
   },
+  "graph-grounded-analog-testbench": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.14480",
+    "last_attempt_at": "2026-12-14T06:14:59Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7250142059",
+    "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-14T06:14:59Z",
+    "fetch_error": null
+  },
   "hiersva": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2606.13706",
@@ -583,6 +622,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv",
     "fetched_at": "2026-11-29T22:36:39Z",
+    "fetch_error": null
+  },
+  "leanhardware": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.05355",
+    "last_attempt_at": "2026-12-14T06:14:59Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7242543115",
+    "title": "LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-14T06:14:59Z",
     "fetch_error": null
   },
   "llms-for-eda-survey": {

@@ -39,7 +39,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [yaoss96/eda-flow-bench](https://github.com/yaoss96/eda-flow-bench) | — | — | — | Unavailable / 暂不可用 |
+| [yaoss96/eda-flow-bench](https://github.com/yaoss96/eda-flow-bench) | 0 | 2026-12-14T00:05:32Z | 2026-12-14T06:13:41Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

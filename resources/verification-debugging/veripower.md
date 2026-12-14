@@ -66,8 +66,8 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [chipweaver/veripower](https://github.com/chipweaver/veripower) | 14 | 2026-12-04T09:17:28Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
-| [chipweaver/veripower-bench](https://github.com/chipweaver/veripower-bench) | 3 | 2026-09-07T15:21:15Z | 2026-12-06T22:42:05Z | Snapshot / 快照 |
+| [chipweaver/veripower](https://github.com/chipweaver/veripower) | 16 | 2026-12-13T05:25:24Z | 2026-12-14T06:13:41Z | Snapshot / 快照 |
+| [chipweaver/veripower-bench](https://github.com/chipweaver/veripower-bench) | 3 | 2026-09-07T15:21:15Z | 2026-12-14T06:13:41Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

@@ -10838,6 +10838,774 @@
       "retrieved_at": "2026-12-06T22:43:47Z",
       "nodes": [],
       "edges": []
+    },
+    "authors:aion": {
+      "url": "https://arxiv.org/abs/2612.07261",
+      "retrieved_at": "2026-12-14T06:14:59Z",
+      "nodes": [
+        {
+          "id": "person:aion:e629d7d4265b",
+          "kind": "person",
+          "label": [
+            "Quadri, Filippo",
+            "Quadri, Filippo"
+          ],
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "attributes": {
+            "identity_scope": "resource:aion",
+            "author_position": 1,
+            "listed_authors": 4
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.07261",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        },
+        {
+          "id": "person:aion:5ea6b9ec4884",
+          "kind": "person",
+          "label": [
+            "Schiavone, Davide",
+            "Schiavone, Davide"
+          ],
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "attributes": {
+            "identity_scope": "resource:aion",
+            "author_position": 2,
+            "listed_authors": 4
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.07261",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        },
+        {
+          "id": "person:aion:69ff177e7811",
+          "kind": "person",
+          "label": [
+            "Mallasén, David",
+            "Mallasén, David"
+          ],
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "attributes": {
+            "identity_scope": "resource:aion",
+            "author_position": 3,
+            "listed_authors": 4
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.07261",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:aion:e629d7d4265b",
+          "target": "resource:aion",
+          "date": null,
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.07261",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:aion:5ea6b9ec4884",
+          "target": "resource:aion",
+          "date": null,
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.07261",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:aion:69ff177e7811",
+          "target": "resource:aion",
+          "date": null,
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.07261",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:assertllm-agent": {
+      "url": "https://arxiv.org/abs/2612.12814",
+      "retrieved_at": "2026-12-14T06:14:59Z",
+      "nodes": [
+        {
+          "id": "person:assertllm-agent:823c87aa280f",
+          "kind": "person",
+          "label": [
+            "Fang, Wenji",
+            "Fang, Wenji"
+          ],
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "attributes": {
+            "identity_scope": "resource:assertllm-agent",
+            "author_position": 1,
+            "listed_authors": 10
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.12814",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        },
+        {
+          "id": "person:assertllm-agent:70408e2125f5",
+          "kind": "person",
+          "label": [
+            "Wu, Yuchao",
+            "Wu, Yuchao"
+          ],
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "attributes": {
+            "identity_scope": "resource:assertllm-agent",
+            "author_position": 2,
+            "listed_authors": 10
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.12814",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        },
+        {
+          "id": "person:assertllm-agent:f818f43352af",
+          "kind": "person",
+          "label": [
+            "Yan, Zhiyuan",
+            "Yan, Zhiyuan"
+          ],
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "attributes": {
+            "identity_scope": "resource:assertllm-agent",
+            "author_position": 3,
+            "listed_authors": 10
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.12814",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:assertllm-agent:823c87aa280f",
+          "target": "resource:assertllm-agent",
+          "date": null,
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.12814",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:assertllm-agent:70408e2125f5",
+          "target": "resource:assertllm-agent",
+          "date": null,
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.12814",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:assertllm-agent:f818f43352af",
+          "target": "resource:assertllm-agent",
+          "date": null,
+          "recorded_at": "2026-12-14T06:14:59Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.12814",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:14:59Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:graph-grounded-analog-testbench": {
+      "url": "https://arxiv.org/abs/2612.14480",
+      "retrieved_at": "2026-12-14T06:15:02Z",
+      "nodes": [
+        {
+          "id": "person:graph-grounded-analog-testbench:a91e91f08fc2",
+          "kind": "person",
+          "label": [
+            "Tu, Jiayi",
+            "Tu, Jiayi"
+          ],
+          "recorded_at": "2026-12-14T06:15:02Z",
+          "attributes": {
+            "identity_scope": "resource:graph-grounded-analog-testbench",
+            "author_position": 1,
+            "listed_authors": 7
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.14480",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:02Z"
+            }
+          ]
+        },
+        {
+          "id": "person:graph-grounded-analog-testbench:4c55548cf30b",
+          "kind": "person",
+          "label": [
+            "Tu, Jindong",
+            "Tu, Jindong"
+          ],
+          "recorded_at": "2026-12-14T06:15:02Z",
+          "attributes": {
+            "identity_scope": "resource:graph-grounded-analog-testbench",
+            "author_position": 2,
+            "listed_authors": 7
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.14480",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:02Z"
+            }
+          ]
+        },
+        {
+          "id": "person:graph-grounded-analog-testbench:e882bd62e10d",
+          "kind": "person",
+          "label": [
+            "Han, Baofu",
+            "Han, Baofu"
+          ],
+          "recorded_at": "2026-12-14T06:15:02Z",
+          "attributes": {
+            "identity_scope": "resource:graph-grounded-analog-testbench",
+            "author_position": 3,
+            "listed_authors": 7
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.14480",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:02Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:graph-grounded-analog-testbench:a91e91f08fc2",
+          "target": "resource:graph-grounded-analog-testbench",
+          "date": null,
+          "recorded_at": "2026-12-14T06:15:02Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.14480",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:02Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:graph-grounded-analog-testbench:4c55548cf30b",
+          "target": "resource:graph-grounded-analog-testbench",
+          "date": null,
+          "recorded_at": "2026-12-14T06:15:02Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.14480",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:02Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:graph-grounded-analog-testbench:e882bd62e10d",
+          "target": "resource:graph-grounded-analog-testbench",
+          "date": null,
+          "recorded_at": "2026-12-14T06:15:02Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.14480",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:02Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:leanhardware": {
+      "url": "https://arxiv.org/abs/2612.05355",
+      "retrieved_at": "2026-12-14T06:15:05Z",
+      "nodes": [
+        {
+          "id": "person:leanhardware:823c87aa280f",
+          "kind": "person",
+          "label": [
+            "Fang, Wenji",
+            "Fang, Wenji"
+          ],
+          "recorded_at": "2026-12-14T06:15:05Z",
+          "attributes": {
+            "identity_scope": "resource:leanhardware",
+            "author_position": 1,
+            "listed_authors": 14
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.05355",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:05Z"
+            }
+          ]
+        },
+        {
+          "id": "person:leanhardware:0071cbf721bf",
+          "kind": "person",
+          "label": [
+            "Yang, Ziyi",
+            "Yang, Ziyi"
+          ],
+          "recorded_at": "2026-12-14T06:15:05Z",
+          "attributes": {
+            "identity_scope": "resource:leanhardware",
+            "author_position": 2,
+            "listed_authors": 14
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.05355",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:05Z"
+            }
+          ]
+        },
+        {
+          "id": "person:leanhardware:40c3ea029e8b",
+          "kind": "person",
+          "label": [
+            "Xie, Peichen",
+            "Xie, Peichen"
+          ],
+          "recorded_at": "2026-12-14T06:15:05Z",
+          "attributes": {
+            "identity_scope": "resource:leanhardware",
+            "author_position": 3,
+            "listed_authors": 14
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.05355",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:05Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:leanhardware:823c87aa280f",
+          "target": "resource:leanhardware",
+          "date": null,
+          "recorded_at": "2026-12-14T06:15:05Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.05355",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:05Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:leanhardware:0071cbf721bf",
+          "target": "resource:leanhardware",
+          "date": null,
+          "recorded_at": "2026-12-14T06:15:05Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.05355",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:05Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:leanhardware:40c3ea029e8b",
+          "target": "resource:leanhardware",
+          "date": null,
+          "recorded_at": "2026-12-14T06:15:05Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.05355",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:05Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:ai4icer/ic-design-agent-skills": {
+      "url": "https://api.github.com/repos/ai4icer/ic-design-agent-skills",
+      "retrieved_at": "2026-12-14T06:15:08Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:auroraldiffraction/iic-osic-mcp": {
+      "url": "https://api.github.com/repos/AuroralDiffraction/IIC-OSIC-MCP",
+      "retrieved_at": "2026-12-14T06:15:09Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:chippareyner-glitch/eda-rtl-optimization-agent": {
+      "url": "https://api.github.com/repos/chippareyner-glitch/EDA-RTL-Optimization-Agent",
+      "retrieved_at": "2026-12-14T06:15:09Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:cottman99/virtuoso-agent-bridge": {
+      "url": "https://api.github.com/repos/cottman99/virtuoso-agent-bridge",
+      "retrieved_at": "2026-12-14T06:15:10Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:embeddedci-com/pcb-router": {
+      "url": "https://api.github.com/repos/embeddedci-com/pcb-router",
+      "retrieved_at": "2026-12-14T06:15:10Z",
+      "nodes": [
+        {
+          "id": "organization:github:265428875",
+          "kind": "organization",
+          "label": [
+            "embeddedci-com",
+            "embeddedci-com"
+          ],
+          "recorded_at": "2026-12-14T06:15:10Z",
+          "attributes": {
+            "github": "embeddedci-com",
+            "url": "https://github.com/embeddedci-com",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/embeddedci-com/pcb-router",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:10Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:embeddedci-com/pcb-router",
+          "target": "organization:github:265428875",
+          "recorded_at": "2026-12-14T06:15:10Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/embeddedci-com/pcb-router",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:10Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:enjoy-digital/litex": {
+      "url": "https://api.github.com/repos/enjoy-digital/litex",
+      "retrieved_at": "2026-12-14T06:15:11Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:esl-epfl/aion_framework": {
+      "url": "https://api.github.com/repos/esl-epfl/aion_framework",
+      "retrieved_at": "2026-12-14T06:15:11Z",
+      "nodes": [
+        {
+          "id": "organization:github:40383298",
+          "kind": "organization",
+          "label": [
+            "esl-epfl",
+            "esl-epfl"
+          ],
+          "recorded_at": "2026-12-14T06:15:11Z",
+          "attributes": {
+            "github": "esl-epfl",
+            "url": "https://github.com/esl-epfl",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/esl-epfl/aion_framework",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:11Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:esl-epfl/aion_framework",
+          "target": "organization:github:40383298",
+          "recorded_at": "2026-12-14T06:15:11Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/esl-epfl/aion_framework",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:11Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:hana-ame/verilog-agent-mcp-docker": {
+      "url": "https://api.github.com/repos/Hana-ame/verilog-agent-mcp-docker",
+      "retrieved_at": "2026-12-14T06:15:12Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:jaivardhanjain/self-checking_tb_gen": {
+      "url": "https://api.github.com/repos/JaivardhanJain/self-checking_tb_gen",
+      "retrieved_at": "2026-12-14T06:15:12Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:legendsew/rfic_design_agent_english_version": {
+      "url": "https://api.github.com/repos/legendsew/RFIC_Design_Agent_English_Version",
+      "retrieved_at": "2026-12-14T06:15:12Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:neosyn-logic/cg-agent-kit": {
+      "url": "https://api.github.com/repos/Neosyn-Logic/cg-agent-kit",
+      "retrieved_at": "2026-12-14T06:15:13Z",
+      "nodes": [
+        {
+          "id": "organization:github:247336844",
+          "kind": "organization",
+          "label": [
+            "Neosyn-Logic",
+            "Neosyn-Logic"
+          ],
+          "recorded_at": "2026-12-14T06:15:13Z",
+          "attributes": {
+            "github": "Neosyn-Logic",
+            "url": "https://github.com/Neosyn-Logic",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/Neosyn-Logic/cg-agent-kit",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:13Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:neosyn-logic/cg-agent-kit",
+          "target": "organization:github:247336844",
+          "recorded_at": "2026-12-14T06:15:13Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/Neosyn-Logic/cg-agent-kit",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:13Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:noetixai/openchipskills": {
+      "url": "https://api.github.com/repos/NoetixAI/OpenChipSkills",
+      "retrieved_at": "2026-12-14T06:15:13Z",
+      "nodes": [
+        {
+          "id": "organization:github:258862100",
+          "kind": "organization",
+          "label": [
+            "NoetixAI",
+            "NoetixAI"
+          ],
+          "recorded_at": "2026-12-14T06:15:13Z",
+          "attributes": {
+            "github": "NoetixAI",
+            "url": "https://github.com/NoetixAI",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/NoetixAI/OpenChipSkills",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:13Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:noetixai/openchipskills",
+          "target": "organization:github:258862100",
+          "recorded_at": "2026-12-14T06:15:13Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/NoetixAI/OpenChipSkills",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:13Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:qpg93/analog-bench-audit": {
+      "url": "https://api.github.com/repos/qpg93/analog-bench-audit",
+      "retrieved_at": "2026-12-14T06:15:14Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:songtaoluo007-maker/agent-for-klayout": {
+      "url": "https://api.github.com/repos/songtaoluo007-maker/agent-for-klayout",
+      "retrieved_at": "2026-12-14T06:15:16Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:xilinx/ross-ai-assistant": {
+      "url": "https://api.github.com/repos/Xilinx/ross-ai-assistant",
+      "retrieved_at": "2026-12-14T06:15:16Z",
+      "nodes": [
+        {
+          "id": "organization:github:3189299",
+          "kind": "organization",
+          "label": [
+            "Xilinx",
+            "Xilinx"
+          ],
+          "recorded_at": "2026-12-14T06:15:16Z",
+          "attributes": {
+            "github": "Xilinx",
+            "url": "https://github.com/Xilinx",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/Xilinx/ross-ai-assistant",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:16Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:xilinx/ross-ai-assistant",
+          "target": "organization:github:3189299",
+          "recorded_at": "2026-12-14T06:15:16Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/Xilinx/ross-ai-assistant",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-14T06:15:16Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:yangr8640-eng/veriboard-agent": {
+      "url": "https://api.github.com/repos/yangr8640-eng/veriboard-agent",
+      "retrieved_at": "2026-12-14T06:15:16Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:yaoss96/eda-flow-bench": {
+      "url": "https://api.github.com/repos/yaoss96/eda-flow-bench",
+      "retrieved_at": "2026-12-14T06:15:17Z",
+      "nodes": [],
+      "edges": []
     }
   }
 }
