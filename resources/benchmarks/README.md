@@ -4,13 +4,13 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-40 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+41 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
 | [RTL Generation and Editing](#rtl-generation) | 16 |
 | [Verification, Debugging and Specifications](#verification-debugging) | 8 |
-| [Physical Design and EDA Flows](#physical-design) | 5 |
+| [Physical Design and EDA Flows](#physical-design) | 6 |
 | [Analog and RF Design](#analog-rf) | 5 |
 | [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 5 |
 | [Board, Packaging and System Design](#board-system-design) | 1 |
@@ -125,6 +125,12 @@
 <a id="physical-design"></a>
 
 ## Physical Design and EDA Flows
+
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md)**<br>Provides measured OpenROAD tuning trajectories and offline analysis for comparing physical-design tuners, including LLM agents. | [Physical design](../../resources/tags/physical-design.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Open-source project / Benchmark / dataset | — | [yaoss96/eda-flow-bench](https://github.com/yaoss96/eda-flow-bench) | — | Metadata unavailable |
 
 ### 2026-09
 

@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [Agentic AI for IC Design on Windows](../../resources/agent-infrastructure/agentic-ic-design-windows.md) | 2026-12-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [TU/e Spike-1 chip-design case](../../resources/physical-design/tue-spike-1-chip-design-2026.md) | 2026-12-10 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [IIC-OSIC-MCP](../../resources/agent-infrastructure/iic-osic-mcp.md) | 2026-12-10 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [pcb-router](../../resources/board-system-design/pcb-router.md) | 2026-12-07 | Board, Packaging and System Design / 板级、封装与系统设计 |
@@ -58,12 +59,15 @@
 | [RTLFixer](../../resources/verification-debugging/rtlfixer.md) | 2023-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Virtuoso-Bridge-Lite](../../resources/agent-infrastructure/virtuoso-bridge-lite.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [verilog-agent-mcp-docker](../../resources/agent-infrastructure/verilog-agent-mcp-docker.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [VeriBoard](../../resources/board-system-design/veriboard-agent.md) | Unknown / 待核实 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [UCAgent](../../resources/verification-debugging/ucagent.md) | Unknown / 待核实 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Silogy / Viv](../../resources/verification-debugging/silogy-viv.md) | Unknown / 待核实 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [RFIC Design Agent](../../resources/analog-rf/rfic-design-agent.md) | Unknown / 待核实 | Analog and RF Design / 模拟与 RF 电路 |
 | [qucs-mcp](../../resources/agent-infrastructure/qucs-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Neosyn FPGA MCP](../../resources/agent-infrastructure/neosyn-fpga-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [MooresLabAI / MooreIP](../../resources/verification-debugging/mooreip.md) | Unknown / 待核实 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [LiteX MCP](../../resources/agent-infrastructure/litex-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [IC Design Agent Skills](../../resources/agent-infrastructure/ic-design-agent-skills.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Flux.ai](../../resources/board-system-design/flux-ai.md) | Unknown / 待核实 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [eda-mcp (LittleBlackCQ)](../../resources/agent-infrastructure/eda-mcp-littleblackcq.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [EDA_MCP](../../resources/agent-infrastructure/eda-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

@@ -4,13 +4,13 @@
 
 [首页](../../README_zh.md) · [English](README.md)
 
-共 40 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
+共 41 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
 
 | 方向 | 资源数 |
 | --- | ---: |
 | [RTL 生成与编辑](#rtl-generation) | 16 |
 | [验证、调试与规格推断](#verification-debugging) | 8 |
-| [物理设计与 EDA 流程](#physical-design) | 5 |
+| [物理设计与 EDA 流程](#physical-design) | 6 |
 | [模拟与 RF 电路](#analog-rf) | 5 |
 | [架构探索、HLS 与软硬件协同设计](#architecture-hls-codesign) | 5 |
 | [板级、封装与系统设计](#board-system-design) | 1 |
@@ -125,6 +125,12 @@
 <a id="physical-design"></a>
 
 ## 物理设计与 EDA 流程
+
+### 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md)**<br>提供 OpenROAD 调优实测轨迹和离线分析，用于比较包含 LLM Agent 在内的物理设计调优方法。 | [物理设计](../../resources/tags/physical-design.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 | — | [yaoss96/eda-flow-bench](https://github.com/yaoss96/eda-flow-bench) | — | 指标暂不可用 |
 
 ### 2026-09
 

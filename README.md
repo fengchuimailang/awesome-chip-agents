@@ -30,11 +30,11 @@ Each record has one primary direction. Cross-references link to the same detail 
 | --- | ---: |
 | [RTL Generation and Editing](resources/rtl-generation/README.md) | 34 |
 | [Verification, Debugging and Specifications](resources/verification-debugging/README.md) | 29 |
-| [Physical Design and EDA Flows](resources/physical-design/README.md) | 18 |
-| [Analog and RF Design](resources/analog-rf/README.md) | 13 |
+| [Physical Design and EDA Flows](resources/physical-design/README.md) | 19 |
+| [Analog and RF Design](resources/analog-rf/README.md) | 14 |
 | [Architecture, HLS and Hardware/Software Co-design](resources/architecture-hls-codesign/README.md) | 20 |
-| [Agent Infrastructure and Overviews](resources/agent-infrastructure/README.md) | 37 |
-| [Board, Packaging and System Design](resources/board-system-design/README.md) | 6 |
+| [Agent Infrastructure and Overviews](resources/agent-infrastructure/README.md) | 40 |
+| [Board, Packaging and System Design](resources/board-system-design/README.md) | 7 |
 
 ## Other Indexes
 
