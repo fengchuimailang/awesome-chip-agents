@@ -14,6 +14,7 @@
 | [Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Chip design and frontier models podcast](../../resources/agent-infrastructure/chip-design-frontier-models-podcast-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [PILOT-Agent](../../resources/physical-design/pilot-agent.md) | 2026-11-27 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [SiliconBench v1.0](../../resources/physical-design/siliconbench.md) | 2026-11-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Meta-RTL](../../resources/physical-design/meta-rtl.md) | 2026-11-19 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [OpenAI chip design progress](../../resources/agent-infrastructure/openai-chip-design-2026.md) | 2026-11-18 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [GOWIN FabricPilot](../../resources/agent-infrastructure/gowin-fabricpilot.md) | 2026-11-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

@@ -28,13 +28,13 @@
 
 | 方向 | 主要资源数 |
 | --- | ---: |
-| [RTL 生成与编辑](resources/rtl-generation/README_zh.md) | 34 |
+| [RTL 生成与编辑](resources/rtl-generation/README_zh.md) | 35 |
 | [验证、调试与规格推断](resources/verification-debugging/README_zh.md) | 29 |
-| [物理设计与 EDA 流程](resources/physical-design/README_zh.md) | 19 |
-| [模拟与 RF 电路](resources/analog-rf/README_zh.md) | 14 |
-| [架构探索、HLS 与软硬件协同设计](resources/architecture-hls-codesign/README_zh.md) | 20 |
+| [物理设计与 EDA 流程](resources/physical-design/README_zh.md) | 20 |
+| [模拟与 RF 电路](resources/analog-rf/README_zh.md) | 15 |
+| [架构探索、HLS 与软硬件协同设计](resources/architecture-hls-codesign/README_zh.md) | 21 |
 | [Agent 基础设施与综述](resources/agent-infrastructure/README_zh.md) | 40 |
-| [板级、封装与系统设计](resources/board-system-design/README_zh.md) | 7 |
+| [板级、封装与系统设计](resources/board-system-design/README_zh.md) | 9 |
 
 ## 其他入口
 

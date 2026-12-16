@@ -6,7 +6,10 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
+| [SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md) | 2026-12-15 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md) | 2026-12-14 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [DeepPCB](../../resources/board-system-design/deeppcb.md) | 2026-12-14 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [Graph-grounded Analog Testbench Agent](../../resources/analog-rf/graph-grounded-analog-testbench.md) | 2026-12-09 | Analog and RF Design / 模拟与 RF 电路 |
 | [AssertLLM-Agent](../../resources/verification-debugging/assertllm-agent.md) | 2026-12-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md) | 2026-12-08 | Analog and RF Design / 模拟与 RF 电路 |
@@ -25,6 +28,7 @@
 | [AIChipBench](../../resources/rtl-generation/aichipbench.md) | 2026-11-24 | RTL Generation and Editing / RTL 生成与编辑 |
 | [HWRE-Bench](../../resources/verification-debugging/hwre-bench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [SiliconBench v1.0](../../resources/physical-design/siliconbench.md) | 2026-11-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Meta-RTL](../../resources/physical-design/meta-rtl.md) | 2026-11-19 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [From FIPS to FPGA with LLM Agents](../../resources/verification-debugging/from-fips-to-fpga.md) | 2026-11-19 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [FPGA-GEN](../../resources/architecture-hls-codesign/fpga-gen.md) | 2026-11-19 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
@@ -45,6 +49,7 @@
 | [NoTB](../../resources/verification-debugging/notb.md) | 2026-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Bronco DVBench announcement](../../resources/verification-debugging/dvbench-announcement.md) | 2026-07-28 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Razavi-Bench](../../resources/analog-rf/razavi-bench.md) | 2026-07-02 | Analog and RF Design / 模拟与 RF 电路 |
+| [ArchEval-Bench](../../resources/architecture-hls-codesign/archeval-bench.md) | 2026-07 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [HierSVA](../../resources/verification-debugging/hiersva.md) | 2026-06-09 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [PDAgent-Bench](../../resources/physical-design/pdagent-bench.md) | 2026-06 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Agentic Architect](../../resources/architecture-hls-codesign/agentic-architect.md) | 2026-04-28 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |

@@ -4,16 +4,16 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-41 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+45 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
 | [RTL Generation and Editing](#rtl-generation) | 16 |
 | [Verification, Debugging and Specifications](#verification-debugging) | 8 |
-| [Physical Design and EDA Flows](#physical-design) | 6 |
+| [Physical Design and EDA Flows](#physical-design) | 7 |
 | [Analog and RF Design](#analog-rf) | 5 |
-| [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 5 |
-| [Board, Packaging and System Design](#board-system-design) | 1 |
+| [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 6 |
+| [Board, Packaging and System Design](#board-system-design) | 3 |
 
 <a id="rtl-generation"></a>
 
@@ -132,6 +132,12 @@
 | --- | --- | --- | --- | ---: | --- |
 | **[EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md)**<br>Provides measured OpenROAD tuning trajectories and offline analysis for comparing physical-design tuners, including LLM agents. | [Physical design](../../resources/tags/physical-design.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Open-source project / Benchmark / dataset | — | [yaoss96/eda-flow-bench](https://github.com/yaoss96/eda-flow-bench) | 0 | 2026-12-14<br>Fetched 2026-12-14 |
 
+### 2026-11
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[SiliconBench v1.0](../../resources/physical-design/siliconbench.md)**<br>Benchmarks agents on 94 SystemVerilog repository tasks with checks spanning RTL simulation, synthesis, timing and physical implementation. | [RTL](../../resources/tags/rtl.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Repository-level tasks](../../resources/tags/repository-level.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.20526) | [hkust-zhiyao/SiliconBench](https://github.com/hkust-zhiyao/SiliconBench) | — | Metadata unavailable |
+
 ### 2026-09
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
@@ -208,6 +214,12 @@
 | **[HLSFactory-Agent](../../resources/architecture-hls-codesign/hlsfactory-agent.md)**<br>Extracts and evaluates agentic HLS tasks from repositories to build a reproducible large-scale dataset. | [HLS](../../resources/tags/hls.md) · [Dataset](../../resources/tags/dataset.md) · [Repository-level tasks](../../resources/tags/repository-level.md)<br>Paper / Open-source project | [Paper](https://arxiv.org/abs/2609.09519) · [Citations: 0 · OpenAlex](https://openalex.org/W7212106900)<br>Fetched 2026-11-24 | [sharc-lab/hlsfactory-agent](https://github.com/sharc-lab/hlsfactory-agent) | 2 | 2026-12-05<br>Fetched 2026-12-14 |
 | **[HLS-Eval](../../resources/architecture-hls-codesign/hls-eval.md)**<br>Evaluation framework for agentic HLS design tasks, compiler self-verification, and trajectory analysis. | [HLS](../../resources/tags/hls.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.09526) · [Citations: 1 · OpenAlex](https://openalex.org/W7212187774)<br>Fetched 2026-11-24 | [sharc-lab/HLS-Eval](https://github.com/sharc-lab/HLS-Eval) | 29 | 2026-12-07<br>Fetched 2026-12-14 |
 
+### 2026-07
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[ArchEval-Bench](../../resources/architecture-hls-codesign/archeval-bench.md)**<br>Evaluates AI agents on 15 open-ended computer architecture tasks using held-out workloads and published and improved baselines. | [Architecture exploration](../../resources/tags/architecture.md) · [Benchmark](../../resources/tags/benchmark.md) · [Simulation](../../resources/tags/simulation.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.21142) | — | — | — |
+
 ### 2026 · month not verified
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
@@ -218,6 +230,13 @@
 <a id="board-system-design"></a>
 
 ## Board, Packaging and System Design
+
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md)**<br>Archives 28 agent submissions for placing and routing one six-layer module, with prompts, KiCad checks and review records. | [Board / PCB](../../resources/tags/board.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [DRC](../../resources/tags/drc.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | — | [mfiumara/pcb-routing-benchmark](https://github.com/mfiumara/pcb-routing-benchmark) | — | Metadata unavailable |
+| **[DeepPCB](../../resources/board-system-design/deeppcb.md)**<br>Evaluates AI agents on 14 KiCad placement and routing tasks using connectivity, design-rule checks and engineering criteria. | [Board / PCB](../../resources/tags/board.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [DRC](../../resources/tags/drc.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.22897) | [arx-lab/deeppcb](https://github.com/arx-lab/deeppcb) | — | Metadata unavailable |
 
 ### 2026-03
 

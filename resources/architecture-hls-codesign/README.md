@@ -52,6 +52,12 @@ Newest publication month first. Cross-references share the original record; repo
 | **[Architect Labs / Redwood](../../resources/architecture-hls-codesign/redwood.md)**<br>Reports agent-driven accelerator and software co-design with FPGA validation; ASIC efficiency figures are projections. | [Architecture exploration](../../resources/tags/architecture.md) · [HW/SW co-design](../../resources/tags/codesign.md) · [Verification](../../resources/tags/verification.md) · [FPGA](../../resources/tags/fpga.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>Paper | [Paper](https://arxiv.org/abs/2608.26418) · [Citations: 1 · OpenAlex](https://openalex.org/W7204549752)<br>Fetched 2026-11-24 | — | — | — |
 | **[LACE](../../resources/architecture-hls-codesign/lace.md)**<br>Coordinates agents for RISC-V instruction-extension design, RTL editing, and formal verification. | [RISC-V](../../resources/tags/risc-v.md) · [Code editing](../../resources/tags/editing.md) · [Formal verification](../../resources/tags/formal.md) · [Multi-agent](../../resources/tags/multi-agent.md)<br>Paper / Open-source project | [Paper](https://arxiv.org/abs/2608.02915) | [UMN-ZhaoLab/LACE](https://github.com/UMN-ZhaoLab/LACE) | 4 | 2026-09-02<br>Fetched 2026-12-14 |
 
+## 2026-07
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[ArchEval-Bench](../../resources/architecture-hls-codesign/archeval-bench.md)**<br>Evaluates AI agents on 15 open-ended computer architecture tasks using held-out workloads and published and improved baselines. | [Architecture exploration](../../resources/tags/architecture.md) · [Benchmark](../../resources/tags/benchmark.md) · [Simulation](../../resources/tags/simulation.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.21142) | — | — | — |
+
 ## 2026-06
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |

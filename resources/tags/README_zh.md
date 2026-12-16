@@ -6,38 +6,38 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 75 |
-| [代码生成](generation.md) | 23 |
+| [RTL](rtl.md) | 77 |
+| [代码生成](generation.md) | 24 |
 | [代码编辑](editing.md) | 5 |
-| [验证](verification.md) | 43 |
+| [验证](verification.md) | 44 |
 | [调试](debugging.md) | 22 |
 | [形式验证](formal.md) | 23 |
-| [仿真](simulation.md) | 30 |
+| [仿真](simulation.md) | 32 |
 | [测试平台](testbench.md) | 10 |
 | [波形分析](waveform.md) | 11 |
 | [规格推断](specification.md) | 8 |
 | [物理设计](physical-design.md) | 27 |
 | [PPA / QoR](ppa.md) | 26 |
-| [DRC](drc.md) | 6 |
-| [EDA 流程](eda-flow.md) | 45 |
-| [模拟 / RF](analog-rf.md) | 23 |
-| [电路尺寸优化](sizing.md) | 6 |
-| [架构探索](architecture.md) | 16 |
+| [DRC](drc.md) | 8 |
+| [EDA 流程](eda-flow.md) | 46 |
+| [模拟 / RF](analog-rf.md) | 24 |
+| [电路尺寸优化](sizing.md) | 7 |
+| [架构探索](architecture.md) | 17 |
 | [HLS](hls.md) | 6 |
 | [软硬件协同](codesign.md) | 6 |
 | [RISC-V](risc-v.md) | 6 |
-| [FPGA](fpga.md) | 9 |
-| [仓库级任务](repository-level.md) | 5 |
+| [FPGA](fpga.md) | 10 |
+| [仓库级任务](repository-level.md) | 6 |
 | [多 Agent](multi-agent.md) | 30 |
-| [工具调用](tool-use.md) | 71 |
+| [工具调用](tool-use.md) | 73 |
 | [记忆与经验](memory.md) | 4 |
 | [基础设施](infrastructure.md) | 44 |
-| [基准](benchmark.md) | 37 |
-| [数据集](dataset.md) | 11 |
-| [评测](evaluation.md) | 50 |
+| [基准](benchmark.md) | 41 |
+| [数据集](dataset.md) | 13 |
+| [评测](evaluation.md) | 55 |
 | [商业平台](commercial.md) | 29 |
 | [综述 / 教程](overview.md) | 7 |
-| [板级 / PCB](board.md) | 6 |
+| [板级 / PCB](board.md) | 8 |
 | [封装 / 3D IC](packaging.md) | 2 |
 | [系统设计](system.md) | 4 |
 | [厂商报告](vendor-report.md) | 50 |

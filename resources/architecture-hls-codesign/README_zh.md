@@ -52,6 +52,12 @@
 | **[Architect Labs / Redwood](../../resources/architecture-hls-codesign/redwood.md)**<br>报告 Agent 驱动的加速器与软件协同设计及 FPGA 验证；ASIC 能效数据为预测值。 | [架构探索](../../resources/tags/architecture.md) · [软硬件协同](../../resources/tags/codesign.md) · [验证](../../resources/tags/verification.md) · [FPGA](../../resources/tags/fpga.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>论文 | [论文](https://arxiv.org/abs/2608.26418) · [引用: 1 · OpenAlex](https://openalex.org/W7204549752)<br>采集 2026-11-24 | — | — | — |
 | **[LACE](../../resources/architecture-hls-codesign/lace.md)**<br>协调多个 Agent 完成 RISC-V 指令扩展设计、RTL 修改和形式验证。 | [RISC-V](../../resources/tags/risc-v.md) · [代码编辑](../../resources/tags/editing.md) · [形式验证](../../resources/tags/formal.md) · [多 Agent](../../resources/tags/multi-agent.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2608.02915) | [UMN-ZhaoLab/LACE](https://github.com/UMN-ZhaoLab/LACE) | 4 | 2026-09-02<br>采集 2026-12-14 |
 
+## 2026-07
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[ArchEval-Bench](../../resources/architecture-hls-codesign/archeval-bench.md)**<br>在 15 项开放式计算机体系结构任务上，利用留出工作负载、已发表基线和改进基线评测 AI Agent。 | [架构探索](../../resources/tags/architecture.md) · [基准](../../resources/tags/benchmark.md) · [仿真](../../resources/tags/simulation.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.21142) | — | — | — |
+
 ## 2026-06
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |

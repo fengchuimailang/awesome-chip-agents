@@ -4,16 +4,16 @@
 
 [首页](../../README_zh.md) · [English](README.md)
 
-共 41 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
+共 45 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
 
 | 方向 | 资源数 |
 | --- | ---: |
 | [RTL 生成与编辑](#rtl-generation) | 16 |
 | [验证、调试与规格推断](#verification-debugging) | 8 |
-| [物理设计与 EDA 流程](#physical-design) | 6 |
+| [物理设计与 EDA 流程](#physical-design) | 7 |
 | [模拟与 RF 电路](#analog-rf) | 5 |
-| [架构探索、HLS 与软硬件协同设计](#architecture-hls-codesign) | 5 |
-| [板级、封装与系统设计](#board-system-design) | 1 |
+| [架构探索、HLS 与软硬件协同设计](#architecture-hls-codesign) | 6 |
+| [板级、封装与系统设计](#board-system-design) | 3 |
 
 <a id="rtl-generation"></a>
 
@@ -132,6 +132,12 @@
 | --- | --- | --- | --- | ---: | --- |
 | **[EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md)**<br>提供 OpenROAD 调优实测轨迹和离线分析，用于比较包含 LLM Agent 在内的物理设计调优方法。 | [物理设计](../../resources/tags/physical-design.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md) · [评测](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>开源项目 / 基准 / 数据集 | — | [yaoss96/eda-flow-bench](https://github.com/yaoss96/eda-flow-bench) | 0 | 2026-12-14<br>采集 2026-12-14 |
 
+### 2026-11
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[SiliconBench v1.0](../../resources/physical-design/siliconbench.md)**<br>通过 94 项 SystemVerilog 仓库级任务评测 Agent，检查覆盖 RTL 仿真、综合、时序和物理实现。 | [RTL](../../resources/tags/rtl.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [仓库级任务](../../resources/tags/repository-level.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.20526) | [hkust-zhiyao/SiliconBench](https://github.com/hkust-zhiyao/SiliconBench) | — | 指标暂不可用 |
+
 ### 2026-09
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
@@ -208,6 +214,12 @@
 | **[HLSFactory-Agent](../../resources/architecture-hls-codesign/hlsfactory-agent.md)**<br>从仓库中抽取并评测 Agentic HLS 任务，构建可复现的大规模数据集。 | [HLS](../../resources/tags/hls.md) · [数据集](../../resources/tags/dataset.md) · [仓库级任务](../../resources/tags/repository-level.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2609.09519) · [引用: 0 · OpenAlex](https://openalex.org/W7212106900)<br>采集 2026-11-24 | [sharc-lab/hlsfactory-agent](https://github.com/sharc-lab/hlsfactory-agent) | 2 | 2026-12-05<br>采集 2026-12-14 |
 | **[HLS-Eval](../../resources/architecture-hls-codesign/hls-eval.md)**<br>评测 Agentic HLS 设计任务、编译器自验证和 Agent 轨迹的框架。 | [HLS](../../resources/tags/hls.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>开源项目 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2609.09526) · [引用: 1 · OpenAlex](https://openalex.org/W7212187774)<br>采集 2026-11-24 | [sharc-lab/HLS-Eval](https://github.com/sharc-lab/HLS-Eval) | 29 | 2026-12-07<br>采集 2026-12-14 |
 
+### 2026-07
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[ArchEval-Bench](../../resources/architecture-hls-codesign/archeval-bench.md)**<br>在 15 项开放式计算机体系结构任务上，利用留出工作负载、已发表基线和改进基线评测 AI Agent。 | [架构探索](../../resources/tags/architecture.md) · [基准](../../resources/tags/benchmark.md) · [仿真](../../resources/tags/simulation.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.21142) | — | — | — |
+
 ### 2026 · 月份待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
@@ -218,6 +230,13 @@
 <a id="board-system-design"></a>
 
 ## 板级、封装与系统设计
+
+### 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md)**<br>归档同一六层模组的 28 份 Agent 布局布线方案，并提供任务提示词、KiCad 检查脚本和评审记录。 | [板级 / PCB](../../resources/tags/board.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md) · [DRC](../../resources/tags/drc.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | — | [mfiumara/pcb-routing-benchmark](https://github.com/mfiumara/pcb-routing-benchmark) | — | 指标暂不可用 |
+| **[DeepPCB](../../resources/board-system-design/deeppcb.md)**<br>用连通性、设计规则检查和工程准则评测 AI Agent 完成 14 项 KiCad 布局布线任务的能力。 | [板级 / PCB](../../resources/tags/board.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md) · [DRC](../../resources/tags/drc.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.22897) | [arx-lab/deeppcb](https://github.com/arx-lab/deeppcb) | — | 指标暂不可用 |
 
 ### 2026-03
 

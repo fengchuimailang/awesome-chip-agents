@@ -6,6 +6,8 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md) | 2026-12-15 | Board, Packaging and System Design / 板级、封装与系统设计 |
+| [DeepPCB](../../resources/board-system-design/deeppcb.md) | 2026-12-14 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [pcb-router](../../resources/board-system-design/pcb-router.md) | 2026-12-07 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [HWE-Bench · Schematic design](../../resources/board-system-design/hwe-bench-schematic.md) | 2026-03 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [VeriBoard](../../resources/board-system-design/veriboard-agent.md) | Unknown / 待核实 | Board, Packaging and System Design / 板级、封装与系统设计 |
