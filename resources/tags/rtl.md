@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [VeriMA](../../resources/rtl-generation/verima.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTL Verify Agent](../../resources/rtl-generation/rtl-verify-agent.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AssertLLM-Agent](../../resources/verification-debugging/assertllm-agent.md) | 2026-12-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [EDA-RTL-Optimization-Agent](../../resources/rtl-generation/eda-rtl-optimization-agent.md) | 2026-12-07 | RTL Generation and Editing / RTL 生成与编辑 |
