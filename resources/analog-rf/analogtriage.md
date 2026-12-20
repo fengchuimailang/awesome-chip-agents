@@ -34,11 +34,22 @@
 - **Paper / 论文：** [AnalogTriage paper](https://arxiv.org/abs/2612.23942)
 - **Repository / 仓库：** [Repair framework and reproduction artifacts](https://github.com/jellyfish-caption/AnalogTriage)
 
+## Paper citations / 论文引用
+
+- **OpenAlex：** [0 citations / 次引用](https://openalex.org/W7252495881)
+- **DOI：** [10.48550/arxiv.2612.23942](https://doi.org/10.48550/arxiv.2612.23942)
+- **Fetched (UTC) / 采集时间：** 2026-12-20T19:53:23Z
+- **Indexed in / 收录来源：** arXiv
+
+Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
+
+按 DOI 精确匹配 OpenAlex，包含 arXiv 预印本。引用量受收录范围和发表时间影响，不代表质量评分或已通过同行评审。
+
 ## Repository activity / 仓库动态
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [jellyfish-caption/AnalogTriage](https://github.com/jellyfish-caption/AnalogTriage) | — | — | — | Unavailable / 暂不可用 |
+| [jellyfish-caption/AnalogTriage](https://github.com/jellyfish-caption/AnalogTriage) | 1 | 2026-12-15T04:50:15Z | 2026-12-20T19:52:23Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

@@ -11606,6 +11606,958 @@
       "retrieved_at": "2026-12-14T06:15:17Z",
       "nodes": [],
       "edges": []
+    },
+    "authors:ams-layoutbench": {
+      "url": "https://arxiv.org/abs/2612.24915",
+      "retrieved_at": "2026-12-20T19:53:23Z",
+      "nodes": [
+        {
+          "id": "person:ams-layoutbench:1d0fd05b8a16",
+          "kind": "person",
+          "label": [
+            "Gou, Tianrun",
+            "Gou, Tianrun"
+          ],
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "attributes": {
+            "identity_scope": "resource:ams-layoutbench",
+            "author_position": 1,
+            "listed_authors": 8
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.24915",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        },
+        {
+          "id": "person:ams-layoutbench:e307cdfac477",
+          "kind": "person",
+          "label": [
+            "Yang, Qingyao",
+            "Yang, Qingyao"
+          ],
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "attributes": {
+            "identity_scope": "resource:ams-layoutbench",
+            "author_position": 2,
+            "listed_authors": 8
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.24915",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        },
+        {
+          "id": "person:ams-layoutbench:292137156819",
+          "kind": "person",
+          "label": [
+            "Xu, Vincent",
+            "Xu, Vincent"
+          ],
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "attributes": {
+            "identity_scope": "resource:ams-layoutbench",
+            "author_position": 3,
+            "listed_authors": 8
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.24915",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:ams-layoutbench:1d0fd05b8a16",
+          "target": "resource:ams-layoutbench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.24915",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:ams-layoutbench:e307cdfac477",
+          "target": "resource:ams-layoutbench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.24915",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:ams-layoutbench:292137156819",
+          "target": "resource:ams-layoutbench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.24915",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:analogtriage": {
+      "url": "https://arxiv.org/abs/2612.23942",
+      "retrieved_at": "2026-12-20T19:53:23Z",
+      "nodes": [
+        {
+          "id": "person:analogtriage:8d951cee66d4",
+          "kind": "person",
+          "label": [
+            "Li, Yundeng",
+            "Li, Yundeng"
+          ],
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "attributes": {
+            "identity_scope": "resource:analogtriage",
+            "author_position": 1,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23942",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        },
+        {
+          "id": "person:analogtriage:f5d090afac62",
+          "kind": "person",
+          "label": [
+            "Zhao, Yuxin",
+            "Zhao, Yuxin"
+          ],
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "attributes": {
+            "identity_scope": "resource:analogtriage",
+            "author_position": 2,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23942",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        },
+        {
+          "id": "person:analogtriage:1a7fdd6fd709",
+          "kind": "person",
+          "label": [
+            "Zhang, Zhiqin",
+            "Zhang, Zhiqin"
+          ],
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "attributes": {
+            "identity_scope": "resource:analogtriage",
+            "author_position": 3,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23942",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:analogtriage:8d951cee66d4",
+          "target": "resource:analogtriage",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23942",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:analogtriage:f5d090afac62",
+          "target": "resource:analogtriage",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23942",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:analogtriage:1a7fdd6fd709",
+          "target": "resource:analogtriage",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:23Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23942",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:23Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:archeval-bench": {
+      "url": "https://arxiv.org/abs/2607.03601v1",
+      "retrieved_at": "2026-12-20T19:53:26Z",
+      "nodes": [
+        {
+          "id": "person:archeval-bench:1fa8091deb34",
+          "kind": "person",
+          "label": [
+            "Wang, Chenyu",
+            "Wang, Chenyu"
+          ],
+          "recorded_at": "2026-12-20T19:53:26Z",
+          "attributes": {
+            "identity_scope": "resource:archeval-bench",
+            "author_position": 1,
+            "listed_authors": 11
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2607.03601v1",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:26Z"
+            }
+          ]
+        },
+        {
+          "id": "person:archeval-bench:8838b01cc754",
+          "kind": "person",
+          "label": [
+            "Wan, Zishen",
+            "Wan, Zishen"
+          ],
+          "recorded_at": "2026-12-20T19:53:26Z",
+          "attributes": {
+            "identity_scope": "resource:archeval-bench",
+            "author_position": 2,
+            "listed_authors": 11
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2607.03601v1",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:26Z"
+            }
+          ]
+        },
+        {
+          "id": "person:archeval-bench:875412412190",
+          "kind": "person",
+          "label": [
+            "Ma, Jeffrey",
+            "Ma, Jeffrey"
+          ],
+          "recorded_at": "2026-12-20T19:53:26Z",
+          "attributes": {
+            "identity_scope": "resource:archeval-bench",
+            "author_position": 3,
+            "listed_authors": 11
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2607.03601v1",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:26Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:archeval-bench:1fa8091deb34",
+          "target": "resource:archeval-bench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:26Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2607.03601v1",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:26Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:archeval-bench:8838b01cc754",
+          "target": "resource:archeval-bench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:26Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2607.03601v1",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:26Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:archeval-bench:875412412190",
+          "target": "resource:archeval-bench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:26Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2607.03601v1",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:26Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:deeppcb": {
+      "url": "https://arxiv.org/abs/2612.22897",
+      "retrieved_at": "2026-12-20T19:53:30Z",
+      "nodes": [
+        {
+          "id": "person:deeppcb:8de7d5023d47",
+          "kind": "person",
+          "label": [
+            "Ashfield, Loren",
+            "Ashfield, Loren"
+          ],
+          "recorded_at": "2026-12-20T19:53:30Z",
+          "attributes": {
+            "identity_scope": "resource:deeppcb",
+            "author_position": 1,
+            "listed_authors": 2
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.22897",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:30Z"
+            }
+          ]
+        },
+        {
+          "id": "person:deeppcb:58dd2dbac565",
+          "kind": "person",
+          "label": [
+            "Rupawalla, Daniel",
+            "Rupawalla, Daniel"
+          ],
+          "recorded_at": "2026-12-20T19:53:30Z",
+          "attributes": {
+            "identity_scope": "resource:deeppcb",
+            "author_position": 2,
+            "listed_authors": 2
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.22897",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:30Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:deeppcb:8de7d5023d47",
+          "target": "resource:deeppcb",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:30Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.22897",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:30Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:deeppcb:58dd2dbac565",
+          "target": "resource:deeppcb",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:30Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.22897",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:30Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:pallas14": {
+      "url": "https://arxiv.org/abs/2612.23474",
+      "retrieved_at": "2026-12-20T19:53:32Z",
+      "nodes": [
+        {
+          "id": "person:pallas14:2d84cd2cefbd",
+          "kind": "person",
+          "label": [
+            "Behbahanian, Amir",
+            "Behbahanian, Amir"
+          ],
+          "recorded_at": "2026-12-20T19:53:32Z",
+          "attributes": {
+            "identity_scope": "resource:pallas14",
+            "author_position": 1,
+            "listed_authors": 2
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23474",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:32Z"
+            }
+          ]
+        },
+        {
+          "id": "person:pallas14:17c609f736a2",
+          "kind": "person",
+          "label": [
+            "Moon, Kyungjin",
+            "Moon, Kyungjin"
+          ],
+          "recorded_at": "2026-12-20T19:53:32Z",
+          "attributes": {
+            "identity_scope": "resource:pallas14",
+            "author_position": 2,
+            "listed_authors": 2
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23474",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:32Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:pallas14:2d84cd2cefbd",
+          "target": "resource:pallas14",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:32Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23474",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:32Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:pallas14:17c609f736a2",
+          "target": "resource:pallas14",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:32Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23474",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:32Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:siliconbench": {
+      "url": "https://arxiv.org/abs/2612.20526",
+      "retrieved_at": "2026-12-20T19:53:35Z",
+      "nodes": [
+        {
+          "id": "person:siliconbench:fd7f8d550f95",
+          "kind": "person",
+          "label": [
+            "Liu, Shang",
+            "Liu, Shang"
+          ],
+          "recorded_at": "2026-12-20T19:53:35Z",
+          "attributes": {
+            "identity_scope": "resource:siliconbench",
+            "author_position": 1,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.20526",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:35Z"
+            }
+          ]
+        },
+        {
+          "id": "person:siliconbench:823c87aa280f",
+          "kind": "person",
+          "label": [
+            "Fang, Wenji",
+            "Fang, Wenji"
+          ],
+          "recorded_at": "2026-12-20T19:53:35Z",
+          "attributes": {
+            "identity_scope": "resource:siliconbench",
+            "author_position": 2,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.20526",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:35Z"
+            }
+          ]
+        },
+        {
+          "id": "person:siliconbench:49f80aa44e71",
+          "kind": "person",
+          "label": [
+            "Wang, Jing",
+            "Wang, Jing"
+          ],
+          "recorded_at": "2026-12-20T19:53:35Z",
+          "attributes": {
+            "identity_scope": "resource:siliconbench",
+            "author_position": 3,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.20526",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:35Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:siliconbench:fd7f8d550f95",
+          "target": "resource:siliconbench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:35Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.20526",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:35Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:siliconbench:823c87aa280f",
+          "target": "resource:siliconbench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:35Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.20526",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:35Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:siliconbench:49f80aa44e71",
+          "target": "resource:siliconbench",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:35Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.20526",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:35Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:trace-analog-sizing": {
+      "url": "https://arxiv.org/abs/2612.19229",
+      "retrieved_at": "2026-12-20T19:53:38Z",
+      "nodes": [
+        {
+          "id": "person:trace-analog-sizing:8a238ae28394",
+          "kind": "person",
+          "label": [
+            "Zhang, Yunfan",
+            "Zhang, Yunfan"
+          ],
+          "recorded_at": "2026-12-20T19:53:38Z",
+          "attributes": {
+            "identity_scope": "resource:trace-analog-sizing",
+            "author_position": 1,
+            "listed_authors": 7
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.19229",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:38Z"
+            }
+          ]
+        },
+        {
+          "id": "person:trace-analog-sizing:807c6543201e",
+          "kind": "person",
+          "label": [
+            "Zhou, Yanze",
+            "Zhou, Yanze"
+          ],
+          "recorded_at": "2026-12-20T19:53:38Z",
+          "attributes": {
+            "identity_scope": "resource:trace-analog-sizing",
+            "author_position": 2,
+            "listed_authors": 7
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.19229",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:38Z"
+            }
+          ]
+        },
+        {
+          "id": "person:trace-analog-sizing:cd9638f67ab8",
+          "kind": "person",
+          "label": [
+            "Wei, Yangbo",
+            "Wei, Yangbo"
+          ],
+          "recorded_at": "2026-12-20T19:53:38Z",
+          "attributes": {
+            "identity_scope": "resource:trace-analog-sizing",
+            "author_position": 3,
+            "listed_authors": 7
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.19229",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:38Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:trace-analog-sizing:8a238ae28394",
+          "target": "resource:trace-analog-sizing",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:38Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.19229",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:38Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:trace-analog-sizing:807c6543201e",
+          "target": "resource:trace-analog-sizing",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:38Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.19229",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:38Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:trace-analog-sizing:cd9638f67ab8",
+          "target": "resource:trace-analog-sizing",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:38Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.19229",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:38Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:verima": {
+      "url": "https://arxiv.org/abs/2612.23601",
+      "retrieved_at": "2026-12-20T19:53:41Z",
+      "nodes": [
+        {
+          "id": "person:verima:ad51e69f9ba5",
+          "kind": "person",
+          "label": [
+            "Yuxin, Zhao",
+            "Yuxin, Zhao"
+          ],
+          "recorded_at": "2026-12-20T19:53:41Z",
+          "attributes": {
+            "identity_scope": "resource:verima",
+            "author_position": 1,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23601",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:41Z"
+            }
+          ]
+        },
+        {
+          "id": "person:verima:bdacf7a61657",
+          "kind": "person",
+          "label": [
+            "Zhiqin, Zhang",
+            "Zhiqin, Zhang"
+          ],
+          "recorded_at": "2026-12-20T19:53:41Z",
+          "attributes": {
+            "identity_scope": "resource:verima",
+            "author_position": 2,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23601",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:41Z"
+            }
+          ]
+        },
+        {
+          "id": "person:verima:14a5c9021c00",
+          "kind": "person",
+          "label": [
+            "Ni, Zhang",
+            "Ni, Zhang"
+          ],
+          "recorded_at": "2026-12-20T19:53:41Z",
+          "attributes": {
+            "identity_scope": "resource:verima",
+            "author_position": 3,
+            "listed_authors": 6
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23601",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:41Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:verima:ad51e69f9ba5",
+          "target": "resource:verima",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:41Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23601",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:41Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:verima:bdacf7a61657",
+          "target": "resource:verima",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:41Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23601",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:41Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:verima:14a5c9021c00",
+          "target": "resource:verima",
+          "date": null,
+          "recorded_at": "2026-12-20T19:53:41Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.23601",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:41Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:arx-lab/deeppcb": {
+      "url": "https://api.github.com/repos/arx-lab/deeppcb",
+      "retrieved_at": "2026-12-20T19:53:44Z",
+      "nodes": [
+        {
+          "id": "organization:github:259942963",
+          "kind": "organization",
+          "label": [
+            "arx-lab",
+            "arx-lab"
+          ],
+          "recorded_at": "2026-12-20T19:53:44Z",
+          "attributes": {
+            "github": "arx-lab",
+            "url": "https://github.com/arx-lab",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/arx-lab/deeppcb",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:44Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:arx-lab/deeppcb",
+          "target": "organization:github:259942963",
+          "recorded_at": "2026-12-20T19:53:44Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/arx-lab/deeppcb",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-20T19:53:44Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:eisenshurei/rtl-verify-agent": {
+      "url": "https://api.github.com/repos/eisenshurei/rtl-verify-agent",
+      "retrieved_at": "2026-12-20T19:53:45Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:hkust-zhiyao/siliconbench": {
+      "url": "https://api.github.com/repos/hkust-zhiyao/SiliconBench",
+      "retrieved_at": "2026-12-20T19:53:45Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:jellyfish-caption/analogtriage": {
+      "url": "https://api.github.com/repos/jellyfish-caption/AnalogTriage",
+      "retrieved_at": "2026-12-20T19:53:46Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:mfiumara/pcb-routing-benchmark": {
+      "url": "https://api.github.com/repos/mfiumara/pcb-routing-benchmark",
+      "retrieved_at": "2026-12-20T19:53:46Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:yuxinzhao439-afk/verima-toolkit": {
+      "url": "https://api.github.com/repos/yuxinzhao439-afk/verima-toolkit",
+      "retrieved_at": "2026-12-20T19:53:48Z",
+      "nodes": [],
+      "edges": []
     }
   }
 }

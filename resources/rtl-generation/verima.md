@@ -34,11 +34,22 @@
 - **Paper / 论文：** [VeriMA paper](https://arxiv.org/abs/2612.23601)
 - **Repository / 仓库：** [VeriMA toolkit, prompts and evaluation interfaces](https://github.com/yuxinzhao439-afk/verima-toolkit)
 
+## Paper citations / 论文引用
+
+- **OpenAlex：** [0 citations / 次引用](https://openalex.org/W7252495958)
+- **DOI：** [10.48550/arxiv.2612.23601](https://doi.org/10.48550/arxiv.2612.23601)
+- **Fetched (UTC) / 采集时间：** 2026-12-20T19:53:23Z
+- **Indexed in / 收录来源：** arXiv
+
+Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
+
+按 DOI 精确匹配 OpenAlex，包含 arXiv 预印本。引用量受收录范围和发表时间影响，不代表质量评分或已通过同行评审。
+
 ## Repository activity / 仓库动态
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [yuxinzhao439-afk/verima-toolkit](https://github.com/yuxinzhao439-afk/verima-toolkit) | — | — | — | Unavailable / 暂不可用 |
+| [yuxinzhao439-afk/verima-toolkit](https://github.com/yuxinzhao439-afk/verima-toolkit) | 1 | 2026-12-13T11:11:38Z | 2026-12-20T19:52:23Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

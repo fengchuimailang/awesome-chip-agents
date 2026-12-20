@@ -60,7 +60,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [Xilinx/ross-ai-assistant](https://github.com/Xilinx/ross-ai-assistant) | 460 | 2026-12-03T22:39:36Z | 2026-12-14T06:13:41Z | Snapshot / 快照 |
+| [Xilinx/ross-ai-assistant](https://github.com/Xilinx/ross-ai-assistant) | 479 | 2026-12-19T14:57:09Z | 2026-12-20T19:52:23Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

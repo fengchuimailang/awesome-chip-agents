@@ -103,6 +103,19 @@
     "fetched_at": "2026-12-14T06:14:59Z",
     "fetch_error": null
   },
+  "ams-layoutbench": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.24915",
+    "last_attempt_at": "2026-12-20T19:53:23Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252595810",
+    "title": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-20T19:53:23Z",
+    "fetch_error": null
+  },
   "analogagent": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2603.23910",
@@ -116,6 +129,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "analogtriage": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.23942",
+    "last_attempt_at": "2026-12-20T19:53:23Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252495881",
+    "title": "AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-20T19:53:23Z",
+    "fetch_error": null
+  },
   "archagent": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2610.23724",
@@ -127,6 +153,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "archeval-bench": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.21142",
+    "last_attempt_at": "2026-12-20T19:53:23Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252481775",
+    "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-20T19:53:23Z",
     "fetch_error": null
   },
   "assertllm-agent": {
@@ -312,6 +351,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "deeppcb": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.22897",
+    "last_attempt_at": "2026-12-20T19:53:23Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252495158",
+    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-20T19:53:23Z",
     "fetch_error": null
   },
   "design-conductor": {
@@ -734,6 +786,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "pallas14": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.23474",
+    "last_attempt_at": "2026-12-20T19:53:23Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252496133",
+    "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-20T19:53:23Z",
+    "fetch_error": null
+  },
   "pdagent-bench": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2606.17253",
@@ -885,6 +950,19 @@
     "fetched_at": "2026-12-06T22:43:10Z",
     "fetch_error": null
   },
+  "siliconbench": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.20526",
+    "last_attempt_at": "2026-12-20T19:53:23Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252404302",
+    "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-20T19:53:23Z",
+    "fetch_error": null
+  },
   "slic": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2611.13452",
@@ -971,6 +1049,19 @@
     "fetched_at": "2026-12-06T22:43:10Z",
     "fetch_error": null
   },
+  "trace-analog-sizing": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.19229",
+    "last_attempt_at": "2026-12-20T19:53:23Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252307384",
+    "title": "TRACE: LLM-Orchestrated Bayesian Optimization for Analog Circuit Sizing",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-20T19:53:23Z",
+    "fetch_error": null
+  },
   "tracedse": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2610.07191",
@@ -1037,6 +1128,19 @@
     "last_attempt_at": "2026-11-24T02:53:34Z",
     "status": "not-found",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "verima": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.23601",
+    "last_attempt_at": "2026-12-20T19:53:23Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252495958",
+    "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-20T19:53:23Z",
     "fetch_error": null
   },
   "veripower": {

@@ -34,6 +34,17 @@
 - **Paper / 论文：** [TRACE preprint](https://arxiv.org/abs/2612.19229)
 - **Source / 原始来源：** [arXiv DOI registration record](https://api.datacite.org/dois/10.48550/arXiv.2612.19229)
 
+## Paper citations / 论文引用
+
+- **OpenAlex：** [0 citations / 次引用](https://openalex.org/W7252307384)
+- **DOI：** [10.48550/arxiv.2612.19229](https://doi.org/10.48550/arxiv.2612.19229)
+- **Fetched (UTC) / 采集时间：** 2026-12-20T19:53:23Z
+- **Indexed in / 收录来源：** arXiv
+
+Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
+
+按 DOI 精确匹配 OpenAlex，包含 arXiv 预印本。引用量受收录范围和发表时间影响，不代表质量评分或已通过同行评审。
+
 **Repository / 仓库：** No related public repository link recorded / 暂未记录相关公开仓库链接。
 
 ## Related resources / 相关资源

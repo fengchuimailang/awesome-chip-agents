@@ -42,7 +42,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [XS-MLVP/UCAgent](https://github.com/XS-MLVP/UCAgent) | 260 | 2026-12-14T05:46:38Z | 2026-12-14T06:13:41Z | Snapshot / 快照 |
+| [XS-MLVP/UCAgent](https://github.com/XS-MLVP/UCAgent) | 266 | 2026-12-20T15:34:05Z | 2026-12-20T19:52:23Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 
