@@ -49,7 +49,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [yuxinzhao439-afk/verima-toolkit](https://github.com/yuxinzhao439-afk/verima-toolkit) | 1 | 2026-12-13T11:11:38Z | 2026-12-20T19:52:23Z | Snapshot / 快照 |
+| [yuxinzhao439-afk/verima-toolkit](https://github.com/yuxinzhao439-afk/verima-toolkit) | 1 | 2026-12-13T11:11:38Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

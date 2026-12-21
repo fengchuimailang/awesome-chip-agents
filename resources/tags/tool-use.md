@@ -19,17 +19,20 @@
 | [Agent Channel for KLayout](../../resources/physical-design/agent-for-klayout.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Agent Channel for KLayout](../../resources/agent-infrastructure/agent-channel-klayout.md) | 2026-12-07 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md) | 2026-12-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Verilax / NDF](../../resources/physical-design/verilax.md) | 2026-12-03 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [TSUMIKI](../../resources/analog-rf/tsumiki.md) | 2026-12-02 | Analog and RF Design / 模拟与 RF 电路 |
 | [svlang-sdk](../../resources/agent-infrastructure/svlang-sdk.md) | 2026-12-02 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Gradus](../../resources/verification-debugging/gradus.md) | 2026-12-02 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [VeriPower](../../resources/verification-debugging/veripower.md) | 2026-12-01 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Beyond Equivalence](../../resources/architecture-hls-codesign/beyond-equivalence.md) | 2026-12-01 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [OptiLean](../../resources/verification-debugging/optilean.md) | 2026-12 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [hwc](../../resources/rtl-generation/hwc.md) | 2026-11-29 | RTL Generation and Editing / RTL 生成与编辑 |
 | [Kolpona](../../resources/rtl-generation/kolpona.md) | 2026-11-25 | RTL Generation and Editing / RTL 生成与编辑 |
 | [NEVA](../../resources/architecture-hls-codesign/neva.md) | 2026-11-24 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [HWRE-Bench](../../resources/verification-debugging/hwre-bench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [GOWIN FabricPilot](../../resources/agent-infrastructure/gowin-fabricpilot.md) | 2026-11-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ChipOmni](../../resources/agent-infrastructure/chipomni.md) | 2026-11-09 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [AMSchem](../../resources/analog-rf/amschem.md) | 2026-11 | Analog and RF Design / 模拟与 RF 电路 |
 | [ChipAgents IC-star](../../resources/agent-infrastructure/chipagents-ic-star-announcement.md) | 2026-10-27 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [TACS-RF](../../resources/analog-rf/tacs-rf.md) | 2026-10-22 | Analog and RF Design / 模拟与 RF 电路 |
 | [QuartusIQ](../../resources/agent-infrastructure/quartusiq.md) | 2026-10-21 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
@@ -47,6 +50,7 @@
 | [RTL Repair Framework](../../resources/verification-debugging/rtl-repair-framework.md) | 2026-07-30 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Razavi-Bench](../../resources/analog-rf/razavi-bench.md) | 2026-07-02 | Analog and RF Design / 模拟与 RF 电路 |
 | [hw-agent-tooling](../../resources/agent-infrastructure/hw-agent-tooling.md) | 2026-06-16 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [RTLScout](../../resources/rtl-generation/rtlscout.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [ltspice-mcp](../../resources/agent-infrastructure/ltspice-mcp.md) | 2026-04-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [wavekit-mcp](../../resources/agent-infrastructure/wavekit-mcp.md) | 2026-03-12 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [waveform-mcp](../../resources/agent-infrastructure/waveform-mcp.md) | 2026-03-11 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

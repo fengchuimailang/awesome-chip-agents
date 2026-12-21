@@ -11,6 +11,7 @@
 | [IIC-OSIC-MCP](../../resources/agent-infrastructure/iic-osic-mcp.md) | 2026-12-10 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [AION](../../resources/physical-design/aion.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md) | 2026-12-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Verilax / NDF](../../resources/physical-design/verilax.md) | 2026-12-03 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Chip design and frontier models podcast](../../resources/agent-infrastructure/chip-design-frontier-models-podcast-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [PILOT-Agent](../../resources/physical-design/pilot-agent.md) | 2026-11-27 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |

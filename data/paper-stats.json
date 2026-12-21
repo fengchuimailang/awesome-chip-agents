@@ -116,6 +116,19 @@
     "fetched_at": "2026-12-20T19:53:23Z",
     "fetch_error": null
   },
+  "amschem": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2611.12333",
+    "last_attempt_at": "2026-12-21T04:30:04Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7225717060",
+    "title": "AMSchem: Automated Schematic Visualization of AMS Circuits via Verifiable Agentic Generation",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-21T04:30:04Z",
+    "fetch_error": null
+  },
   "analogagent": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2603.23910",
@@ -778,6 +791,19 @@
     "fetched_at": "2026-11-24T02:53:34Z",
     "fetch_error": null
   },
+  "optilean": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.16515",
+    "last_attempt_at": "2026-12-21T04:30:04Z",
+    "status": "matched",
+    "citation_count": 1,
+    "url": "https://openalex.org/W7250277594",
+    "title": "OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-21T04:30:04Z",
+    "fetch_error": null
+  },
   "orfs-agent": {
     "provider": "openalex",
     "doi": "10.48550/arxiv.2506.08332",
@@ -922,6 +948,19 @@
     "last_attempt_at": "2026-11-24T02:53:34Z",
     "status": "not-found",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "rtlscout": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2606.06530",
+    "last_attempt_at": "2026-12-21T04:30:04Z",
+    "status": "matched",
+    "citation_count": 10,
+    "url": "https://openalex.org/W7163905057",
+    "title": "RTLScout: Joint Agentic Code and Synthesis Optimization for Efficient Digital Circuits",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-21T04:30:04Z",
     "fetch_error": null
   },
   "rtluminate": {
@@ -1073,6 +1112,19 @@
     "publication_year": 2026,
     "indexed_in": "arXiv (Cornell University)",
     "fetched_at": "2026-11-24T02:53:34Z",
+    "fetch_error": null
+  },
+  "triptych": {
+    "provider": "openalex",
+    "doi": "10.48550/arxiv.2612.26821",
+    "last_attempt_at": "2026-12-21T04:30:04Z",
+    "status": "matched",
+    "citation_count": 0,
+    "url": "https://openalex.org/W7252668172",
+    "title": "Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli",
+    "publication_year": 2026,
+    "indexed_in": "arXiv",
+    "fetched_at": "2026-12-21T04:30:04Z",
     "fetch_error": null
   },
   "tsumiki": {

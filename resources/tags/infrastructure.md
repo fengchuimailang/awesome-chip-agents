@@ -6,11 +6,13 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [TedBrain / OpenPDK](../../resources/analog-rf/tedbrain.md) | 2026-12-17 | Analog and RF Design / 模拟与 RF 电路 |
 | [Agentic AI for IC Design on Windows](../../resources/agent-infrastructure/agentic-ic-design-windows.md) | 2026-12-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [IIC-OSIC-MCP](../../resources/agent-infrastructure/iic-osic-mcp.md) | 2026-12-10 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md) | 2026-12-08 | Analog and RF Design / 模拟与 RF 电路 |
 | [Agent Channel for KLayout](../../resources/agent-infrastructure/agent-channel-klayout.md) | 2026-12-07 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md) | 2026-12-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Verilax / NDF](../../resources/physical-design/verilax.md) | 2026-12-03 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [svlang-sdk](../../resources/agent-infrastructure/svlang-sdk.md) | 2026-12-02 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [GOWIN FabricPilot](../../resources/agent-infrastructure/gowin-fabricpilot.md) | 2026-11-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ChipOmni](../../resources/agent-infrastructure/chipomni.md) | 2026-11-09 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

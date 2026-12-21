@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [TedBrain / OpenPDK](../../resources/analog-rf/tedbrain.md) | 2026-12-17 | Analog and RF Design / 模拟与 RF 电路 |
 | [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md) | 2026-12-15 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
@@ -20,6 +21,7 @@
 | [ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [SiliconBench v1.0](../../resources/physical-design/siliconbench.md) | 2026-11-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [SLIC](../../resources/analog-rf/slic.md) | 2026-11-10 | Analog and RF Design / 模拟与 RF 电路 |
+| [AMSchem](../../resources/analog-rf/amschem.md) | 2026-11 | Analog and RF Design / 模拟与 RF 电路 |
 | [Mistral / NVIDIA · Evaluation plans](../../resources/agent-infrastructure/mistral-nvidia-evaluation-2026.md) | 2026-10-21 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ScaleBench](../../resources/rtl-generation/scalebench.md) | 2026-10-18 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AgenticBBO-Bench](../../resources/architecture-hls-codesign/agentic-bbo-bench.md) | 2026-10-08 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
@@ -32,6 +34,7 @@
 | [WaveformQA](../../resources/verification-debugging/waveformqa.md) | 2026-07 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [ArchEval-Bench](../../resources/architecture-hls-codesign/archeval-bench.md) | 2026-07 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [HierSVA](../../resources/verification-debugging/hiersva.md) | 2026-06-09 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [RTLScout](../../resources/rtl-generation/rtlscout.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTL-BenchLS](../../resources/rtl-generation/rtl-benchls.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [PDAgent-Bench](../../resources/physical-design/pdagent-bench.md) | 2026-06 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [PostEDA-Bench](../../resources/physical-design/posteda-bench.md) | 2026-05 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |

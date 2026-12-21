@@ -6,21 +6,21 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 79 |
-| [Code generation](generation.md) | 26 |
-| [Code editing](editing.md) | 5 |
-| [Verification](verification.md) | 45 |
+| [RTL](rtl.md) | 80 |
+| [Code generation](generation.md) | 27 |
+| [Code editing](editing.md) | 6 |
+| [Verification](verification.md) | 47 |
 | [Debugging](debugging.md) | 23 |
-| [Formal verification](formal.md) | 23 |
+| [Formal verification](formal.md) | 24 |
 | [Simulation](simulation.md) | 33 |
 | [Testbench](testbench.md) | 11 |
 | [Waveforms](waveform.md) | 12 |
-| [Specifications](specification.md) | 8 |
+| [Specifications](specification.md) | 9 |
 | [Physical design](physical-design.md) | 28 |
-| [PPA / QoR](ppa.md) | 26 |
+| [PPA / QoR](ppa.md) | 28 |
 | [DRC](drc.md) | 9 |
-| [EDA workflows](eda-flow.md) | 46 |
-| [Analog / RF](analog-rf.md) | 26 |
+| [EDA workflows](eda-flow.md) | 47 |
+| [Analog / RF](analog-rf.md) | 28 |
 | [Circuit sizing](sizing.md) | 8 |
 | [Architecture exploration](architecture.md) | 17 |
 | [HLS](hls.md) | 6 |
@@ -29,17 +29,17 @@
 | [FPGA](fpga.md) | 10 |
 | [Repository-level tasks](repository-level.md) | 7 |
 | [Multi-agent](multi-agent.md) | 31 |
-| [Tool use](tool-use.md) | 75 |
+| [Tool use](tool-use.md) | 79 |
 | [Memory / experience](memory.md) | 6 |
-| [Infrastructure](infrastructure.md) | 44 |
-| [Benchmark](benchmark.md) | 43 |
+| [Infrastructure](infrastructure.md) | 46 |
+| [Benchmark](benchmark.md) | 46 |
 | [Dataset](dataset.md) | 13 |
-| [Evaluation](evaluation.md) | 58 |
+| [Evaluation](evaluation.md) | 59 |
 | [Commercial platform](commercial.md) | 29 |
 | [Overview / tutorial](overview.md) | 7 |
 | [Board / PCB](board.md) | 9 |
 | [Packaging / 3D IC](packaging.md) | 2 |
 | [System design](system.md) | 5 |
-| [Vendor-reported](vendor-report.md) | 50 |
+| [Vendor-reported](vendor-report.md) | 51 |
 | [Announcement](news.md) | 18 |
 | [Talk / video](video.md) | 7 |

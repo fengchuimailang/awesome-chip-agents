@@ -53,7 +53,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [hkust-zhiyao/SiliconBench](https://github.com/hkust-zhiyao/SiliconBench) | 6 | 2026-11-21T15:27:21Z | 2026-12-20T19:52:23Z | Snapshot / 快照 |
+| [hkust-zhiyao/SiliconBench](https://github.com/hkust-zhiyao/SiliconBench) | 7 | 2026-11-21T15:27:21Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 
