@@ -54,6 +54,27 @@ for (const locale of ['en', 'zh']) {
       if (href.startsWith(base) && !href.startsWith('//')) await access(join('dist', href.slice(base.length), href.endsWith('/') ? 'index.html' : ''));
     }
   }
+  const peopleIndexHtml = await readFile(join('dist', locale, 'people', 'index.html'), 'utf8');
+  assert.ok(peopleIndexHtml.includes(locale === 'zh' ? '人物' : 'People'), locale + ': people heading missing');
+  assert.ok(peopleIndexHtml.includes('id="page-data"') && peopleIndexHtml.includes('"kind":"people"'), locale + ': people hydration route missing');
+  assert.equal([...peopleIndexHtml.matchAll(/role="article"/g)].length, data.people.length, locale + ': no-JavaScript people index must include every person');
+  for (const match of peopleIndexHtml.matchAll(/href="([^"]+)"/g)) {
+    const href = match[1].split(/[?#]/)[0];
+    if (href.startsWith(base) && !href.startsWith('//')) await access(join('dist', href.slice(base.length), href.endsWith('/') ? 'index.html' : ''));
+  }
+  for (const person of data.people) {
+    assert.ok(peopleIndexHtml.includes(base + locale + '/people/' + person.slug + '/'), locale + ': person link missing: ' + person.slug);
+    const path = join('dist', locale, 'people', person.slug, 'index.html');
+    const html = await readFile(path, 'utf8');
+    assert.ok(html.includes('id="page-data"') && html.includes('"kind":"person"'), path + ': hydration data missing');
+    assert.ok(!html.includes('<!--app-html-->'), path + ': unrendered page');
+    assert.ok(html.includes(person.label[locale === 'zh' ? 1 : 0].replaceAll('&', '&amp;')), path + ': person not rendered');
+    for (const rid of person.resources) assert.ok(html.includes(base + locale + '/resources/' + rid + '/'), path + ': person resource missing: ' + rid);
+    for (const match of html.matchAll(/href="([^"]+)"/g)) {
+      const href = match[1].split(/[?#]/)[0];
+      if (href.startsWith(base) && !href.startsWith('//')) await access(join('dist', href.slice(base.length), href.endsWith('/') ? 'index.html' : ''));
+    }
+  }
   for (const resource of data.resources) {
     const path = join('dist', locale, 'resources', resource.id, 'index.html');
     const html = await readFile(path, 'utf8');

@@ -71,6 +71,27 @@
           "retrieved_at": "2026-11-26T09:22:52Z"
         }
       ]
+    },
+    {
+      "id": "person:haoxing-ren",
+      "kind": "person",
+      "label": [
+        "Haoxing Ren",
+        "Haoxing Ren"
+      ],
+      "recorded_at": "2026-12-21T05:14:17Z",
+      "attributes": {
+        "identity_kind": "canonical",
+        "orcid": "0000-0003-1028-3860"
+      },
+      "evidence": [
+        {
+          "url": "https://orcid.org/0000-0003-1028-3860",
+          "locator": "ORCID record: Haoxing Ren; affiliations include NVIDIA Corp, IBM, The University of Texas at Austin",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T05:14:17Z"
+        }
+      ]
     }
   ],
   "edges": [
@@ -206,6 +227,48 @@
           "locator": "Paper v2 author block and NVIDIA Research affiliation; revision dated 2025-03-05",
           "kind": "primary",
           "retrieved_at": "2026-11-26T09:22:52Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:haoxing-ren",
+      "target": "person:rtlfixer:f5bb6af85269",
+      "date": null,
+      "recorded_at": "2026-12-21T05:14:17Z",
+      "attributes": {
+        "basis": "orcid-work-match"
+      },
+      "evidence": [
+        {
+          "url": "https://orcid.org/0000-0003-1028-3860",
+          "locator": "ORCID works list: RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Model (DAC 2024), DOI 10.1145/3649329.3657353; corresponds to catalog resource rtlfixer (arXiv 2311.16543)",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T05:14:17Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:haoxing-ren",
+      "target": "person:verilogcoder:f5bb6af85269",
+      "date": null,
+      "recorded_at": "2026-12-21T05:14:17Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/html/2408.08927v2#p1.1",
+          "locator": "Paper v2 author block: Ren, Haoxing with NVIDIA Research affiliation",
+          "kind": "primary",
+          "retrieved_at": "2026-11-26T09:22:52Z"
+        },
+        {
+          "url": "https://orcid.org/0000-0003-1028-3860",
+          "locator": "ORCID record: Haoxing Ren, NVIDIA Corp; same identity as the ORCID-verified RTLFixer author. Editorial approval (option B): name and NVIDIA affiliation match; VerilogCoder is not listed in the public ORCID works, so this mapping is editorially approved rather than an ORCID work match.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T05:14:17Z"
         }
       ]
     }

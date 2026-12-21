@@ -11,6 +11,7 @@ Keep resources directly relevant to **LLM agents for chip design or their evalua
 - `resources/<direction>/README*.md`: generated monthly tables and cross-references, with resource summaries, tags/types, sources, repositories, Stars, and push/collection dates / 自动生成的月度表格与跨方向入口，展示资源简介、标签与类型、来源、仓库、Stars、推送及采集日期。
 - `resources/tags/`: generated tag indexes / 自动生成的标签索引。
 - `resources/organizations/`: generated organization index and cards aggregated from graph evidence (verified GitHub organization accounts and reviewed institutions) / 自动生成的机构索引与卡片，聚合图谱证据（已核实的 GitHub 组织账号与经过审阅的机构）。
+- `resources/people/`: generated person index and cards from reviewed canonical identities linked by `SAME_AS` to paper-scoped authors / 自动生成的人物索引与卡片，来自经 `SAME_AS` 链接到论文署名节点的审阅规范身份。
 - `resources/benchmarks/`: generated benchmark and dataset catalog, grouped by primary direction and publication month / 自动生成的基准与数据集总索引，按主要方向和发布月份组织。
 - `resources/news/`, `resources/videos/`: generated chronological news and video indexes / 自动生成的动态和视频时间索引。
 - `data/taxonomy.json`: fixed direction, type, and tag vocabulary; label arrays are `[English, 简体中文]` / 固定分类、类型与标签词表，标签数组顺序为 `[英文, 简体中文]`。

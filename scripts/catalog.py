@@ -22,6 +22,7 @@ from urllib.request import Request, urlopen
 from paper_stats import snapshot_for
 from reading_paths import load_paths
 import organizations
+import people
 
 ROOT = Path(__file__).resolve().parents[1]
 METADATA = re.compile(r"<!-- metadata\n(.*?)\n-->", re.S)
@@ -454,6 +455,7 @@ def render_all(taxonomy, records, cache, downloads=None, papers=None, paths=None
                      f"- [{text_pair('Benchmarks and Datasets', '基准与数据集', lang)}](resources/benchmarks/{filename})",
                      f"- [{text_pair('Tags', '标签索引', lang)}](resources/tags/{filename})",
                      f"- [{text_pair('Organizations', '机构索引', lang)}](resources/organizations/{filename})",
+                     f"- [{text_pair('People', '人物索引', lang)}](resources/people/{filename})",
                      f"- [{text_pair('News and Announcements', '新闻与动态', lang)}](resources/news/{filename})",
                      f"- [{text_pair('Talks and Videos', '演讲与视频', lang)}](resources/videos/{filename})",
                      "## " + text_pair("Reading the Catalog", "阅读说明", lang),
@@ -547,6 +549,7 @@ def render_all(taxonomy, records, cache, downloads=None, papers=None, paths=None
                 body += f"| [{m['name']}]({resource_url(r,'../../')}) | {m['date'] or 'Unknown / 待核实'} | {' / '.join(taxonomy['directions'][m['direction']])} |\n"
             outputs[ROOT / "resources/tags" / (tag+".md")] = body
     outputs.update(organizations.render_organizations(taxonomy, records, root))
+    outputs.update(people.render_people(taxonomy, records, root))
     return outputs
 
 

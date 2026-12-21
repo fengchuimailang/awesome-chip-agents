@@ -17,11 +17,11 @@ npm run dev
 
 Open http://localhost:5173/zh/ or http://localhost:5173/en/. The data export runs at startup. Run `npm run data` after editing resource Markdown while the development server is running.
 
-The progress graph is available at `/zh/graph/` and `/en/graph/`. See the [graph data and time policy](../docs/knowledge-graph.md) for automatic extraction and semantic enrichment. Organization cards are available at `/zh/organizations/` and `/en/organizations/`, aggregated from the same graph evidence.
+The progress graph is available at `/zh/graph/` and `/en/graph/`. See the [graph data and time policy](../docs/knowledge-graph.md) for automatic extraction and semantic enrichment. Organization cards are available at `/zh/organizations/` and `/en/organizations/`, and person cards at `/zh/people/` and `/en/people/`, aggregated from the same graph evidence.
 
 打开 http://localhost:5173/zh/ 或 http://localhost:5173/en/。启动时自动导出数据；开发期间修改资源后，运行 `npm run data` 更新网站数据。
 
-进展图谱位于 `/zh/graph/` 和 `/en/graph/`，自动提取和语义补充见[图谱数据与时间规则](../docs/knowledge-graph.md)。机构卡片位于 `/zh/organizations/` 和 `/en/organizations/`，聚合自同一份图谱证据。
+进展图谱位于 `/zh/graph/` 和 `/en/graph/`，自动提取和语义补充见[图谱数据与时间规则](../docs/knowledge-graph.md)。机构卡片位于 `/zh/organizations/` 和 `/en/organizations/`，人物卡片位于 `/zh/people/` 和 `/en/people/`，聚合自同一份图谱证据。
 
 ## Dependency audit / 依赖审计
 

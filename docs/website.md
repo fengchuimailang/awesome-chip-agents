@@ -12,6 +12,8 @@ The website generates English and Simplified Chinese home, catalog, direction, m
 
 The `/organizations/` index and per-organization cards aggregate progress-graph evidence: verified GitHub organization accounts and reviewed institutions, their recorded repositories, the resources that link those repositories, and paper-scoped affiliations. Cards never infer a company or university identity from an account, never merge same-name people, and show evidence locators and collection times; absence of a link is not evidence that no relationship exists. The same data renders the Markdown organization index under `resources/organizations/`.
 
+The `/people/` index and per-person cards aggregate reviewed canonical identities linked by `SAME_AS` to paper-scoped author nodes, each mapping carrying primary evidence and a basis (ORCID work match, or editorially approved name-and-affiliation match). Cards list authored resources and paper-scoped affiliations with evidence; same-name authors stay separate until a reviewed mapping exists, collective authors are not listed, and a card is not a complete bibliography. The same data renders the Markdown person index under `resources/people/`.
+
 The interactive catalog shows 24 entries per page, with card and compact list views. URLs preserve `q`, `direction`, `type`, `tag`, `collection`, `evidence`, `sort`, `page`, and `view`. Collections distinguish tools/platforms, papers/benchmarks, and benchmarks/datasets using existing metadata. Home task shortcuts use these same filters. Without JavaScript, catalog HTML includes every resource.
 
 The home page starts newcomers on a five-step route from `data/reading-paths.json`, also rendered in both README files. Each step explains its purpose and reading focus. The catalog supports `sort=citations` (OpenAlex), `sort=stars` (the first repository shown), and `evidence=code` or `evidence=citations`. Missing counts sort after measured zeros. Citation cards and details show the source and collection date; failed refreshes retain and label previous values. See the [citation and reading-path policy](../CONTRIBUTING.md#paper-citations-and-reading-paths--论文引用与阅读路线).
@@ -81,6 +83,8 @@ References: [Vite prerendering](https://vite.dev/guide/ssr.html#pre-rendering-ss
 中英文首页、列表、方向、统计、资源详情和机构页均生成 HTML，React 接管搜索筛选。URL 查询参数保留筛选条件，支持分享和切换语言。日期精度、未知日期、跨方向入口及来源说明沿用目录。页脚标注来源版本和本地修改状态。
 
 `/organizations/` 机构索引与机构卡片聚合进展图谱证据：已核实的 GitHub 组织账号与经过审阅的机构、其名下已记录仓库、链接这些仓库的资源，以及限定论文的署名关系。卡片不据账号推断公司或高校身份，不按姓名合并同名人物，并展示证据定位与采集时间；缺少连线不代表不存在关系。同一份数据同时渲染 `resources/organizations/` 下的 Markdown 机构索引。
+
+`/people/` 人物索引与人物卡片聚合经过审阅的规范身份，这些身份通过 `SAME_AS` 链接到按论文隔离的署名节点，每条映射带原始依据与依据类型（ORCID 作品匹配，或经编辑认可的同名+机构匹配）。卡片列出署名资源与限定论文的署名关系并附证据；同名作者在审阅映射核实前保持隔离，集体署名不予列出，卡片并非完整著作目录。同一份数据同时渲染 `resources/people/` 下的 Markdown 人物索引。
 
 交互列表每页显示 24 项，可切换卡片与紧凑列表。URL 保留 `q`、`direction`、`type`、`tag`、`collection`、`evidence`、`sort`、`page`、`view`。资源集合按已有 metadata 区分工具与平台、论文与基准、基准与数据集，首页任务快捷入口复用这些筛选。关闭 JavaScript 后，列表 HTML 仍包含全部资源。
 

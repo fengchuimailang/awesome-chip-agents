@@ -28,7 +28,7 @@ The weekly existing refresh workflow runs `--all` with the built-in GitHub token
 | Entity | Scope |
 | --- | --- |
 | `resource` | One canonical work; paper and official implementation remain one work, linked to a repository node |
-| `person` | Explicit authors or verified real people; no name-based global merging |
+| `person` | Paper-scoped authors and reviewed canonical identities; same-name authors merge only via `SAME_AS` with primary evidence |
 | `organization` | Explicit companies, universities, labs or verified GitHub organization accounts, distinguished by attributes |
 | `repository` | Deduplicated GitHub repository, with raw owner account |
 | `topic` | Existing direction taxonomy |
@@ -40,6 +40,7 @@ The weekly existing refresh workflow runs `--all` with the built-in GitHub token
 | `USES_METHOD` | Resource → Method; explicit supporting evidence |
 | `AUTHOR_OF` | Person → Resource; primary author-list evidence |
 | `AFFILIATED_WITH` | Person → Organization; primary source and `attributes.resource` naming the specific `resource:<id>` |
+| `SAME_AS` | Person → paper-scoped Person; reviewed identity mapping with primary evidence and `attributes.basis` |
 | `HAS_REPOSITORY` | Resource → Repository; recorded link and `attributes.role` |
 | `OWNED_BY` | Repository → verified Person/Organization; primary identity evidence |
 | `EXTENDS` | Resource → Resource; explicit primary-source claim |
@@ -68,7 +69,9 @@ For example, a paper-scoped affiliation edge uses:
 
 The example uses placeholder IDs/URLs and must not be copied as production facts. Missing affiliations, extensions and comparisons are left absent. The initial enrichment covers a small set of real papers; absence of an edge is not evidence that no relationship exists. Future LLM extraction should produce review candidates with source locators; it must not publish inferred facts directly.
 
-Organization entities also drive generated organization cards: a Markdown index and per-organization pages under `resources/organizations/`, and bilingual `/organizations/` website pages. `scripts/organizations.py` aggregates each organization's recorded repositories (`OWNED_BY`), the resources linking those repositories (`HAS_REPOSITORY`), and paper-scoped affiliations (`AFFILIATED_WITH`), with evidence locators and collection times. Cards never infer a company or university identity from a GitHub account and never merge same-name people; person cards remain a future, identity-reviewed step.
+Organization entities also drive generated organization cards: a Markdown index and per-organization pages under `resources/organizations/`, and bilingual `/organizations/` website pages. `scripts/organizations.py` aggregates each organization's recorded repositories (`OWNED_BY`), the resources linking those repositories (`HAS_REPOSITORY`), and paper-scoped affiliations (`AFFILIATED_WITH`), with evidence locators and collection times. Cards never infer a company or university identity from a GitHub account and never merge same-name people.
+
+Reviewed canonical person identities drive generated person cards: a Markdown index and per-person pages under `resources/people/`, and bilingual `/people/` website pages. A canonical person is linked by `SAME_AS` to paper-scoped author nodes, each mapping carrying primary evidence and an `attributes.basis` (for example `orcid-work-match`, or `editorial-approved-name-affiliation` when a name-and-affiliation match is editorially approved rather than an ORCID work match). `scripts/people.py` aggregates authored resources (`AUTHOR_OF`) and paper-scoped affiliations through those mappings. Same-name authors stay separate until a reviewed mapping exists; collective authors (for example a team byline) are not people and get no card. A card is not a complete bibliography.
 
 ### Time semantics
 
@@ -98,13 +101,15 @@ Validation: `python3 -m unittest discover -s tests`, `cd site && npm run build &
 
 采用六类实体：资源、人物、机构、仓库、方向、方法。论文及其官方实现保留为一个规范资源，再关联仓库；GitHub 账号为属性；学校、公司、研究所和实验室均属于机构，并保留具体类型。核心方法需要原始依据，不把所有标签提升为方法。
 
-十类关系及方向见上表，分别为：属于方向、采用方法、作者、论文署名机构、关联仓库、仓库归属、扩展工作、评测于、实验对比、编辑关联。署名机构必须限定具体论文，不推断当前雇佣关系；评测和对比必须填写双语实验条件；“编辑关联”不表示继承或优劣。
+十一类关系及方向见上表，分别为：属于方向、采用方法、作者、论文署名机构、身份映射（SAME_AS）、关联仓库、仓库归属、扩展工作、评测于、实验对比、编辑关联。署名机构必须限定具体论文，不推断当前雇佣关系；身份映射必须指向按论文隔离的署名节点并带原始依据与 `attributes.basis`；评测和对比必须填写双语实验条件；“编辑关联”不表示继承或优劣。
 
 在 `data/knowledge-graph.json` 补充经过审阅的人物、机构、方法与语义关系。实体保留稳定的类型前缀 ID、双语名称、来源与属性；关系保留端点、来源、发生／结束日期、采集时间与条件等属性。来源必须有 HTTP(S) 地址、具体定位、来源类型和可用的采集时间。未知日期为 `null`，禁止补造；发生日期精度由脚本计算，关系 ID 自动稳定生成。英文示例仅展示格式，含占位内容，不能作为正式事实。
 
 首批作者、机构和语义关系只覆盖少量真实工作，其余逐步补齐。缺少连线不代表不存在关系。未来通过 LLM 从论文抽取时，应先形成带原文定位的候选，再审阅发布。
 
-机构实体还驱动自动生成的机构卡片：`resources/organizations/` 下的 Markdown 索引与机构页，以及双语 `/organizations/` 网站页。`scripts/organizations.py` 聚合每个机构已记录的仓库（`OWNED_BY`）、链接这些仓库的资源（`HAS_REPOSITORY`）和限定论文的署名关系（`AFFILIATED_WITH`），并展示证据定位与采集时间。卡片不据 GitHub 账号推断公司或高校身份，不按姓名合并同名人物；人物卡片仍属后续需身份审阅的步骤。
+机构实体还驱动自动生成的机构卡片：`resources/organizations/` 下的 Markdown 索引与机构页，以及双语 `/organizations/` 网站页。`scripts/organizations.py` 聚合每个机构已记录的仓库（`OWNED_BY`）、链接这些仓库的资源（`HAS_REPOSITORY`）和限定论文的署名关系（`AFFILIATED_WITH`），并展示证据定位与采集时间。卡片不据 GitHub 账号推断公司或高校身份，不按姓名合并同名人物。
+
+经过审阅的规范人物身份驱动自动生成的人物卡片：`resources/people/` 下的 Markdown 索引与人物页，以及双语 `/people/` 网站页。规范人物通过 `SAME_AS` 链接到按论文隔离的署名节点，每条映射带原始依据与 `attributes.basis`（如 `orcid-work-match`，或当同名+机构匹配经编辑认可而非 ORCID 作品匹配时的 `editorial-approved-name-affiliation`）。`scripts/people.py` 经这些映射聚合署名资源（`AUTHOR_OF`）与限定论文的署名关系。同名作者在审阅映射核实前保持隔离；集体署名（如团队署名）不是人物，不建卡片。卡片并非完整著作目录。
 
 ### 时间与交互
 

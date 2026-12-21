@@ -12,6 +12,7 @@ from paper_stats import paper_identity, snapshot_for
 from reading_paths import load_paths
 from knowledge_graph import build_graph
 from organizations import organization_facts
+from people import person_facts
 
 
 def repository_url(root):
@@ -69,6 +70,7 @@ def build_payload(root=ROOT):
         "revision": revision, "working_tree": bool(dirty),
         "taxonomy": taxonomy, "resources": exported, "reading_paths": load_paths(root, records),
         "organizations": organization_facts(graph),
+        "people": person_facts(graph),
         "graph": graph,
     }
 

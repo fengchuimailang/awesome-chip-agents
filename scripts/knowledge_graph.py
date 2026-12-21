@@ -12,6 +12,7 @@ RELATIONS = {
     "USES_METHOD": (("resource",), ("method",)),
     "AUTHOR_OF": (("person",), ("resource",)),
     "AFFILIATED_WITH": (("person",), ("organization",)),
+    "SAME_AS": (("person",), ("person",)),
     "HAS_REPOSITORY": (("resource",), ("repository",)),
     "OWNED_BY": (("repository",), ("person", "organization")),
     "EXTENDS": (("resource",), ("resource",)),
@@ -83,13 +84,15 @@ def build_graph(root, taxonomy, resources, repository):
         scope = edge["attributes"].get("resource", "")
         if kind == "AFFILIATED_WITH" and (not scope or nodes.get(scope, {}).get("kind") != "resource"):
             raise ValueError("Affiliation must be scoped to a resource")
+        if kind == "SAME_AS" and not nodes[target]["attributes"].get("identity_scope"):
+            raise ValueError("Identity mapping must target a paper-scoped author node")
         if kind in ("COMPARES_WITH", "EVALUATED_ON"):
             conditions = edge["attributes"].get("conditions")
             if not isinstance(conditions, list) or len(conditions) != 2 or not all(isinstance(part, str) and part.strip() for part in conditions):
                 raise ValueError("Evaluation relations require bilingual conditions")
         if kind == "EVALUATED_ON" and "benchmark" not in nodes[target]["attributes"].get("types", []):
             raise ValueError("EVALUATED_ON target must be a benchmark/dataset resource")
-        if kind in ("USES_METHOD", "EXTENDS", "OWNED_BY", "AFFILIATED_WITH", "AUTHOR_OF", "COMPARES_WITH", "EVALUATED_ON"):
+        if kind in ("USES_METHOD", "EXTENDS", "OWNED_BY", "AFFILIATED_WITH", "AUTHOR_OF", "SAME_AS", "COMPARES_WITH", "EVALUATED_ON"):
             if not any(item.get("kind") == "primary" for item in edge["evidence"]):
                 raise ValueError("Semantic relations require primary-source evidence")
         edge["date_precision"] = precision(edge["date"])

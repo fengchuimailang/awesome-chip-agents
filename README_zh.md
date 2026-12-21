@@ -41,6 +41,7 @@
 - [基准与数据集](resources/benchmarks/README_zh.md)
 - [标签索引](resources/tags/README_zh.md)
 - [机构索引](resources/organizations/README_zh.md)
+- [人物索引](resources/people/README_zh.md)
 - [新闻与动态](resources/news/README_zh.md)
 - [演讲与视频](resources/videos/README_zh.md)
 
