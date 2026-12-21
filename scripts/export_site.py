@@ -11,6 +11,7 @@ from catalog import ROOT, load_catalog, repositories, sorted_records
 from paper_stats import paper_identity, snapshot_for
 from reading_paths import load_paths
 from knowledge_graph import build_graph
+from organizations import organization_facts
 
 
 def repository_url(root):
@@ -62,11 +63,13 @@ def build_payload(root=ROOT):
                 for source in meta.get("download_sources", [])
             ],
         })
+    graph = build_graph(root, taxonomy, exported, repository_url(root))
     return {
         "schema_version": 1, "repository": repository_url(root),
         "revision": revision, "working_tree": bool(dirty),
         "taxonomy": taxonomy, "resources": exported, "reading_paths": load_paths(root, records),
-        "graph": build_graph(root, taxonomy, exported, repository_url(root)),
+        "organizations": organization_facts(graph),
+        "graph": graph,
     }
 
 

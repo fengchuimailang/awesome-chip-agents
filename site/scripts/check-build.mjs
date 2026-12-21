@@ -33,6 +33,27 @@ for (const locale of ['en', 'zh']) {
     assert.ok(homeHtml.includes('id="' + path.id + '"'), locale + ': reading path missing');
     for (const step of path.steps) assert.ok(homeHtml.includes(base + locale + '/resources/' + step.resource + '/'), locale + ': reading step missing');
   }
+  const orgIndexHtml = await readFile(join('dist', locale, 'organizations', 'index.html'), 'utf8');
+  assert.ok(orgIndexHtml.includes(locale === 'zh' ? '机构' : 'Organizations'), locale + ': organizations heading missing');
+  assert.ok(orgIndexHtml.includes('id="page-data"') && orgIndexHtml.includes('"kind":"organizations"'), locale + ': organizations hydration route missing');
+  assert.equal([...orgIndexHtml.matchAll(/role="article"/g)].length, data.organizations.length, locale + ': no-JavaScript organizations index must include every organization');
+  for (const match of orgIndexHtml.matchAll(/href="([^"]+)"/g)) {
+    const href = match[1].split(/[?#]/)[0];
+    if (href.startsWith(base) && !href.startsWith('//')) await access(join('dist', href.slice(base.length), href.endsWith('/') ? 'index.html' : ''));
+  }
+  for (const org of data.organizations) {
+    assert.ok(orgIndexHtml.includes(base + locale + '/organizations/' + org.slug + '/'), locale + ': organization link missing: ' + org.slug);
+    const path = join('dist', locale, 'organizations', org.slug, 'index.html');
+    const html = await readFile(path, 'utf8');
+    assert.ok(html.includes('id="page-data"') && html.includes('"kind":"organization"'), path + ': hydration data missing');
+    assert.ok(!html.includes('<!--app-html-->'), path + ': unrendered page');
+    assert.ok(html.includes(org.label[locale === 'zh' ? 1 : 0].replaceAll('&', '&amp;')), path + ': organization not rendered');
+    for (const rid of org.resources) assert.ok(html.includes(base + locale + '/resources/' + rid + '/'), path + ': organization resource missing: ' + rid);
+    for (const match of html.matchAll(/href="([^"]+)"/g)) {
+      const href = match[1].split(/[?#]/)[0];
+      if (href.startsWith(base) && !href.startsWith('//')) await access(join('dist', href.slice(base.length), href.endsWith('/') ? 'index.html' : ''));
+    }
+  }
   for (const resource of data.resources) {
     const path = join('dist', locale, 'resources', resource.id, 'index.html');
     const html = await readFile(path, 'utf8');

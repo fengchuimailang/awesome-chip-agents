@@ -68,6 +68,8 @@ For example, a paper-scoped affiliation edge uses:
 
 The example uses placeholder IDs/URLs and must not be copied as production facts. Missing affiliations, extensions and comparisons are left absent. The initial enrichment covers a small set of real papers; absence of an edge is not evidence that no relationship exists. Future LLM extraction should produce review candidates with source locators; it must not publish inferred facts directly.
 
+Organization entities also drive generated organization cards: a Markdown index and per-organization pages under `resources/organizations/`, and bilingual `/organizations/` website pages. `scripts/organizations.py` aggregates each organization's recorded repositories (`OWNED_BY`), the resources linking those repositories (`HAS_REPOSITORY`), and paper-scoped affiliations (`AFFILIATED_WITH`), with evidence locators and collection times. Cards never infer a company or university identity from a GitHub account and never merge same-name people; person cards remain a future, identity-reviewed step.
+
 ### Time semantics
 
 The first version explores **publication months**. Cumulative mode includes works through the selected month; Window mode includes publications inside an inclusive range; Compare shows the end-of-month baseline and endpoint, marking explicitly dated additions with thick outlines and ended relations with long dashes. Ended relations require ordered exact `date`/`end_date`; the end date is exclusive. Playback advances the endpoint by month. Colors always indicate entity/relation types, not change status.
@@ -101,6 +103,8 @@ Validation: `python3 -m unittest discover -s tests`, `cd site && npm run build &
 在 `data/knowledge-graph.json` 补充经过审阅的人物、机构、方法与语义关系。实体保留稳定的类型前缀 ID、双语名称、来源与属性；关系保留端点、来源、发生／结束日期、采集时间与条件等属性。来源必须有 HTTP(S) 地址、具体定位、来源类型和可用的采集时间。未知日期为 `null`，禁止补造；发生日期精度由脚本计算，关系 ID 自动稳定生成。英文示例仅展示格式，含占位内容，不能作为正式事实。
 
 首批作者、机构和语义关系只覆盖少量真实工作，其余逐步补齐。缺少连线不代表不存在关系。未来通过 LLM 从论文抽取时，应先形成带原文定位的候选，再审阅发布。
+
+机构实体还驱动自动生成的机构卡片：`resources/organizations/` 下的 Markdown 索引与机构页，以及双语 `/organizations/` 网站页。`scripts/organizations.py` 聚合每个机构已记录的仓库（`OWNED_BY`）、链接这些仓库的资源（`HAS_REPOSITORY`）和限定论文的署名关系（`AFFILIATED_WITH`），并展示证据定位与采集时间。卡片不据 GitHub 账号推断公司或高校身份，不按姓名合并同名人物；人物卡片仍属后续需身份审阅的步骤。
 
 ### 时间与交互
 

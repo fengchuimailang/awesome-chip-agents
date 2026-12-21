@@ -40,6 +40,7 @@ Each record has one primary direction. Cross-references link to the same detail 
 
 - [Benchmarks and Datasets](resources/benchmarks/README.md)
 - [Tags](resources/tags/README.md)
+- [Organizations](resources/organizations/README.md)
 - [News and Announcements](resources/news/README.md)
 - [Talks and Videos](resources/videos/README.md)
 

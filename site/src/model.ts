@@ -2,7 +2,16 @@ import raw from './generated/catalog.json';
 
 export type Pair = [string, string];
 export type Locale = 'en' | 'zh';
-export type Page = { locale: Locale; kind: 'home' | 'catalog' | 'resource' | 'direction' | 'metrics' | 'graph' | 'missing'; id?: string };
+export type Page = { locale: Locale; kind: 'home' | 'catalog' | 'resource' | 'direction' | 'metrics' | 'graph' | 'organizations' | 'organization' | 'missing'; id?: string };
+export type Evidence = { url: string; locator: string; kind: 'primary' | 'catalog'; retrieved_at?: string | null };
+export type Organization = {
+  id: string; slug: string; label: Pair;
+  organization_kind: string | null; github: string | null; url: string | null;
+  repositories: { name: string; url: string | null; resources: string[] }[];
+  resources: string[];
+  persons: { person: string; label: Pair; resource: string; evidence: Evidence[] }[];
+  evidence: Evidence[]; recorded_at: string | null;
+};
 export type Snapshot = {
   stars?: number; pushed_at?: string | null; fetched_at?: string;
   fetch_error?: string | null; archived?: boolean;
@@ -32,15 +41,17 @@ export type Resource = {
 export const catalog = raw as unknown as {
   schema_version: number; repository: string; revision: string; working_tree: boolean;
   taxonomy: Record<'directions' | 'tags' | 'types', Record<string, Pair>>;
-  resources: Resource[]; reading_paths: ReadingPath[];
+  resources: Resource[]; reading_paths: ReadingPath[]; organizations: Organization[];
 };
 export const index = Object.fromEntries(catalog.resources.map(resource => [resource.id, resource]));
+export const orgIndex = Object.fromEntries(catalog.organizations.map(org => [org.slug, org]));
 export const base = import.meta.env.BASE_URL;
 export const local = (path = '') => base + path.replace(/^[/]+/, '');
 export const route = (page: Page) => local(page.locale + '/' + (
   page.kind === 'home' ? '' :
   page.kind === 'resource' ? 'resources/' + page.id + '/' :
   page.kind === 'direction' ? 'directions/' + page.id + '/' :
+  page.kind === 'organization' ? 'organizations/' + page.id + '/' :
   page.kind + '/'
 ));
 export const text = (locale: Locale, en: string, zh: string) => locale === 'zh' ? zh : en;
@@ -53,8 +64,9 @@ export function parsePage(path: string): Page {
   const locale = parts[0] === 'zh' ? 'zh' : 'en';
   if (!parts.length || parts.length === 1 && ['en', 'zh'].includes(parts[0])) return { locale, kind: 'home' };
   if (!['en', 'zh'].includes(parts[0])) return { locale, kind: 'missing' };
-  if (parts.length === 2 && ['catalog', 'metrics', 'graph'].includes(parts[1])) return { locale, kind: parts[1] as 'catalog' | 'metrics' | 'graph' };
+  if (parts.length === 2 && ['catalog', 'metrics', 'graph', 'organizations'].includes(parts[1])) return { locale, kind: parts[1] as 'catalog' | 'metrics' | 'graph' | 'organizations' };
   if (parts.length === 3 && parts[1] === 'resources' && index[parts[2]]) return { locale, kind: 'resource', id: parts[2] };
   if (parts.length === 3 && parts[1] === 'directions' && catalog.taxonomy.directions[parts[2]]) return { locale, kind: 'direction', id: parts[2] };
+  if (parts.length === 3 && parts[1] === 'organizations' && orgIndex[parts[2]]) return { locale, kind: 'organization', id: parts[2] };
   return { locale, kind: 'missing' };
 }

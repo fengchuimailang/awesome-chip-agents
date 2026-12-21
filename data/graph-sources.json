@@ -12558,6 +12558,545 @@
       "retrieved_at": "2026-12-20T19:53:48Z",
       "nodes": [],
       "edges": []
+    },
+    "authors:amschem": {
+      "url": "https://arxiv.org/abs/2611.12333",
+      "retrieved_at": "2026-12-21T04:54:45Z",
+      "nodes": [
+        {
+          "id": "person:amschem:3fb0dbdd5a31",
+          "kind": "person",
+          "label": [
+            "Shi, Yichen",
+            "Shi, Yichen"
+          ],
+          "recorded_at": "2026-12-21T04:54:45Z",
+          "attributes": {
+            "identity_scope": "resource:amschem",
+            "author_position": 1,
+            "listed_authors": 10
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.12333",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:45Z"
+            }
+          ]
+        },
+        {
+          "id": "person:amschem:35d86cbbe1ba",
+          "kind": "person",
+          "label": [
+            "Wang, Zhiyuan",
+            "Wang, Zhiyuan"
+          ],
+          "recorded_at": "2026-12-21T04:54:45Z",
+          "attributes": {
+            "identity_scope": "resource:amschem",
+            "author_position": 2,
+            "listed_authors": 10
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.12333",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:45Z"
+            }
+          ]
+        },
+        {
+          "id": "person:amschem:f6710ac00b0f",
+          "kind": "person",
+          "label": [
+            "Cui, Jianing",
+            "Cui, Jianing"
+          ],
+          "recorded_at": "2026-12-21T04:54:45Z",
+          "attributes": {
+            "identity_scope": "resource:amschem",
+            "author_position": 3,
+            "listed_authors": 10
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.12333",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:45Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:amschem:3fb0dbdd5a31",
+          "target": "resource:amschem",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:45Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.12333",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:45Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:amschem:35d86cbbe1ba",
+          "target": "resource:amschem",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:45Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.12333",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:45Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:amschem:f6710ac00b0f",
+          "target": "resource:amschem",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:45Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.12333",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:45Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:optilean": {
+      "url": "https://arxiv.org/abs/2612.16515",
+      "retrieved_at": "2026-12-21T04:54:46Z",
+      "nodes": [
+        {
+          "id": "person:optilean:98cba185f979",
+          "kind": "person",
+          "label": [
+            "Arnold, Felix",
+            "Arnold, Felix"
+          ],
+          "recorded_at": "2026-12-21T04:54:46Z",
+          "attributes": {
+            "identity_scope": "resource:optilean",
+            "author_position": 1,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.16515",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:46Z"
+            }
+          ]
+        },
+        {
+          "id": "person:optilean:52779e738f02",
+          "kind": "person",
+          "label": [
+            "Girelli, Giulio",
+            "Girelli, Giulio"
+          ],
+          "recorded_at": "2026-12-21T04:54:46Z",
+          "attributes": {
+            "identity_scope": "resource:optilean",
+            "author_position": 2,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.16515",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:46Z"
+            }
+          ]
+        },
+        {
+          "id": "person:optilean:e097eea8055c",
+          "kind": "person",
+          "label": [
+            "Amaudruz, Ryan",
+            "Amaudruz, Ryan"
+          ],
+          "recorded_at": "2026-12-21T04:54:46Z",
+          "attributes": {
+            "identity_scope": "resource:optilean",
+            "author_position": 3,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.16515",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:46Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:optilean:98cba185f979",
+          "target": "resource:optilean",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:46Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.16515",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:46Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:optilean:52779e738f02",
+          "target": "resource:optilean",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:46Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.16515",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:46Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:optilean:e097eea8055c",
+          "target": "resource:optilean",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:46Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2612.16515",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:46Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:rtlscout": {
+      "url": "https://arxiv.org/abs/2606.06530",
+      "retrieved_at": "2026-12-21T04:54:49Z",
+      "nodes": [
+        {
+          "id": "person:rtlscout:98cba185f979",
+          "kind": "person",
+          "label": [
+            "Arnold, Felix",
+            "Arnold, Felix"
+          ],
+          "recorded_at": "2026-12-21T04:54:49Z",
+          "attributes": {
+            "identity_scope": "resource:rtlscout",
+            "author_position": 1,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2606.06530",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:49Z"
+            }
+          ]
+        },
+        {
+          "id": "person:rtlscout:e097eea8055c",
+          "kind": "person",
+          "label": [
+            "Amaudruz, Ryan",
+            "Amaudruz, Ryan"
+          ],
+          "recorded_at": "2026-12-21T04:54:49Z",
+          "attributes": {
+            "identity_scope": "resource:rtlscout",
+            "author_position": 2,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2606.06530",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:49Z"
+            }
+          ]
+        },
+        {
+          "id": "person:rtlscout:668220deaba0",
+          "kind": "person",
+          "label": [
+            "Tsaras, Dimitrios",
+            "Tsaras, Dimitrios"
+          ],
+          "recorded_at": "2026-12-21T04:54:49Z",
+          "attributes": {
+            "identity_scope": "resource:rtlscout",
+            "author_position": 3,
+            "listed_authors": 5
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2606.06530",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:49Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:rtlscout:98cba185f979",
+          "target": "resource:rtlscout",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:49Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2606.06530",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:49Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:rtlscout:e097eea8055c",
+          "target": "resource:rtlscout",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:49Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2606.06530",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:49Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:rtlscout:668220deaba0",
+          "target": "resource:rtlscout",
+          "date": null,
+          "recorded_at": "2026-12-21T04:54:49Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2606.06530",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:49Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:huawei-csl/optilean": {
+      "url": "https://api.github.com/repos/huawei-csl/optilean",
+      "retrieved_at": "2026-12-21T04:54:52Z",
+      "nodes": [
+        {
+          "id": "organization:github:234563461",
+          "kind": "organization",
+          "label": [
+            "huawei-csl",
+            "huawei-csl"
+          ],
+          "recorded_at": "2026-12-21T04:54:52Z",
+          "attributes": {
+            "github": "huawei-csl",
+            "url": "https://github.com/huawei-csl",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/huawei-csl/optilean",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:52Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:huawei-csl/optilean",
+          "target": "organization:github:234563461",
+          "recorded_at": "2026-12-21T04:54:52Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/huawei-csl/optilean",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:52Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:huawei-csl/rtlscout": {
+      "url": "https://api.github.com/repos/huawei-csl/rtlscout",
+      "retrieved_at": "2026-12-21T04:54:53Z",
+      "nodes": [
+        {
+          "id": "organization:github:234563461",
+          "kind": "organization",
+          "label": [
+            "huawei-csl",
+            "huawei-csl"
+          ],
+          "recorded_at": "2026-12-21T04:54:53Z",
+          "attributes": {
+            "github": "huawei-csl",
+            "url": "https://github.com/huawei-csl",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/huawei-csl/rtlscout",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:53Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:huawei-csl/rtlscout",
+          "target": "organization:github:234563461",
+          "recorded_at": "2026-12-21T04:54:53Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/huawei-csl/rtlscout",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:53Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:huawei-csl/verilax": {
+      "url": "https://api.github.com/repos/huawei-csl/verilax",
+      "retrieved_at": "2026-12-21T04:54:54Z",
+      "nodes": [
+        {
+          "id": "organization:github:234563461",
+          "kind": "organization",
+          "label": [
+            "huawei-csl",
+            "huawei-csl"
+          ],
+          "recorded_at": "2026-12-21T04:54:54Z",
+          "attributes": {
+            "github": "huawei-csl",
+            "url": "https://github.com/huawei-csl",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/huawei-csl/verilax",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:54Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:huawei-csl/verilax",
+          "target": "organization:github:234563461",
+          "recorded_at": "2026-12-21T04:54:54Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/huawei-csl/verilax",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:54Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:plex1/rtlscout-bench": {
+      "url": "https://api.github.com/repos/plex1/rtlscout-bench",
+      "retrieved_at": "2026-12-21T04:54:55Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:ted-team/openpdk": {
+      "url": "https://api.github.com/repos/ted-team/openpdk",
+      "retrieved_at": "2026-12-21T04:54:56Z",
+      "nodes": [
+        {
+          "id": "organization:github:126301052",
+          "kind": "organization",
+          "label": [
+            "ted-team",
+            "ted-team"
+          ],
+          "recorded_at": "2026-12-21T04:54:56Z",
+          "attributes": {
+            "github": "ted-team",
+            "url": "https://github.com/ted-team",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/ted-team/openpdk",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:56Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:ted-team/openpdk",
+          "target": "organization:github:126301052",
+          "recorded_at": "2026-12-21T04:54:56Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/ted-team/openpdk",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T04:54:56Z"
+            }
+          ]
+        }
+      ]
     }
   }
 }

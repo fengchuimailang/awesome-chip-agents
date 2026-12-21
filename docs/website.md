@@ -8,7 +8,9 @@ The bilingual [progress graph](knowledge-graph.md) adds G6 force-directed explor
 
 Edit `resources/` metadata and English/Chinese descriptions, plus the fixed vocabulary in `data/taxonomy.json`. Run `python3 scripts/catalog.py` to update Markdown. Website builds call `scripts/export_site.py`, reuse the same catalog validation, and export descriptions, links, relationships, and metric snapshots to ignored `site/src/generated/catalog.json`. Generated JSON, HTML, and dependencies are not committed.
 
-The website generates English and Simplified Chinese home, catalog, direction, metric, and resource pages as HTML. React hydrates search and filters. Query parameters preserve filters when sharing links or switching languages. Publication dates, year-only precision, unknown dates, cross-references, and source notes follow the catalog. The footer identifies the source revision and local changes.
+The website generates English and Simplified Chinese home, catalog, direction, metric, resource, and organization pages as HTML. React hydrates search and filters. Query parameters preserve filters when sharing links or switching languages. Publication dates, year-only precision, unknown dates, cross-references, and source notes follow the catalog. The footer identifies the source revision and local changes.
+
+The `/organizations/` index and per-organization cards aggregate progress-graph evidence: verified GitHub organization accounts and reviewed institutions, their recorded repositories, the resources that link those repositories, and paper-scoped affiliations. Cards never infer a company or university identity from an account, never merge same-name people, and show evidence locators and collection times; absence of a link is not evidence that no relationship exists. The same data renders the Markdown organization index under `resources/organizations/`.
 
 The interactive catalog shows 24 entries per page, with card and compact list views. URLs preserve `q`, `direction`, `type`, `tag`, `collection`, `evidence`, `sort`, `page`, and `view`. Collections distinguish tools/platforms, papers/benchmarks, and benchmarks/datasets using existing metadata. Home task shortcuts use these same filters. Without JavaScript, catalog HTML includes every resource.
 
@@ -76,7 +78,9 @@ References: [Vite prerendering](https://vite.dev/guide/ssr.html#pre-rendering-ss
 
 日常编辑 `resources/` 的 metadata、中英文介绍及 `data/taxonomy.json` 固定词表。运行 `python3 scripts/catalog.py` 更新 Markdown。网站构建调用 `scripts/export_site.py`，复用同一份目录校验，导出正文、链接、关联资源和指标快照到不提交的 `site/src/generated/catalog.json`。生成的 JSON、HTML 和依赖不提交仓库。
 
-中英文首页、列表、方向、统计和资源详情均生成 HTML，React 接管搜索筛选。URL 查询参数保留筛选条件，支持分享和切换语言。日期精度、未知日期、跨方向入口及来源说明沿用目录。页脚标注来源版本和本地修改状态。
+中英文首页、列表、方向、统计、资源详情和机构页均生成 HTML，React 接管搜索筛选。URL 查询参数保留筛选条件，支持分享和切换语言。日期精度、未知日期、跨方向入口及来源说明沿用目录。页脚标注来源版本和本地修改状态。
+
+`/organizations/` 机构索引与机构卡片聚合进展图谱证据：已核实的 GitHub 组织账号与经过审阅的机构、其名下已记录仓库、链接这些仓库的资源，以及限定论文的署名关系。卡片不据账号推断公司或高校身份，不按姓名合并同名人物，并展示证据定位与采集时间；缺少连线不代表不存在关系。同一份数据同时渲染 `resources/organizations/` 下的 Markdown 机构索引。
 
 交互列表每页显示 24 项，可切换卡片与紧凑列表。URL 保留 `q`、`direction`、`type`、`tag`、`collection`、`evidence`、`sort`、`page`、`view`。资源集合按已有 metadata 区分工具与平台、论文与基准、基准与数据集，首页任务快捷入口复用这些筛选。关闭 JavaScript 后，列表 HTML 仍包含全部资源。
 

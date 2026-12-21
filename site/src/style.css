@@ -316,6 +316,11 @@
 .download-row p { margin-bottom: 0.5rem; }
 .metric-value { display: block; font-size: 1.75rem; margin-block: 0.5rem; }
 .related { display: flex; flex-direction: column; gap: 0.75rem; }
+.org-repository + .org-repository { margin-top: 1.5rem; }
+.org-repository .related a, .org-affiliations a { display: inline-flex; align-items: center; gap: 0.375rem; }
+.org-affiliations { margin: 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; color: var(--muted-foreground); }
+.org-affiliations li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; }
+.org-affiliations a { color: var(--primary); }
 .metrics-explainer { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-block: 2.5rem; }
 .metrics-explainer > [data-slot="card"]:first-child { --card: var(--surface-tint); }
 .profile-explainer { margin-top: 2rem; scroll-margin-top: 2rem; }
