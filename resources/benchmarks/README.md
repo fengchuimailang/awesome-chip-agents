@@ -4,12 +4,12 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-46 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+47 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
 | [RTL Generation and Editing](#rtl-generation) | 16 |
-| [Verification, Debugging and Specifications](#verification-debugging) | 8 |
+| [Verification, Debugging and Specifications](#verification-debugging) | 9 |
 | [Physical Design and EDA Flows](#physical-design) | 7 |
 | [Analog and RF Design](#analog-rf) | 6 |
 | [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 6 |
@@ -88,6 +88,12 @@
 <a id="verification-debugging"></a>
 
 ## Verification, Debugging and Specifications
+
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[Triptych](../../resources/verification-debugging/triptych.md)**<br>Benchmarks repository-level RTL agents on linked bug localization, assertion generation and bug-triggering stimulus tasks across 130 bugs in six processor and SoC designs. | [RTL](../../resources/tags/rtl.md) · [Debugging](../../resources/tags/debugging.md) · [Verification](../../resources/tags/verification.md) · [Testbench](../../resources/tags/testbench.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Repository-level tasks](../../resources/tags/repository-level.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.26821) | — | — | — |
 
 ### 2026-11
 

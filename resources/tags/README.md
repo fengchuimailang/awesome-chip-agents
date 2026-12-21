@@ -6,14 +6,14 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 78 |
+| [RTL](rtl.md) | 79 |
 | [Code generation](generation.md) | 26 |
 | [Code editing](editing.md) | 5 |
-| [Verification](verification.md) | 44 |
-| [Debugging](debugging.md) | 22 |
+| [Verification](verification.md) | 45 |
+| [Debugging](debugging.md) | 23 |
 | [Formal verification](formal.md) | 23 |
 | [Simulation](simulation.md) | 33 |
-| [Testbench](testbench.md) | 10 |
+| [Testbench](testbench.md) | 11 |
 | [Waveforms](waveform.md) | 12 |
 | [Specifications](specification.md) | 8 |
 | [Physical design](physical-design.md) | 28 |
@@ -27,14 +27,14 @@
 | [HW/SW co-design](codesign.md) | 6 |
 | [RISC-V](risc-v.md) | 6 |
 | [FPGA](fpga.md) | 10 |
-| [Repository-level tasks](repository-level.md) | 6 |
+| [Repository-level tasks](repository-level.md) | 7 |
 | [Multi-agent](multi-agent.md) | 31 |
 | [Tool use](tool-use.md) | 75 |
 | [Memory / experience](memory.md) | 6 |
 | [Infrastructure](infrastructure.md) | 44 |
-| [Benchmark](benchmark.md) | 42 |
+| [Benchmark](benchmark.md) | 43 |
 | [Dataset](dataset.md) | 13 |
-| [Evaluation](evaluation.md) | 57 |
+| [Evaluation](evaluation.md) | 58 |
 | [Commercial platform](commercial.md) | 29 |
 | [Overview / tutorial](overview.md) | 7 |
 | [Board / PCB](board.md) | 9 |

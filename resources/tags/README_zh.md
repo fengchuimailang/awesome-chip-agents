@@ -6,14 +6,14 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 78 |
+| [RTL](rtl.md) | 79 |
 | [代码生成](generation.md) | 26 |
 | [代码编辑](editing.md) | 5 |
-| [验证](verification.md) | 44 |
-| [调试](debugging.md) | 22 |
+| [验证](verification.md) | 45 |
+| [调试](debugging.md) | 23 |
 | [形式验证](formal.md) | 23 |
 | [仿真](simulation.md) | 33 |
-| [测试平台](testbench.md) | 10 |
+| [测试平台](testbench.md) | 11 |
 | [波形分析](waveform.md) | 12 |
 | [规格推断](specification.md) | 8 |
 | [物理设计](physical-design.md) | 28 |
@@ -27,14 +27,14 @@
 | [软硬件协同](codesign.md) | 6 |
 | [RISC-V](risc-v.md) | 6 |
 | [FPGA](fpga.md) | 10 |
-| [仓库级任务](repository-level.md) | 6 |
+| [仓库级任务](repository-level.md) | 7 |
 | [多 Agent](multi-agent.md) | 31 |
 | [工具调用](tool-use.md) | 75 |
 | [记忆与经验](memory.md) | 6 |
 | [基础设施](infrastructure.md) | 44 |
-| [基准](benchmark.md) | 42 |
+| [基准](benchmark.md) | 43 |
 | [数据集](dataset.md) | 13 |
-| [评测](evaluation.md) | 57 |
+| [评测](evaluation.md) | 58 |
 | [商业平台](commercial.md) | 29 |
 | [综述 / 教程](overview.md) | 7 |
 | [板级 / PCB](board.md) | 9 |

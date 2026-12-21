@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
 | [SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md) | 2026-12-15 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [Pallas14](../../resources/board-system-design/pallas14.md) | 2026-12-15 | Board, Packaging and System Design / 板级、封装与系统设计 |
