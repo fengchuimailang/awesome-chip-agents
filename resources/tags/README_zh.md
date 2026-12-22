@@ -6,7 +6,7 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 80 |
+| [RTL](rtl.md) | 81 |
 | [代码生成](generation.md) | 27 |
 | [代码编辑](editing.md) | 6 |
 | [验证](verification.md) | 47 |
@@ -25,21 +25,21 @@
 | [架构探索](architecture.md) | 17 |
 | [HLS](hls.md) | 6 |
 | [软硬件协同](codesign.md) | 6 |
-| [RISC-V](risc-v.md) | 6 |
+| [RISC-V](risc-v.md) | 7 |
 | [FPGA](fpga.md) | 10 |
 | [仓库级任务](repository-level.md) | 7 |
-| [多 Agent](multi-agent.md) | 31 |
-| [工具调用](tool-use.md) | 79 |
+| [多 Agent](multi-agent.md) | 32 |
+| [工具调用](tool-use.md) | 80 |
 | [记忆与经验](memory.md) | 6 |
-| [基础设施](infrastructure.md) | 46 |
+| [基础设施](infrastructure.md) | 47 |
 | [基准](benchmark.md) | 46 |
 | [数据集](dataset.md) | 13 |
-| [评测](evaluation.md) | 59 |
+| [评测](evaluation.md) | 60 |
 | [商业平台](commercial.md) | 29 |
 | [综述 / 教程](overview.md) | 7 |
 | [板级 / PCB](board.md) | 9 |
 | [封装 / 3D IC](packaging.md) | 2 |
 | [系统设计](system.md) | 5 |
-| [厂商报告](vendor-report.md) | 51 |
-| [公告](news.md) | 18 |
+| [厂商报告](vendor-report.md) | 53 |
+| [公告](news.md) | 20 |
 | [演讲 / 视频](video.md) | 7 |

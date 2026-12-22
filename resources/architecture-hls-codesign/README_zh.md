@@ -105,6 +105,12 @@
 
 # 相关动态与视频
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[OpenAI Voyager chip-design results](../../resources/architecture-hls-codesign/openai-voyager-chip-design-2026.md)**<br>介绍 Voyager 合作计划中 GPT-Ada 从规格生成 RV64GC CPU RTL、完成 GDPx 芯片设计任务及 PCB 布局布线的评测结果。 | [公告](../../resources/tags/news.md) · [RISC-V](../../resources/tags/risc-v.md) · [RTL](../../resources/tags/rtl.md) · [评测](../../resources/tags/evaluation.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://openai.com/index/voyager/) | — | — | — |
+
 ## 2026-11
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |

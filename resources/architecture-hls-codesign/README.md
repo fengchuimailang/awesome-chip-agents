@@ -105,6 +105,12 @@ Newest publication month first. Cross-references share the original record; repo
 
 # Related News and Videos
 
+## 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[OpenAI Voyager chip-design results](../../resources/architecture-hls-codesign/openai-voyager-chip-design-2026.md)**<br>Reports GPT-Ada evaluations on specification-to-RTL RV64GC CPU design, GDPx chip-design tasks and PCB placement and routing through the Voyager partner program. | [Announcement](../../resources/tags/news.md) · [RISC-V](../../resources/tags/risc-v.md) · [RTL](../../resources/tags/rtl.md) · [Evaluation](../../resources/tags/evaluation.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | [Source](https://openai.com/index/voyager/) | — | — | — |
+
 ## 2026-11
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |

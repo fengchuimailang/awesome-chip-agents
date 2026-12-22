@@ -6,7 +6,7 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 80 |
+| [RTL](rtl.md) | 81 |
 | [Code generation](generation.md) | 27 |
 | [Code editing](editing.md) | 6 |
 | [Verification](verification.md) | 47 |
@@ -25,21 +25,21 @@
 | [Architecture exploration](architecture.md) | 17 |
 | [HLS](hls.md) | 6 |
 | [HW/SW co-design](codesign.md) | 6 |
-| [RISC-V](risc-v.md) | 6 |
+| [RISC-V](risc-v.md) | 7 |
 | [FPGA](fpga.md) | 10 |
 | [Repository-level tasks](repository-level.md) | 7 |
-| [Multi-agent](multi-agent.md) | 31 |
-| [Tool use](tool-use.md) | 79 |
+| [Multi-agent](multi-agent.md) | 32 |
+| [Tool use](tool-use.md) | 80 |
 | [Memory / experience](memory.md) | 6 |
-| [Infrastructure](infrastructure.md) | 46 |
+| [Infrastructure](infrastructure.md) | 47 |
 | [Benchmark](benchmark.md) | 46 |
 | [Dataset](dataset.md) | 13 |
-| [Evaluation](evaluation.md) | 59 |
+| [Evaluation](evaluation.md) | 60 |
 | [Commercial platform](commercial.md) | 29 |
 | [Overview / tutorial](overview.md) | 7 |
 | [Board / PCB](board.md) | 9 |
 | [Packaging / 3D IC](packaging.md) | 2 |
 | [System design](system.md) | 5 |
-| [Vendor-reported](vendor-report.md) | 51 |
-| [Announcement](news.md) | 18 |
+| [Vendor-reported](vendor-report.md) | 53 |
+| [Announcement](news.md) | 20 |
 | [Talk / video](video.md) | 7 |
