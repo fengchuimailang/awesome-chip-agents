@@ -4,13 +4,13 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-50 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+51 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
 | [RTL Generation and Editing](#rtl-generation) | 17 |
 | [Verification, Debugging and Specifications](#verification-debugging) | 9 |
-| [Physical Design and EDA Flows](#physical-design) | 7 |
+| [Physical Design and EDA Flows](#physical-design) | 8 |
 | [Analog and RF Design](#analog-rf) | 8 |
 | [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 6 |
 | [Board, Packaging and System Design](#board-system-design) | 3 |
@@ -144,6 +144,7 @@
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
 | **[SiliconBench v1.0](../../resources/physical-design/siliconbench.md)**<br>Benchmarks agents on 94 SystemVerilog repository tasks with checks spanning RTL simulation, synthesis, timing and physical implementation. | [RTL](../../resources/tags/rtl.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Repository-level tasks](../../resources/tags/repository-level.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.20526) · [Citations: 0 · OpenAlex](https://openalex.org/W7252404302)<br>Fetched 2026-12-20 | [hkust-zhiyao/SiliconBench](https://github.com/hkust-zhiyao/SiliconBench) | 7 | 2026-11-21<br>Fetched 2026-12-21 |
+| **[SGLayout](../../resources/physical-design/slayout.md)**<br>Schema-guided self-refining framework that maps geometric DRC and intent findings back to precise code targets in LLM-generated parameterized layouts. | [Physical design](../../resources/tags/physical-design.md) · [Code generation](../../resources/tags/generation.md) · [DRC](../../resources/tags/drc.md) · [Evaluation](../../resources/tags/evaluation.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Paper / Open-source project | [Paper](https://arxiv.org/abs/2611.25410) | [Zeplll/SGLayout-benchmark](https://github.com/Zeplll/SGLayout-benchmark) | — | Metadata unavailable |
 
 ### 2026-09
 

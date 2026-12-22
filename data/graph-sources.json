@@ -13097,6 +13097,300 @@
           ]
         }
       ]
+    },
+    "authors:codev-series": {
+      "url": "https://arxiv.org/abs/2505.24183",
+      "retrieved_at": "2026-12-21T07:29:29Z",
+      "nodes": [
+        {
+          "id": "person:codev-series:dc6f417009a7",
+          "kind": "person",
+          "label": [
+            "Zhu, Yaoyu",
+            "Zhu, Yaoyu"
+          ],
+          "recorded_at": "2026-12-21T07:29:29Z",
+          "attributes": {
+            "identity_scope": "resource:codev-series",
+            "author_position": 1,
+            "listed_authors": 19
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2505.24183",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:29Z"
+            }
+          ]
+        },
+        {
+          "id": "person:codev-series:e095d439f33b",
+          "kind": "person",
+          "label": [
+            "Huang, Di",
+            "Huang, Di"
+          ],
+          "recorded_at": "2026-12-21T07:29:29Z",
+          "attributes": {
+            "identity_scope": "resource:codev-series",
+            "author_position": 2,
+            "listed_authors": 19
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2505.24183",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:29Z"
+            }
+          ]
+        },
+        {
+          "id": "person:codev-series:fb1fccb758cc",
+          "kind": "person",
+          "label": [
+            "Lyu, Hanqi",
+            "Lyu, Hanqi"
+          ],
+          "recorded_at": "2026-12-21T07:29:29Z",
+          "attributes": {
+            "identity_scope": "resource:codev-series",
+            "author_position": 3,
+            "listed_authors": 19
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2505.24183",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:29Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:codev-series:dc6f417009a7",
+          "target": "resource:codev-series",
+          "date": null,
+          "recorded_at": "2026-12-21T07:29:29Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2505.24183",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:29Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:codev-series:e095d439f33b",
+          "target": "resource:codev-series",
+          "date": null,
+          "recorded_at": "2026-12-21T07:29:29Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2505.24183",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:29Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:codev-series:fb1fccb758cc",
+          "target": "resource:codev-series",
+          "date": null,
+          "recorded_at": "2026-12-21T07:29:29Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2505.24183",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:29Z"
+            }
+          ]
+        }
+      ]
+    },
+    "authors:slayout": {
+      "url": "https://arxiv.org/abs/2611.25410",
+      "retrieved_at": "2026-12-21T07:29:30Z",
+      "nodes": [
+        {
+          "id": "person:slayout:b0db391159dd",
+          "kind": "person",
+          "label": [
+            "Chen, Siyang",
+            "Chen, Siyang"
+          ],
+          "recorded_at": "2026-12-21T07:29:30Z",
+          "attributes": {
+            "identity_scope": "resource:slayout",
+            "author_position": 1,
+            "listed_authors": 8
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.25410",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:30Z"
+            }
+          ]
+        },
+        {
+          "id": "person:slayout:66f30b22c1ad",
+          "kind": "person",
+          "label": [
+            "Pu, Yuan",
+            "Pu, Yuan"
+          ],
+          "recorded_at": "2026-12-21T07:29:30Z",
+          "attributes": {
+            "identity_scope": "resource:slayout",
+            "author_position": 2,
+            "listed_authors": 8
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.25410",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:30Z"
+            }
+          ]
+        },
+        {
+          "id": "person:slayout:fe3dfb978150",
+          "kind": "person",
+          "label": [
+            "Qin, Yuhan",
+            "Qin, Yuhan"
+          ],
+          "recorded_at": "2026-12-21T07:29:30Z",
+          "attributes": {
+            "identity_scope": "resource:slayout",
+            "author_position": 3,
+            "listed_authors": 8
+          },
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.25410",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:30Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:slayout:b0db391159dd",
+          "target": "resource:slayout",
+          "date": null,
+          "recorded_at": "2026-12-21T07:29:30Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.25410",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:30Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:slayout:66f30b22c1ad",
+          "target": "resource:slayout",
+          "date": null,
+          "recorded_at": "2026-12-21T07:29:30Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.25410",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:30Z"
+            }
+          ]
+        },
+        {
+          "kind": "AUTHOR_OF",
+          "source": "person:slayout:fe3dfb978150",
+          "target": "resource:slayout",
+          "date": null,
+          "recorded_at": "2026-12-21T07:29:30Z",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/2611.25410",
+              "locator": "citation_author (first three names in source order)",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:30Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:hengliao1972/normative_language": {
+      "url": "https://api.github.com/repos/hengliao1972/normative_language",
+      "retrieved_at": "2026-12-21T07:29:36Z",
+      "nodes": [],
+      "edges": []
+    },
+    "owner:huawei-csl/spire-hdl": {
+      "url": "https://api.github.com/repos/huawei-csl/spire-hdl",
+      "retrieved_at": "2026-12-21T07:29:36Z",
+      "nodes": [
+        {
+          "id": "organization:github:234563461",
+          "kind": "organization",
+          "label": [
+            "huawei-csl",
+            "huawei-csl"
+          ],
+          "recorded_at": "2026-12-21T07:29:36Z",
+          "attributes": {
+            "github": "huawei-csl",
+            "url": "https://github.com/huawei-csl",
+            "organization_kind": "github-organization"
+          },
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/huawei-csl/spire-hdl",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:36Z"
+            }
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "kind": "OWNED_BY",
+          "source": "repository:huawei-csl/spire-hdl",
+          "target": "organization:github:234563461",
+          "recorded_at": "2026-12-21T07:29:36Z",
+          "evidence": [
+            {
+              "url": "https://api.github.com/repos/huawei-csl/spire-hdl",
+              "locator": "owner.id / owner.login / owner.type",
+              "kind": "primary",
+              "retrieved_at": "2026-12-21T07:29:36Z"
+            }
+          ]
+        }
+      ]
+    },
+    "owner:zeplll/sglayout-benchmark": {
+      "url": "https://api.github.com/repos/Zeplll/SGLayout-benchmark",
+      "retrieved_at": "2026-12-21T07:29:37Z",
+      "nodes": [],
+      "edges": []
     }
   }
 }

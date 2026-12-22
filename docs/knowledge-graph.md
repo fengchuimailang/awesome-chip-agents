@@ -34,6 +34,23 @@ The weekly existing refresh workflow runs `--all` with the built-in GitHub token
 | `topic` | Existing direction taxonomy |
 | `method` | Selected core methods supported by evidence; tags are not automatically promoted |
 
+### Reviewed Chinese labels
+
+Collected person and organization entities keep their original paper/GitHub names in both label slots. `data/labels-zh.json` supplies **reviewed Chinese display names** for entities whose Chinese name has primary evidence (for example an official company page or a university announcement). Each entry overrides only the `zh` slot of an existing entity; the English slot must match exactly, and every override carries primary evidence exposed as `label_evidence`. The layer never creates nodes, changes IDs, or replaces primary evidence, and it is applied after both sources are merged so automatic refreshes cannot wipe it. Names without a reliable Chinese source stay in their original form; a GitHub account name is not translated by convention.
+
+`SAME_AS`-style `ORGANIZATION_SAME_AS` links a reviewed named institution to its GitHub organization account (for example NVIDIA Research / NVlabs, backed by NVIDIA's official research-project list). The named institution is the canonical card; the account's repositories, affiliations and evidence are absorbed, and the account's link is retained. No company or university identity is inferred from an account alone.
+
+### Semantic relation candidates
+
+`scripts/graph_candidates.py` prepares a citable input pack from the catalog and validates reviewed relation drafts against the graph schema:
+
+```sh
+python3 scripts/graph_candidates.py prepare --output /tmp/graph-input.json
+python3 scripts/graph_candidates.py validate --input /tmp/graph-candidates.json
+```
+
+An LLM or reviewer drafts `EXTENDS` / `COMPARES_WITH` / `EVALUATED_ON` / `USES_METHOD` / `AFFILIATED_WITH` candidates with a precise source locator. `validate` enforces the same rules as `build_graph` (endpoint types, paper scope, bilingual conditions, benchmark targets, primary evidence) and returns a review draft. **Candidates are never published automatically**: `data/graph-candidates.json` is not consumed by the graph. A reviewer must copy accepted edges into `data/knowledge-graph.json`, where they are validated again. This keeps inferred facts out of the published graph until a human approves them.
+
 | Relation | Direction and requirements |
 | --- | --- |
 | `IN_TOPIC` | Resource → Topic; primary or secondary direction |
@@ -41,6 +58,7 @@ The weekly existing refresh workflow runs `--all` with the built-in GitHub token
 | `AUTHOR_OF` | Person → Resource; primary author-list evidence |
 | `AFFILIATED_WITH` | Person → Organization; primary source and `attributes.resource` naming the specific `resource:<id>` |
 | `SAME_AS` | Person → paper-scoped Person; reviewed identity mapping with primary evidence and `attributes.basis` |
+| `ORGANIZATION_SAME_AS` | Symmetric Organization ↔ Organization; reviewed alignment of a named institution with its GitHub account, requires `attributes.basis` and primary evidence |
 | `HAS_REPOSITORY` | Resource → Repository; recorded link and `attributes.role` |
 | `OWNED_BY` | Repository → verified Person/Organization; primary identity evidence |
 | `EXTENDS` | Resource → Resource; explicit primary-source claim |
@@ -71,7 +89,12 @@ The example uses placeholder IDs/URLs and must not be copied as production facts
 
 Organization entities also drive generated organization cards: a Markdown index and per-organization pages under `resources/organizations/`, and bilingual `/organizations/` website pages. `scripts/organizations.py` aggregates each organization's recorded repositories (`OWNED_BY`), the resources linking those repositories (`HAS_REPOSITORY`), and paper-scoped affiliations (`AFFILIATED_WITH`), with evidence locators and collection times. Cards never infer a company or university identity from a GitHub account and never merge same-name people.
 
-Reviewed canonical person identities drive generated person cards: a Markdown index and per-person pages under `resources/people/`, and bilingual `/people/` website pages. A canonical person is linked by `SAME_AS` to paper-scoped author nodes, each mapping carrying primary evidence and an `attributes.basis` (for example `orcid-work-match`, or `editorial-approved-name-affiliation` when a name-and-affiliation match is editorially approved rather than an ORCID work match). `scripts/people.py` aggregates authored resources (`AUTHOR_OF`) and paper-scoped affiliations through those mappings. Same-name authors stay separate until a reviewed mapping exists; collective authors (for example a team byline) are not people and get no card. A card is not a complete bibliography.
+Person cards come in two evidence-backed tiers, generated as a Markdown index and per-card pages under `resources/people/` and bilingual `/people/` website pages. `scripts/people.py` never merges authors by name.
+
+- **Reviewed identity cards** (`card_kind: canonical`): a canonical person linked by `SAME_AS` to paper-scoped author nodes, each mapping carrying primary evidence and an `attributes.basis` (for example `orcid-work-match`, or `editorial-approved-name-affiliation` when a name-and-affiliation match is editorially approved rather than an ORCID work match). Authored resources (`AUTHOR_OF`) and paper-scoped affiliations are aggregated through those mappings.
+- **Paper signature cards** (`card_kind: signature`): one card per paper-scoped author node, scoped to a single paper, built from its `AUTHOR_OF` edge (a `citation_author` primary source). No `SAME_AS` is required to create a card — `AUTHOR_OF` is itself an evidence-backed relation. These cards are explicitly marked as unverified identities; a recurring romanized name stays as several separate cards until a reviewed `SAME_AS` mapping upgrades it into a canonical card. Author nodes already folded into a canonical card do not get a duplicate signature card.
+
+Collective authors (for example a team byline) are not people and get no card. A card is not a complete bibliography.
 
 ### Time semantics
 
@@ -101,7 +124,15 @@ Validation: `python3 -m unittest discover -s tests`, `cd site && npm run build &
 
 采用六类实体：资源、人物、机构、仓库、方向、方法。论文及其官方实现保留为一个规范资源，再关联仓库；GitHub 账号为属性；学校、公司、研究所和实验室均属于机构，并保留具体类型。核心方法需要原始依据，不把所有标签提升为方法。
 
-十一类关系及方向见上表，分别为：属于方向、采用方法、作者、论文署名机构、身份映射（SAME_AS）、关联仓库、仓库归属、扩展工作、评测于、实验对比、编辑关联。署名机构必须限定具体论文，不推断当前雇佣关系；身份映射必须指向按论文隔离的署名节点并带原始依据与 `attributes.basis`；评测和对比必须填写双语实验条件；“编辑关联”不表示继承或优劣。
+十二类关系及方向见上表，分别为：属于方向、采用方法、作者、论文署名机构、身份映射（SAME_AS）、机构对齐（ORGANIZATION_SAME_AS，对称）、关联仓库、仓库归属、扩展工作、评测于、实验对比、编辑关联。署名机构必须限定具体论文，不推断当前雇佣关系；身份映射必须指向按论文隔离的署名节点并带原始依据与 `attributes.basis`；机构对齐把经过审阅的机构与其 GitHub 账号相连（如 NVIDIA Research / NVlabs，依据 NVIDIA 官方研究项目清单），需带 `attributes.basis` 与原始依据；评测和对比必须填写双语实验条件；“编辑关联”不表示继承或优劣。
+
+### 审阅过的中文名称
+
+采集到的人物与机构在两个名称槽位都保留论文／GitHub 原名。`data/labels-zh.json` 为**有原始依据的中文名称**（如公司官网或高校公告）提供审阅补充。每条记录只覆盖已有实体的中文槽位，英文槽位必须完全一致，且每条都带原始依据并作为 `label_evidence` 展示。该层不新建节点、不改 ID、不替换原始依据，并在两个来源合并后应用，因此自动刷新不会抹掉它。没有可靠中文来源的名称保持原样；GitHub 账号名不按惯例翻译。
+
+### 语义关系候选流水线
+
+`scripts/graph_candidates.py` 从目录生成可引用的候选输入包，并按图谱 schema 校验审阅后的关系草稿（命令见英文部分）。LLM 或审阅者填写带精确定位的扩展／对比／评测／方法／署名候选；`validate` 按 `build_graph` 的规则校验端点类型、论文范围、双语条件、基准目标与原始依据，返回审阅草稿。**候选绝不自动发布**：`data/graph-candidates.json` 不参与图谱构建，审阅者须将接受的边手工并入 `data/knowledge-graph.json` 并再次校验。推断事实在人工批准前不会进入已发布图谱。
 
 在 `data/knowledge-graph.json` 补充经过审阅的人物、机构、方法与语义关系。实体保留稳定的类型前缀 ID、双语名称、来源与属性；关系保留端点、来源、发生／结束日期、采集时间与条件等属性。来源必须有 HTTP(S) 地址、具体定位、来源类型和可用的采集时间。未知日期为 `null`，禁止补造；发生日期精度由脚本计算，关系 ID 自动稳定生成。英文示例仅展示格式，含占位内容，不能作为正式事实。
 
@@ -109,7 +140,12 @@ Validation: `python3 -m unittest discover -s tests`, `cd site && npm run build &
 
 机构实体还驱动自动生成的机构卡片：`resources/organizations/` 下的 Markdown 索引与机构页，以及双语 `/organizations/` 网站页。`scripts/organizations.py` 聚合每个机构已记录的仓库（`OWNED_BY`）、链接这些仓库的资源（`HAS_REPOSITORY`）和限定论文的署名关系（`AFFILIATED_WITH`），并展示证据定位与采集时间。卡片不据 GitHub 账号推断公司或高校身份，不按姓名合并同名人物。
 
-经过审阅的规范人物身份驱动自动生成的人物卡片：`resources/people/` 下的 Markdown 索引与人物页，以及双语 `/people/` 网站页。规范人物通过 `SAME_AS` 链接到按论文隔离的署名节点，每条映射带原始依据与 `attributes.basis`（如 `orcid-work-match`，或当同名+机构匹配经编辑认可而非 ORCID 作品匹配时的 `editorial-approved-name-affiliation`）。`scripts/people.py` 经这些映射聚合署名资源（`AUTHOR_OF`）与限定论文的署名关系。同名作者在审阅映射核实前保持隔离；集体署名（如团队署名）不是人物，不建卡片。卡片并非完整著作目录。
+人物卡片分两层，均基于已记录的关系与原始证据，生成 `resources/people/` 下的 Markdown 索引与卡片页，以及双语 `/people/` 网站页。`scripts/people.py` 绝不按姓名合并作者。
+
+- **审阅身份卡**（`card_kind: canonical`）：规范人物通过 `SAME_AS` 链接到按论文隔离的署名节点，每条映射带原始依据与 `attributes.basis`（如 `orcid-work-match`，或当同名+机构匹配经编辑认可而非 ORCID 作品匹配时的 `editorial-approved-name-affiliation`）；署名资源（`AUTHOR_OF`）与限定论文的署名关系经这些映射聚合。
+- **论文署名卡**（`card_kind: signature`）：每个按论文隔离的署名节点一张卡，限定于单篇论文，由其 `AUTHOR_OF` 边（`citation_author` 原始证据）生成。建卡不需要 `SAME_AS`——`AUTHOR_OF` 本身就是证据关系。这类卡明确标注为未核实身份；同名拼音署名在审阅 `SAME_AS` 映射将其升级为规范卡之前，保持为多张独立卡。已被规范卡聚合的署名节点不重复生成署名卡。
+
+集体署名（如团队署名）不是人物，不建卡片。卡片并非完整著作目录。
 
 ### 时间与交互
 

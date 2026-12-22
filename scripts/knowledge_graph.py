@@ -13,6 +13,7 @@ RELATIONS = {
     "AUTHOR_OF": (("person",), ("resource",)),
     "AFFILIATED_WITH": (("person",), ("organization",)),
     "SAME_AS": (("person",), ("person",)),
+    "ORGANIZATION_SAME_AS": (("organization",), ("organization",)),
     "HAS_REPOSITORY": (("resource",), ("repository",)),
     "OWNED_BY": (("repository",), ("person", "organization")),
     "EXTENDS": (("resource",), ("resource",)),
@@ -57,6 +58,32 @@ def edge_id(kind, source, target, scope=""):
     return "edge:" + hashlib.sha256(key.encode()).hexdigest()[:20]
 
 
+def reviewed_labels(root):
+    """Load reviewed Chinese display labels. Only the zh slot may be overridden.
+
+    These labels layer on top of collected entities: they never create nodes,
+    change identity prefixes, or replace primary evidence. Each override must
+    keep the English slot identical to the collected label and carry primary
+    evidence, so a reviewer can audit why a Chinese name was chosen.
+    """
+    path = root / "data" / "labels-zh.json"
+    if not path.exists():
+        return {}
+    payload = json.loads(path.read_text())
+    if payload.get("schema_version") != 1:
+        raise ValueError("Unsupported Chinese labels schema")
+    result = {}
+    for node_id, override in payload.get("labels", {}).items():
+        pair = override.get("label")
+        if not isinstance(pair, list) or len(pair) != 2 or not all(isinstance(part, str) and part.strip() for part in pair):
+            raise ValueError("Chinese label requires a bilingual pair: " + node_id)
+        sources = evidence(override.get("evidence"))
+        if not any(item.get("kind") == "primary" for item in sources):
+            raise ValueError("Chinese label requires primary evidence: " + node_id)
+        result[node_id] = override
+    return result
+
+
 def build_graph(root, taxonomy, resources, repository):
     nodes, edges = {}, {}
 
@@ -86,13 +113,15 @@ def build_graph(root, taxonomy, resources, repository):
             raise ValueError("Affiliation must be scoped to a resource")
         if kind == "SAME_AS" and not nodes[target]["attributes"].get("identity_scope"):
             raise ValueError("Identity mapping must target a paper-scoped author node")
+        if kind == "ORGANIZATION_SAME_AS" and not edge["attributes"].get("basis"):
+            raise ValueError("Organization alignment requires an attributes.basis")
         if kind in ("COMPARES_WITH", "EVALUATED_ON"):
             conditions = edge["attributes"].get("conditions")
             if not isinstance(conditions, list) or len(conditions) != 2 or not all(isinstance(part, str) and part.strip() for part in conditions):
                 raise ValueError("Evaluation relations require bilingual conditions")
         if kind == "EVALUATED_ON" and "benchmark" not in nodes[target]["attributes"].get("types", []):
             raise ValueError("EVALUATED_ON target must be a benchmark/dataset resource")
-        if kind in ("USES_METHOD", "EXTENDS", "OWNED_BY", "AFFILIATED_WITH", "AUTHOR_OF", "SAME_AS", "COMPARES_WITH", "EVALUATED_ON"):
+        if kind in ("USES_METHOD", "EXTENDS", "OWNED_BY", "AFFILIATED_WITH", "AUTHOR_OF", "SAME_AS", "ORGANIZATION_SAME_AS", "COMPARES_WITH", "EVALUATED_ON"):
             if not any(item.get("kind") == "primary" for item in edge["evidence"]):
                 raise ValueError("Semantic relations require primary-source evidence")
         edge["date_precision"] = precision(edge["date"])
@@ -101,7 +130,7 @@ def build_graph(root, taxonomy, resources, repository):
             raise ValueError("Bounded relations require ordered exact dates")
         timestamp(edge["recorded_at"])
         evidence(edge["evidence"])
-        if kind == "RELATED_TO":
+        if kind in ("RELATED_TO", "ORGANIZATION_SAME_AS"):
             edge["source"], edge["target"] = sorted((source, target))
         edge["id"] = edge_id(kind, edge["source"], edge["target"], scope)
         if edge["id"] in edges:
@@ -186,6 +215,19 @@ def build_graph(root, taxonomy, resources, repository):
             add_node(node)
         for edge in supplement["edges"]:
             add_edge(edge)
+
+    # Reviewed Chinese labels override only the zh display slot of existing
+    # entities. A stale override whose target disappeared or whose English slot
+    # drifted is an error, never a silently ignored or partially applied edit.
+    for node_id, override in reviewed_labels(root).items():
+        if node_id not in nodes:
+            raise ValueError("Chinese label target is not a graph entity: " + node_id)
+        node = nodes[node_id]
+        if override["label"][0] != node["label"][0]:
+            raise ValueError("Chinese label English slot drifted for: " + node_id)
+        node["label"] = [node["label"][0], override["label"][1]]
+        node["label_evidence"] = override["evidence"]
+
     return {"schema_version": 1, "entity_types": list(ENTITY_TYPES), "relation_types": list(RELATIONS),
             "nodes": sorted(nodes.values(), key=lambda node: node["id"]),
             "edges": sorted(edges.values(), key=lambda edge: edge["id"])}

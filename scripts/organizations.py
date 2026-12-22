@@ -38,9 +38,42 @@ def organization_facts(graph):
             affiliates.setdefault(target, []).append(
                 {"person": source, "resource": edge["attributes"].get("resource", "").removeprefix("resource:"),
                  "evidence": edge["evidence"]})
+
+    # Reviewed organization alignment: one canonical card absorbs the GitHub
+    # account's repositories and affiliations. Both evidence sets are retained.
+    aligned_into, alignment_evidence = {}, {}
+    for edge in graph["edges"]:
+        if edge["kind"] != "ORGANIZATION_SAME_AS":
+            continue
+        a, b = edge["source"], edge["target"]
+        # Prefer the reviewed, named institution (non-github) as the canonical card.
+        canonical = a if "github:" not in a else b if "github:" not in b else a
+        alias = b if canonical == a else a
+        aligned_into[alias] = canonical
+        owned.setdefault(canonical, []).extend(owned.get(alias, []))
+        affiliates.setdefault(canonical, []).extend(affiliates.get(alias, []))
+        alignment_evidence.setdefault(canonical, []).extend(edge["evidence"])
+        # Preserve the alias account's link and evidence on the canonical card,
+        # but keep the reviewed institution's own kind and label.
+        alias_node = nodes[alias]
+        canonical_attrs = dict(nodes[canonical].get("attributes", {}))
+        if alias_node.get("attributes", {}).get("github"):
+            for key in ("github", "url"):
+                if alias_node["attributes"].get(key) and not canonical_attrs.get(key):
+                    canonical_attrs[key] = alias_node["attributes"][key]
+        nodes[canonical] = {**nodes[canonical], "attributes": canonical_attrs}
+        merged_evidence = nodes[canonical].get("evidence", []) + alias_node.get("evidence", []) + edge["evidence"]
+        seen_urls, deduped = set(), []
+        for item in merged_evidence:
+            key = (item.get("url"), item.get("locator"))
+            if key not in seen_urls:
+                seen_urls.add(key)
+                deduped.append(item)
+        nodes[canonical] = {**nodes[canonical], "evidence": deduped}
+
     cards, used = [], set()
-    for node in graph["nodes"]:
-        if node["kind"] != "organization":
+    for node in nodes.values():
+        if node["kind"] != "organization" or node["id"] in aligned_into:
             continue
         attributes = node.get("attributes", {})
         github = attributes.get("github")

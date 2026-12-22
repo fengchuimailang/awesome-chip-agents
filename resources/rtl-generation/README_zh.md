@@ -67,6 +67,7 @@
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
 | **[hw-agent-tooling](../../resources/agent-infrastructure/hw-agent-tooling.md)**<br>硬件 Agent 工具组合的入口页，链接九个分别发布的 RTL、验证、物理设计、FPGA 与 SPICE MCP 服务。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [综述 / 教程](../../resources/tags/overview.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 综述 / 教程 · 跨方向索引 | — | [zesun33/hw-agent-tooling](https://github.com/zesun33/hw-agent-tooling) | 0 | 2026-10-05<br>采集 2026-12-21 |
+| **[Spire HDL](../../resources/rtl-generation/spire-hdl.md)**<br>Python 内嵌 HDL，可编译为可综合 Verilog 与 AIG 网表，内置逻辑与算术优化，面向智能体驱动的 RTL 生成。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [PPA / QoR](../../resources/tags/ppa.md) · [工具调用](../../resources/tags/tool-use.md)<br>开源项目 | [论文](https://arxiv.org/pdf/2606.06530) | [huawei-csl/spire-hdl](https://github.com/huawei-csl/spire-hdl) | — | 指标暂不可用 |
 | **[RTLScout](../../resources/rtl-generation/rtlscout.md)**<br>LLM 智能体结合开源 EDA 反馈协同优化 RTL 代码与逻辑综合，并提供公开的开放权重模型排行榜。 | [RTL](../../resources/tags/rtl.md) · [代码编辑](../../resources/tags/editing.md) · [工具调用](../../resources/tags/tool-use.md) · [PPA / QoR](../../resources/tags/ppa.md) · [基准](../../resources/tags/benchmark.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2606.06530) · [引用: 10 · OpenAlex](https://openalex.org/W7163905057)<br>采集 2026-12-21 | 1. [huawei-csl/rtlscout](https://github.com/huawei-csl/rtlscout)<br><br>2. [plex1/rtlscout-bench](https://github.com/plex1/rtlscout-bench) | 1. 78<br><br>2. 2 | 1. 2026-12-17<br>采集 2026-12-21<br><br>2. 2026-12-15<br>采集 2026-12-21 |
 | **[RTL-BenchLS](../../resources/rtl-generation/rtl-benchls.md)**<br>提供一万多个经过形式验证的 Verilog 设计，用于往返推理、掩码内容推理和仓库问题修复，并提供数据和评测代码。 | [RTL](../../resources/tags/rtl.md) · [形式验证](../../resources/tags/formal.md) · [数据集](../../resources/tags/dataset.md) · [基准](../../resources/tags/benchmark.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2606.08976) · [引用: 5 · OpenAlex](https://openalex.org/W7164053248)<br>采集 2026-11-24 | [hkust-zhiyao/RTL-BenchLS](https://github.com/hkust-zhiyao/RTL-BenchLS) | 8 | 2026-12-08<br>采集 2026-12-21 |
 | **[HORIZON](../../resources/rtl-generation/horizon.md)**<br>将硬件开发视为仓库级代码演化，由 Agent 跨文件修改和验证设计。 | [RTL](../../resources/tags/rtl.md) · [代码编辑](../../resources/tags/editing.md) · [仓库级任务](../../resources/tags/repository-level.md) · [验证](../../resources/tags/verification.md)<br>论文 | [论文](https://arxiv.org/abs/2606.28279) · [引用: 13 · OpenAlex](https://openalex.org/W7166581904)<br>采集 2026-11-24 | — | — | — |
@@ -133,6 +134,12 @@
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
 | **[VerilogCoder](../../resources/rtl-generation/verilogcoder.md)**<br>协同规划、仿真和波形追踪 Agent，生成并调试 Verilog。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [调试](../../resources/tags/debugging.md) · [波形分析](../../resources/tags/waveform.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2408.08927) | [NVlabs/VerilogCoder](https://github.com/NVlabs/VerilogCoder) | 199 | 2025-03-10<br>采集 2026-12-21 |
+
+## 2024-07
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[CodeV / CodeV-R1](../../resources/rtl-generation/codev-series.md)**<br>开源 HDL 生成模型系列，采用多层摘要与可验证奖励强化学习，覆盖 Verilog 与 Chisel 的对话和代码补全任务。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [评测](../../resources/tags/evaluation.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2407.10424) | — | — | — |
 
 ## 2024 · 月份待核实
 

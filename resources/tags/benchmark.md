@@ -21,6 +21,7 @@
 | [ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [SiliconBench v1.0](../../resources/physical-design/siliconbench.md) | 2026-11-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [SLIC](../../resources/analog-rf/slic.md) | 2026-11-10 | Analog and RF Design / 模拟与 RF 电路 |
+| [SGLayout](../../resources/physical-design/slayout.md) | 2026-11 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [AMSchem](../../resources/analog-rf/amschem.md) | 2026-11 | Analog and RF Design / 模拟与 RF 电路 |
 | [Mistral / NVIDIA · Evaluation plans](../../resources/agent-infrastructure/mistral-nvidia-evaluation-2026.md) | 2026-10-21 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ScaleBench](../../resources/rtl-generation/scalebench.md) | 2026-10-18 | RTL Generation and Editing / RTL 生成与编辑 |

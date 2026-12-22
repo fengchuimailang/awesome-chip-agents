@@ -93,7 +93,7 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
           stroke: relationColors[edge.kind], lineWidth: edge.id === selected ? 4 : view.status[edge.id] === 'added' ? 3 : 1.4,
           opacity: selected && !adjacent.has(edge.id) ? 0.12 : 0.65,
           lineDash: view.status[edge.id] === 'removed' ? [8, 5] : view.status[edge.id] === 'context' ? [3, 3] : undefined,
-          endArrow: edge.kind !== 'RELATED_TO', endArrowSize: 5, curveOffset: 10,
+          endArrow: edge.kind !== 'RELATED_TO' && edge.kind !== 'ORGANIZATION_SAME_AS', endArrowSize: 5, curveOffset: 10,
         } })),
       };
       graph.setData(data);

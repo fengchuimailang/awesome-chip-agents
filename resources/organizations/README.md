@@ -22,13 +22,12 @@ Organizations are verified GitHub organization accounts and reviewed institution
 | [frontiereval](frontiereval.md) | GitHub organization | 1 |
 | [HPAI-BSC](hpai-bsc.md) | GitHub organization | 1 |
 | [hsc-research](hsc-research.md) | GitHub organization | 1 |
-| [huawei-csl](huawei-csl.md) | GitHub organization | 3 |
+| [huawei-csl](huawei-csl.md) | GitHub organization | 5 |
 | [Keio-CSG](keio-csg.md) | GitHub organization | 1 |
 | [lamda-bbo](lamda-bbo.md) | GitHub organization | 1 |
 | [Neosyn-Logic](neosyn-logic.md) | GitHub organization | 1 |
 | [NoetixAI](noetixai.md) | GitHub organization | 1 |
-| [NVIDIA Research](nvidia-research.md) | Research lab | 0 |
-| [NVlabs](nvlabs.md) | GitHub organization | 6 |
+| [NVIDIA Research](nvlabs.md) | Research lab | 6 |
 | [OpenROAD-Assistant](openroad-assistant.md) | GitHub organization | 1 |
 | [pku-liang](pku-liang.md) | GitHub organization | 1 |
 | [sharc-lab](sharc-lab.md) | GitHub organization | 2 |

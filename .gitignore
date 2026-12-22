@@ -11,3 +11,4 @@ site/.env*
 !site/.env.example
 
 .archify/
+.workbuddy/

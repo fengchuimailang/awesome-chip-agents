@@ -4,13 +4,13 @@
 
 [首页](../../README_zh.md) · [English](README.md)
 
-共 50 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
+共 51 项，先按主要研究方向分类，再按发布月份倒序排列。各条目共用已有详情，提供论文、仓库、标签及动态快照。通用数据集作为支撑资料收录；仅宣布评测计划的新闻保留在动态索引中。
 
 | 方向 | 资源数 |
 | --- | ---: |
 | [RTL 生成与编辑](#rtl-generation) | 17 |
 | [验证、调试与规格推断](#verification-debugging) | 9 |
-| [物理设计与 EDA 流程](#physical-design) | 7 |
+| [物理设计与 EDA 流程](#physical-design) | 8 |
 | [模拟与 RF 电路](#analog-rf) | 8 |
 | [架构探索、HLS 与软硬件协同设计](#architecture-hls-codesign) | 6 |
 | [板级、封装与系统设计](#board-system-design) | 3 |
@@ -144,6 +144,7 @@
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
 | **[SiliconBench v1.0](../../resources/physical-design/siliconbench.md)**<br>通过 94 项 SystemVerilog 仓库级任务评测 Agent，检查覆盖 RTL 仿真、综合、时序和物理实现。 | [RTL](../../resources/tags/rtl.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [仓库级任务](../../resources/tags/repository-level.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.20526) · [引用: 0 · OpenAlex](https://openalex.org/W7252404302)<br>采集 2026-12-20 | [hkust-zhiyao/SiliconBench](https://github.com/hkust-zhiyao/SiliconBench) | 7 | 2026-11-21<br>采集 2026-12-21 |
+| **[SGLayout](../../resources/physical-design/slayout.md)**<br>模式引导的自精化框架，把几何域 DRC 与设计意图反馈精确映射回代码目标，用于 LLM 生成的参数化版图。 | [物理设计](../../resources/tags/physical-design.md) · [代码生成](../../resources/tags/generation.md) · [DRC](../../resources/tags/drc.md) · [评测](../../resources/tags/evaluation.md) · [基准](../../resources/tags/benchmark.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2611.25410) | [Zeplll/SGLayout-benchmark](https://github.com/Zeplll/SGLayout-benchmark) | — | 指标暂不可用 |
 
 ### 2026-09
 

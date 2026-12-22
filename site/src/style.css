@@ -259,6 +259,7 @@
 .site-footer a { font-size: var(--text-sm); min-height: 2.75rem; display: inline-flex; align-items: center; }
 .catalog-section, .metrics-page { padding-top: 3.5rem; }
 .catalog-section h1 { font-size: clamp(2rem, 3vw, 2.875rem); }
+.catalog-section .section-subheading { display: flex; align-items: center; gap: 0.5rem; font-size: var(--text-lg); font-weight: 600; margin: 2rem 0 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--border); }
 .count { font-size: var(--text-sm); white-space: nowrap; color: var(--muted-foreground); }
 .catalog-form { display: flex; flex-direction: column; gap: 1.25rem; margin-block: 1.5rem 2rem; padding: 1.5rem; border: 1px solid var(--border); border-radius: var(--radius-xl); background: var(--card); box-shadow: var(--surface-shadow); }
 .catalog-search-row[data-slot="field-group"] { display: grid; grid-template-columns: minmax(0, 1fr) 15rem; align-items: center; gap: 1.5rem; }

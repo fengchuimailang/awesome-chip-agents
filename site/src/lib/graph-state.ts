@@ -1,5 +1,5 @@
 export type EntityKind = 'resource' | 'person' | 'organization' | 'repository' | 'topic' | 'method';
-export type RelationKind = 'IN_TOPIC' | 'USES_METHOD' | 'AUTHOR_OF' | 'AFFILIATED_WITH' | 'SAME_AS' | 'HAS_REPOSITORY' | 'OWNED_BY' | 'EXTENDS' | 'EVALUATED_ON' | 'COMPARES_WITH' | 'RELATED_TO';
+export type RelationKind = 'IN_TOPIC' | 'USES_METHOD' | 'AUTHOR_OF' | 'AFFILIATED_WITH' | 'SAME_AS' | 'ORGANIZATION_SAME_AS' | 'HAS_REPOSITORY' | 'OWNED_BY' | 'EXTENDS' | 'EVALUATED_ON' | 'COMPARES_WITH' | 'RELATED_TO';
 export type Evidence = { url: string; locator: string; kind: 'catalog' | 'primary'; retrieved_at: string | null };
 export type GraphNode = {
   id: string; kind: EntityKind; label: [string, string]; date: string | null;
@@ -24,7 +24,7 @@ export const entityLabels: Record<EntityKind, [string, string]> = {
 };
 export const relationLabels: Record<RelationKind, [string, string]> = {
   IN_TOPIC: ['In topic', '属于方向'], USES_METHOD: ['Uses method', '采用方法'], AUTHOR_OF: ['Author of', '作者'],
-  AFFILIATED_WITH: ['Affiliation in paper', '论文署名机构'], SAME_AS: ['Same identity as', '同一身份'], HAS_REPOSITORY: ['Has repository', '关联仓库'],
+  AFFILIATED_WITH: ['Affiliation in paper', '论文署名机构'], SAME_AS: ['Same identity as', '同一身份'], ORGANIZATION_SAME_AS: ['Same organization as', '同一机构'], HAS_REPOSITORY: ['Has repository', '关联仓库'],
   OWNED_BY: ['Owned by', '仓库归属'], EXTENDS: ['Extends', '扩展工作'], EVALUATED_ON: ['Evaluated on', '评测于'],
   COMPARES_WITH: ['Compares with', '实验对比'], RELATED_TO: ['Related to', '编辑关联'],
 };
@@ -33,7 +33,7 @@ export const entityColors: Record<EntityKind, string> = {
 };
 export const relationColors: Record<RelationKind, string> = {
   IN_TOPIC: '#637969', USES_METHOD: '#ab721b', AUTHOR_OF: '#2871b5', AFFILIATED_WITH: '#13858a', SAME_AS: '#1d4ed8',
-  HAS_REPOSITORY: '#7956b5', OWNED_BY: '#a4458b', EXTENDS: '#be593b', EVALUATED_ON: '#397f38',
+  ORGANIZATION_SAME_AS: '#153e86', HAS_REPOSITORY: '#7956b5', OWNED_BY: '#a4458b', EXTENDS: '#be593b', EVALUATED_ON: '#397f38',
   COMPARES_WITH: '#5559ac', RELATED_TO: '#7b6b59',
 };
 

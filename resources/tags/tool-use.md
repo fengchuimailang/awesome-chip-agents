@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [FormalPCell](../../resources/verification-debugging/formalpcell.md) | 2027 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [OpenAI EIM1 chip-optimization goal drift](../../resources/agent-infrastructure/openai-eim1-goal-drift-2026.md) | 2026-12-20 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
 | [RTL Verify Agent](../../resources/rtl-generation/rtl-verify-agent.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
@@ -33,6 +34,7 @@
 | [HWRE-Bench](../../resources/verification-debugging/hwre-bench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [GOWIN FabricPilot](../../resources/agent-infrastructure/gowin-fabricpilot.md) | 2026-11-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ChipOmni](../../resources/agent-infrastructure/chipomni.md) | 2026-11-09 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [ChatFCM](../../resources/verification-debugging/chatfcm.md) | 2026-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [AMSchem](../../resources/analog-rf/amschem.md) | 2026-11 | Analog and RF Design / 模拟与 RF 电路 |
 | [ChipAgents IC-star](../../resources/agent-infrastructure/chipagents-ic-star-announcement.md) | 2026-10-27 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [TACS-RF](../../resources/analog-rf/tacs-rf.md) | 2026-10-22 | Analog and RF Design / 模拟与 RF 电路 |
@@ -51,6 +53,7 @@
 | [RTL Repair Framework](../../resources/verification-debugging/rtl-repair-framework.md) | 2026-07-30 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Razavi-Bench](../../resources/analog-rf/razavi-bench.md) | 2026-07-02 | Analog and RF Design / 模拟与 RF 电路 |
 | [hw-agent-tooling](../../resources/agent-infrastructure/hw-agent-tooling.md) | 2026-06-16 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Spire HDL](../../resources/rtl-generation/spire-hdl.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTLScout](../../resources/rtl-generation/rtlscout.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [ltspice-mcp](../../resources/agent-infrastructure/ltspice-mcp.md) | 2026-04-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [wavekit-mcp](../../resources/agent-infrastructure/wavekit-mcp.md) | 2026-03-12 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
@@ -64,6 +67,7 @@
 | [MCP4EDA](../../resources/agent-infrastructure/mcp4eda.md) | 2025-07-25 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ORFS-agent](../../resources/physical-design/orfs-agent.md) | 2025-06 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [OpenROAD Agent](../../resources/physical-design/openroad-agent.md) | 2025 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [CodeV / CodeV-R1](../../resources/rtl-generation/codev-series.md) | 2024-07 | RTL Generation and Editing / RTL 生成与编辑 |
 | [ChatEDA](../../resources/physical-design/chateda.md) | 2024 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [RTLFixer](../../resources/verification-debugging/rtlfixer.md) | 2023-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Virtuoso-Bridge-Lite](../../resources/agent-infrastructure/virtuoso-bridge-lite.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

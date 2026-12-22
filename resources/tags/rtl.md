@@ -46,6 +46,7 @@
 | [NoTB](../../resources/verification-debugging/notb.md) | 2026-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [RTL Repair Framework](../../resources/verification-debugging/rtl-repair-framework.md) | 2026-07-30 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [HierSVA](../../resources/verification-debugging/hiersva.md) | 2026-06-09 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Spire HDL](../../resources/rtl-generation/spire-hdl.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTLScout](../../resources/rtl-generation/rtlscout.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTL-BenchLS](../../resources/rtl-generation/rtl-benchls.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [HORIZON](../../resources/rtl-generation/horizon.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
@@ -69,6 +70,7 @@
 | [OpenLLM-RTL](../../resources/rtl-generation/openllm-rtl.md) | 2025-03 | RTL Generation and Editing / RTL 生成与编辑 |
 | [MAGE](../../resources/rtl-generation/mage.md) | 2024-12 | RTL Generation and Editing / RTL 生成与编辑 |
 | [VerilogCoder](../../resources/rtl-generation/verilogcoder.md) | 2024-08 | RTL Generation and Editing / RTL 生成与编辑 |
+| [CodeV / CodeV-R1](../../resources/rtl-generation/codev-series.md) | 2024-07 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AutoBench](../../resources/verification-debugging/autobench.md) | 2024-07 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [RTL-Repo](../../resources/rtl-generation/rtl-repo.md) | 2024 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTLFixer](../../resources/verification-debugging/rtlfixer.md) | 2023-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |

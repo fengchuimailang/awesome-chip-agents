@@ -65,9 +65,9 @@ Review both language indexes together. Include a short PR summary and note that 
 
 ## Repository Metadata
 
-Graph enrichment and automatic author/owner collection follow the [knowledge graph schema and evidence policy](docs/knowledge-graph.md). Edit canonical resource metadata for structural links; use reviewed graph supplements for affiliations, methods and experimental relationships.
+Graph enrichment and automatic author/owner collection follow the [knowledge graph schema and evidence policy](docs/knowledge-graph.md). Edit canonical resource metadata for structural links; use reviewed graph supplements for affiliations, methods and experimental relationships. Reviewed Chinese display names go in `data/labels-zh.json` with primary evidence and must not be guessed from a GitHub account or paper author name. Draft semantic relations with `scripts/graph_candidates.py`; candidates stay unpublished until reviewed and copied into `data/knowledge-graph.json`.
 
-图谱补充与作者／owner 自动采集遵循[图谱格式及依据规则](docs/knowledge-graph.md)。结构关联仍编辑规范资源文件；署名机构、方法及实验关系通过经过审阅的补充数据维护。
+图谱补充与作者／owner 自动采集遵循[图谱格式及依据规则](docs/knowledge-graph.md)。结构关联仍编辑规范资源文件；署名机构、方法及实验关系通过经过审阅的补充数据维护。经过审阅的中文名称写入 `data/labels-zh.json` 并附原始依据，不得据 GitHub 账号或论文署名猜测。语义关系用 `scripts/graph_candidates.py` 起草，候选在审阅并并入 `data/knowledge-graph.json` 前不予发布。
 
 The website reads the same resources. Frontend development, deployment, click analytics, and download metadata are documented in the [website guide](docs/website.md). Resource contributions do not require Node.js.
 

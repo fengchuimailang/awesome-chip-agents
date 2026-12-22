@@ -12,3 +12,4 @@
 | [Gradus](../../resources/verification-debugging/gradus.md) | 2026-12-02 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [ChipArc](../../resources/rtl-generation/chiparc.md) | 2026-11-27 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AnalogAgent](../../resources/analog-rf/analogagent.md) | 2026-03 | Analog and RF Design / 模拟与 RF 电路 |
+| [Normative Language / NDF](../../resources/agent-infrastructure/normative-language-ndf.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

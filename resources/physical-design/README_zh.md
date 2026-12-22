@@ -6,6 +6,12 @@
 
 按发布月份倒序排列。跨方向索引共用原始详情；仓库动态不影响排序。
 
+## 2027 · 月份待核实
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[FormalPCell](../../resources/verification-debugging/formalpcell.md)**<br>用符号解释与 SMT 求解，形式化验证参数化版图单元在所有允许参数取值下均满足 DRC。 | [形式验证](../../resources/tags/formal.md) · [DRC](../../resources/tags/drc.md) · [验证](../../resources/tags/verification.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 · 跨方向索引 | [原始来源](https://lesliepy99.github.io/) | — | — | — |
+
 ## 2026-12
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
@@ -27,6 +33,7 @@
 | **[HWRE-Bench](../../resources/verification-debugging/hwre-bench.md)**<br>提出面向硬件逆向工程 Agent 的早期基准，要求可执行交付物，并设置防止复制所给网表得分的对照。 | [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md) · [规格推断](../../resources/tags/specification.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md)<br>论文 / 基准 / 数据集 · 跨方向索引 | [论文](https://arxiv.org/abs/2611.30422) · [引用: 0 · OpenAlex](https://openalex.org/W7239384586)<br>采集 2026-11-29 | — | — | — |
 | **[SiliconBench v1.0](../../resources/physical-design/siliconbench.md)**<br>通过 94 项 SystemVerilog 仓库级任务评测 Agent，检查覆盖 RTL 仿真、综合、时序和物理实现。 | [RTL](../../resources/tags/rtl.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [仓库级任务](../../resources/tags/repository-level.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.20526) · [引用: 0 · OpenAlex](https://openalex.org/W7252404302)<br>采集 2026-12-20 | [hkust-zhiyao/SiliconBench](https://github.com/hkust-zhiyao/SiliconBench) | 7 | 2026-11-21<br>采集 2026-12-21 |
 | **[Meta-RTL](../../resources/physical-design/meta-rtl.md)**<br>在固定模型、EDA 流程和单设计预算的条件下，迭代优化 RTL 优化 Agent 的可执行搜索流程。 | [RTL](../../resources/tags/rtl.md) · [代码编辑](../../resources/tags/editing.md) · [物理设计](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [评测](../../resources/tags/evaluation.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>论文 | [论文](https://arxiv.org/abs/2611.25891) · [引用: 0 · OpenAlex](https://openalex.org/W7237264229)<br>采集 2026-11-24 | — | — | — |
+| **[SGLayout](../../resources/physical-design/slayout.md)**<br>模式引导的自精化框架，把几何域 DRC 与设计意图反馈精确映射回代码目标，用于 LLM 生成的参数化版图。 | [物理设计](../../resources/tags/physical-design.md) · [代码生成](../../resources/tags/generation.md) · [DRC](../../resources/tags/drc.md) · [评测](../../resources/tags/evaluation.md) · [基准](../../resources/tags/benchmark.md)<br>论文 / 开源项目 | [论文](https://arxiv.org/abs/2611.25410) | [Zeplll/SGLayout-benchmark](https://github.com/Zeplll/SGLayout-benchmark) | — | 指标暂不可用 |
 
 ## 2026-10
 
@@ -54,6 +61,7 @@
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
 | **[hw-agent-tooling](../../resources/agent-infrastructure/hw-agent-tooling.md)**<br>硬件 Agent 工具组合的入口页，链接九个分别发布的 RTL、验证、物理设计、FPGA 与 SPICE MCP 服务。 | [基础设施](../../resources/tags/infrastructure.md) · [工具调用](../../resources/tags/tool-use.md) · [综述 / 教程](../../resources/tags/overview.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>开源项目 / 综述 / 教程 · 跨方向索引 | — | [zesun33/hw-agent-tooling](https://github.com/zesun33/hw-agent-tooling) | 0 | 2026-10-05<br>采集 2026-12-21 |
+| **[Spire HDL](../../resources/rtl-generation/spire-hdl.md)**<br>Python 内嵌 HDL，可编译为可综合 Verilog 与 AIG 网表，内置逻辑与算术优化，面向智能体驱动的 RTL 生成。 | [RTL](../../resources/tags/rtl.md) · [代码生成](../../resources/tags/generation.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [PPA / QoR](../../resources/tags/ppa.md) · [工具调用](../../resources/tags/tool-use.md)<br>开源项目 · 跨方向索引 | [论文](https://arxiv.org/pdf/2606.06530) | [huawei-csl/spire-hdl](https://github.com/huawei-csl/spire-hdl) | — | 指标暂不可用 |
 | **[RTLScout](../../resources/rtl-generation/rtlscout.md)**<br>LLM 智能体结合开源 EDA 反馈协同优化 RTL 代码与逻辑综合，并提供公开的开放权重模型排行榜。 | [RTL](../../resources/tags/rtl.md) · [代码编辑](../../resources/tags/editing.md) · [工具调用](../../resources/tags/tool-use.md) · [PPA / QoR](../../resources/tags/ppa.md) · [基准](../../resources/tags/benchmark.md)<br>论文 / 开源项目 · 跨方向索引 | [论文](https://arxiv.org/abs/2606.06530) · [引用: 10 · OpenAlex](https://openalex.org/W7163905057)<br>采集 2026-12-21 | 1. [huawei-csl/rtlscout](https://github.com/huawei-csl/rtlscout)<br><br>2. [plex1/rtlscout-bench](https://github.com/plex1/rtlscout-bench) | 1. 78<br><br>2. 2 | 1. 2026-12-17<br>采集 2026-12-21<br><br>2. 2026-12-15<br>采集 2026-12-21 |
 | **[PDAgent-Bench](../../resources/physical-design/pdagent-bench.md)**<br>评测 VLSI 物理设计工作流中的上下文 grounding、任务执行和 Agent 架构选择。 | [物理设计](../../resources/tags/physical-design.md) · [基准](../../resources/tags/benchmark.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2606.17253) · [引用: 10 · OpenAlex](https://openalex.org/W7164992111)<br>采集 2026-11-24 | — | — | — |
 

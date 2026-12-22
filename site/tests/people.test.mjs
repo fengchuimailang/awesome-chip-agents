@@ -36,8 +36,26 @@ test('person cards only reference recorded resources, organizations, and evidenc
 test('Haoxing Ren card merges the reviewed rtlfixer and verilogcoder identities', () => {
   const ren = people.find(person => person.slug === 'haoxing-ren');
   assert.ok(ren, 'haoxing-ren person expected');
+  assert.equal(ren.card_kind, 'canonical');
   assert.ok(ren.resources.includes('rtlfixer') && ren.resources.includes('verilogcoder'));
   assert.equal(ren.orcid, '0000-0003-1028-3860');
   assert.ok(ren.aliases.some(alias => alias.basis === 'orcid-work-match'));
   assert.ok(ren.aliases.some(alias => alias.basis === 'editorial-approved-name-affiliation'));
+});
+
+test('paper signature cards cover scoped authors without merging same names', () => {
+  const signatures = people.filter(person => person.card_kind === 'signature');
+  assert.ok(signatures.length > 200, 'expected broad paper-signature coverage');
+  for (const card of signatures) {
+    assert.ok(card.scope && ids.has(card.scope), card.slug + ': bad scope ' + card.scope);
+    assert.equal(card.resources.length, 1, card.slug + ': signature must stay scoped to one paper');
+    assert.equal(card.resources[0], card.scope);
+    assert.equal(card.aliases.length, 0, card.slug + ': signatures carry no identity mappings');
+    assert.equal(card.orcid, null);
+    assert.ok(card.evidence.some(source => source.kind === 'primary'), card.slug + ': needs primary evidence');
+  }
+  // A recurring romanized name must stay as separate per-paper cards.
+  const recurring = signatures.filter(card => card.label[0] === 'Wang, Jing');
+  assert.ok(recurring.length >= 2, 'same-name authors should not be merged');
+  assert.equal(new Set(recurring.map(card => card.scope)).size, recurring.length);
 });

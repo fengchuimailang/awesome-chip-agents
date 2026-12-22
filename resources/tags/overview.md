@@ -13,3 +13,4 @@
 | [Synopsys.ai brochure](../../resources/agent-infrastructure/synopsys-ai-brochure.md) | 2025 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [LLMs for EDA: Future or Mirage?](../../resources/agent-infrastructure/llms-for-eda-survey.md) | 2025 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [OpenChipSkills](../../resources/agent-infrastructure/openchipskills.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Normative Language / NDF](../../resources/agent-infrastructure/normative-language-ndf.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

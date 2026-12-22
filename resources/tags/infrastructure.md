@@ -43,6 +43,7 @@
 | [qucs-mcp](../../resources/agent-infrastructure/qucs-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [OpenROAD](../../resources/physical-design/openroad.md) | Unknown / 待核实 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [OpenChipSkills](../../resources/agent-infrastructure/openchipskills.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Normative Language / NDF](../../resources/agent-infrastructure/normative-language-ndf.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Neosyn FPGA MCP](../../resources/agent-infrastructure/neosyn-fpga-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [LiteX MCP](../../resources/agent-infrastructure/litex-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [IC Design Agent Skills](../../resources/agent-infrastructure/ic-design-agent-skills.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

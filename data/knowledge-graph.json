@@ -92,6 +92,488 @@
           "retrieved_at": "2026-12-21T05:14:17Z"
         }
       ]
+    },
+    {
+      "id": "person:wenji-fang",
+      "kind": "person",
+      "label": [
+        "Wenji Fang",
+        "Wenji Fang"
+      ],
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://fangwenji.github.io/",
+          "locator": "Personal homepage: 'Hi! I am Wenji Fang (方闻绩)', PhD candidate at HKUST advised by Zhiyao Xie; publications list includes AssertLLM, OpenLLM-RTL, LeanHardware, RTL-BenchLS and SiliconBench.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "id": "person:felix-arnold",
+      "kind": "person",
+      "label": [
+        "Felix Arnold",
+        "Felix Arnold"
+      ],
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/23/6023.html",
+          "locator": "dblp person record 'Felix Arnold': RTLScout (CoRR 2606.06530), OptiLean (2612.16515) and Beyond Equivalence (2612.01783) listed under one pid, all with Ryan Amaudruz, Renzo Andri and Lukas Cavigelli.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "id": "person:ryan-amaudruz",
+      "kind": "person",
+      "label": [
+        "Ryan Amaudruz",
+        "Ryan Amaudruz"
+      ],
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://huawei-csl.com/publications/the-art-of-beating-the-odds-with-predictor-guided-random-design-space-exploration",
+          "locator": "Huawei Zurich CSL publications page lists Ryan Amaudruz as co-author of RTLScout, OptiLean and Beyond Equivalence with Felix Arnold, Renzo Andri and Lukas Cavigelli.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "id": "person:yuan-pu",
+      "kind": "person",
+      "label": [
+        "Yuan Pu",
+        "Yuan Pu"
+      ],
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Personal academic homepage 'Yuan PU (蒲渊) -- CSE CUHK': research interest AI/LLM in EDA; publication list includes [C22] ChatFCM (ICCAD 2026) and [C23] FormalPCell (ASP-DAC 2027), both authored with Bei Yu's CUHK group.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "id": "person:chatfcm:66f30b22c1ad",
+      "kind": "person",
+      "label": [
+        "Pu, Yuan",
+        "Pu, Yuan"
+      ],
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "identity_scope": "resource:chatfcm",
+        "author_position": 1,
+        "listed_authors": 13
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C22] ChatFCM (ICCAD 2026) author list: Yuan Pu, Yudong He, Zhenghao Chen, Mingjun Wang, Bingkun Yao, Zhaotan Lin, Qin Chen, Bing Li, Song Chen, Zhuolun He, Wenjian Yu, Yanfeng Li, Bei Yu (13 authors); Yuan Pu is the first author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "id": "person:chatfcm:7512c53c4416",
+      "kind": "person",
+      "label": [
+        "He, Yudong",
+        "He, Yudong"
+      ],
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "identity_scope": "resource:chatfcm",
+        "author_position": 2,
+        "listed_authors": 13
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C22] ChatFCM (ICCAD 2026) author list: Yuan Pu, Yudong He, Zhenghao Chen, Mingjun Wang, Bingkun Yao, Zhaotan Lin, Qin Chen, Bing Li, Song Chen, Zhuolun He, Wenjian Yu, Yanfeng Li, Bei Yu (13 authors); Yuan Pu is the first author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "id": "person:chatfcm:84caa6c6d78d",
+      "kind": "person",
+      "label": [
+        "Chen, Zhenghao",
+        "Chen, Zhenghao"
+      ],
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "identity_scope": "resource:chatfcm",
+        "author_position": 3,
+        "listed_authors": 13
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C22] ChatFCM (ICCAD 2026) author list: Yuan Pu, Yudong He, Zhenghao Chen, Mingjun Wang, Bingkun Yao, Zhaotan Lin, Qin Chen, Bing Li, Song Chen, Zhuolun He, Wenjian Yu, Yanfeng Li, Bei Yu (13 authors); Yuan Pu is the first author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "id": "person:formalpcell:fe3dfb978150",
+      "kind": "person",
+      "label": [
+        "Qin, Yuhan",
+        "Qin, Yuhan"
+      ],
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "identity_scope": "resource:formalpcell",
+        "author_position": 1,
+        "listed_authors": 4
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C23] FormalPCell (ASP-DAC 2027) author list: Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu (4 authors); Yuhan Qin first, Yuan Pu second.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "id": "person:formalpcell:66f30b22c1ad",
+      "kind": "person",
+      "label": [
+        "Pu, Yuan",
+        "Pu, Yuan"
+      ],
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "identity_scope": "resource:formalpcell",
+        "author_position": 2,
+        "listed_authors": 4
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C23] FormalPCell (ASP-DAC 2027) author list: Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu (4 authors); Yuhan Qin first, Yuan Pu second.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "id": "person:formalpcell:15dc52d1eb91",
+      "kind": "person",
+      "label": [
+        "He, Zhuolun",
+        "He, Zhuolun"
+      ],
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "identity_scope": "resource:formalpcell",
+        "author_position": 3,
+        "listed_authors": 4
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C23] FormalPCell (ASP-DAC 2027) author list: Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu (4 authors); Yuhan Qin first, Yuan Pu second.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "id": "person:yuhan-qin",
+      "kind": "person",
+      "label": [
+        "Yuhan Qin",
+        "Yuhan Qin"
+      ],
+      "recorded_at": "2026-12-21T07:40:08Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://yuhanqin.github.io/",
+          "locator": "Personal academic homepage: Yuhan Qin, PhD student at CSE CUHK supervised by Prof. Bei Yu since Fall 2025; research interests LLM applications and computer architecture; publication list includes MAEDA (DATE 2026) with Yuan Pu and Bei Yu.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    {
+      "id": "person:shang-liu",
+      "kind": "person",
+      "label": [
+        "Shang Liu",
+        "Shang Liu"
+      ],
+      "recorded_at": "2026-12-21T07:40:08Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页：Shang Liu 刘尚，HKUST ECE 博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    {
+      "id": "person:danial-chitnis",
+      "kind": "person",
+      "label": [
+        "Danial Chitnis",
+        "Danial Chitnis"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/45/9433.html",
+          "locator": "dblp person page 'Danial Chitnis': [i5] EEsizer (CoRR abs/2509.25510) and [i4] EEschematic (CoRR abs/2510.17002) are both listed with the author pair 'Chang Liu, Danial Chitnis'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:chang-liu",
+      "kind": "person",
+      "label": [
+        "Chang Liu",
+        "Chang Liu"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/45/9433.html",
+          "locator": "dblp person page 'Danial Chitnis': [i5] EEsizer (CoRR abs/2509.25510) and [i4] EEschematic (CoRR abs/2510.17002) are both listed with the author pair 'Chang Liu, Danial Chitnis'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:zhongzhi-yu",
+      "kind": "person",
+      "label": [
+        "Zhongzhi Yu",
+        "Zhongzhi Yu"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/198/8338.html",
+          "locator": "dblp person page 'Zhongzhi Yu': [i27] ACE-RTL (CoRR abs/2602.10218) and [i24] Spec2RTL-Agent (CoRR abs/2506.13905) both appear in this person's publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:rongqian-chen",
+      "kind": "person",
+      "label": [
+        "Rongqian Chen",
+        "Rongqian Chen"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:qiufeng-li",
+      "kind": "person",
+      "label": [
+        "Qiufeng Li",
+        "Qiufeng Li"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/141/3803.html",
+          "locator": "dblp person page 'Qiufeng Li': PDAGENT-BENCH (CoRR abs/2606.17253) appears in the publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:mingjie-liu",
+      "kind": "person",
+      "label": [
+        "Mingjie Liu",
+        "Mingjie Liu"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://research.nvidia.com/person/mingjie-liu",
+          "locator": "NVIDIA Research official profile: Mingjie Liu, Research Scientist working on EDA; publication list includes 'Spec2RTL-Agent' (2025).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/58/2578.html",
+          "locator": "dblp joint-publication view for Haoxing Ren with Mingjie Liu: [c74] RTLFixer (DAC 2024, 'Yun-Da Tsai, Mingjie Liu, Haoxing Ren') and [i40] Spec2RTL-Agent (2506.13905) both listed.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2506.13905v1",
+          "locator": "Spec2RTL-Agent PDF author block: 'Mingjie Liu, Nvidia Research, Austin, TX, mingjiel@nvidia.com'; same institutional email as the RTLFixer author block, confirming one identity.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:grace-li-zhang",
+      "kind": "person",
+      "label": [
+        "Grace Li Zhang",
+        "Grace Li Zhang"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/179/3068.html",
+          "locator": "dblp person page 'Grace Li Zhang': AutoBench (CoRR abs/2407.03891, MLCAD 2024) and CorrectHDL (CoRR abs/2511.16395) both appear in this person's publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:ravi-krishna",
+      "kind": "person",
+      "label": [
+        "Ravi Krishna",
+        "Ravi Krishna"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/245/3444.html",
+          "locator": "dblp person page 'Ravi Krishna': [i8] Design Conductor (CoRR abs/2603.08716) and [i7] Design Conductor 2.0 (CoRR abs/2605.05170), both authored 'Ravi Krishna, Suresh Krishna, David Chin'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:suresh-krishna",
+      "kind": "person",
+      "label": [
+        "Suresh Krishna",
+        "Suresh Krishna"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/274/1967.html",
+          "locator": "dblp person page 'Suresh Krishna': [i2] Design Conductor (CoRR abs/2603.08716) with Ravi Krishna and David Chin; [i1] 'Accelerating Recommender Systems via Hardware scale-in' with Ravi Krishna (2020).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp.org/pid/245/3444.html",
+          "locator": "dblp person page 'Ravi Krishna': [i8] Design Conductor (CoRR abs/2603.08716) and [i7] Design Conductor 2.0 (CoRR abs/2605.05170), both authored 'Ravi Krishna, Suresh Krishna, David Chin'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "id": "person:chenhui-deng",
+      "kind": "person",
+      "label": [
+        "Chenhui Deng",
+        "Chenhui Deng"
+      ],
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "identity_kind": "canonical"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/250/2396.html",
+          "locator": "dblp person page 'Chenhui Deng': [i15] ACE-RTL (CoRR abs/2602.10218) with Zhongzhi Yu, Guan-Ting Liu, Nathaniel Ross Pinckney and Haoxing Ren.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
     }
   ],
   "edges": [
@@ -99,8 +581,12 @@
       "kind": "USES_METHOD",
       "source": "resource:rtlfixer",
       "target": "method:rag",
-      "date": null,
+      "date": "2023-11",
       "recorded_at": "2026-11-26T09:16:23Z",
+      "attributes": {
+        "date_basis": "resource-publication-month",
+        "note": "Methods are public at the resource's publication month; not an independently verified adoption event date / 方法随资源发布而公开，非独立核实的采用事件日"
+      },
       "evidence": [
         {
           "url": "https://arxiv.org/abs/2311.16543",
@@ -114,8 +600,12 @@
       "kind": "USES_METHOD",
       "source": "resource:rtlfixer",
       "target": "method:react",
-      "date": null,
+      "date": "2023-11",
       "recorded_at": "2026-11-26T09:16:23Z",
+      "attributes": {
+        "date_basis": "resource-publication-month",
+        "note": "Methods are public at the resource's publication month; not an independently verified adoption event date / 方法随资源发布而公开，非独立核实的采用事件日"
+      },
       "evidence": [
         {
           "url": "https://arxiv.org/abs/2311.16543",
@@ -129,8 +619,12 @@
       "kind": "USES_METHOD",
       "source": "resource:mage",
       "target": "method:multi-agent",
-      "date": null,
+      "date": "2024-12",
       "recorded_at": "2026-11-26T09:16:23Z",
+      "attributes": {
+        "date_basis": "resource-publication-month",
+        "note": "Methods are public at the resource's publication month; not an independently verified adoption event date / 方法随资源发布而公开，非独立核实的采用事件日"
+      },
       "evidence": [
         {
           "url": "https://arxiv.org/abs/2412.07822",
@@ -144,8 +638,12 @@
       "kind": "USES_METHOD",
       "source": "resource:verilogcoder",
       "target": "method:multi-agent",
-      "date": null,
+      "date": "2024-08",
       "recorded_at": "2026-11-26T09:16:23Z",
+      "attributes": {
+        "date_basis": "resource-publication-month",
+        "note": "Methods are public at the resource's publication month; not an independently verified adoption event date / 方法随资源发布而公开，非独立核实的采用事件日"
+      },
       "evidence": [
         {
           "url": "https://arxiv.org/abs/2408.08927",
@@ -159,9 +657,10 @@
       "kind": "EVALUATED_ON",
       "source": "resource:rtlfixer",
       "target": "resource:verilogeval",
-      "date": null,
+      "date": "2023-11",
       "recorded_at": "2026-11-26T09:16:23Z",
       "attributes": {
+        "date_basis": "resource-publication-month",
         "conditions": [
           "VerilogEval-Machine / VerilogEval-Human; syntax-error repair setting",
           "VerilogEval-Machine / VerilogEval-Human；语法错误修复场景"
@@ -269,6 +768,1076 @@
           "locator": "ORCID record: Haoxing Ren, NVIDIA Corp; same identity as the ORCID-verified RTLFixer author. Editorial approval (option B): name and NVIDIA affiliation match; VerilogCoder is not listed in the public ORCID works, so this mapping is editorially approved rather than an ORCID work match.",
           "kind": "primary",
           "retrieved_at": "2026-12-21T05:14:17Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:wenji-fang",
+      "target": "person:assertllm-agent:823c87aa280f",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.12814",
+          "locator": "AssertLLM-Agent author block: Wenji Fang as first author; matches the homepage publications list of Wenji Fang (方闻绩).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        },
+        {
+          "url": "https://fangwenji.github.io/publication",
+          "locator": "Homepage publications list includes AssertLLM-Agent / AssertLLM under Wenji Fang.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:wenji-fang",
+      "target": "person:leanhardware:823c87aa280f",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.05355",
+          "locator": "LeanHardware author block: Wenji Fang as first author (submitted by Wenji Fang); matches homepage self-identification.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:wenji-fang",
+      "target": "person:openllm-rtl:823c87aa280f",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2503.15112",
+          "locator": "OpenLLM-RTL author block: Wenji Fang; matches homepage publications list and homepage self-identification.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:wenji-fang",
+      "target": "person:rtl-benchls:823c87aa280f",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.08976",
+          "locator": "RTL-BenchLS author block: Wenji Fang; same HKUST Zhiyao Xie research group and co-author pattern as homepage.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:wenji-fang",
+      "target": "person:siliconbench:823c87aa280f",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.20526",
+          "locator": "SiliconBench v1.0 author block: Wenji Fang; same HKUST group and co-author pattern (Shang Liu, Jing Wang, Zhiyao Xie).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:felix-arnold",
+      "target": "person:beyond-equivalence:98cba185f979",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.01783",
+          "locator": "Beyond Equivalence author block: Felix Arnold as first author; Huawei Zurich CSL team with Ryan Amaudruz, Renzo Andri, Lukas Cavigelli.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:felix-arnold",
+      "target": "person:optilean:98cba185f979",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.16515",
+          "locator": "OptiLean author block: Felix Arnold as first author (submitted by Felix Arnold); same Huawei CSL team.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:felix-arnold",
+      "target": "person:rtlscout:98cba185f979",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.06530",
+          "locator": "RTLScout author block: Felix Arnold as first author; dblp pid 23/6023 groups this with OptiLean and Beyond Equivalence under one person.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:ryan-amaudruz",
+      "target": "person:beyond-equivalence:e097eea8055c",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.01783",
+          "locator": "Beyond Equivalence author block: Ryan Amaudruz; Huawei Zurich CSL team, consistent co-author pattern across three papers.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:ryan-amaudruz",
+      "target": "person:optilean:e097eea8055c",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2612.16515",
+          "locator": "OptiLean author block: Ryan Amaudruz; same Huawei CSL team as Beyond Equivalence and RTLScout.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:ryan-amaudruz",
+      "target": "person:rtlscout:e097eea8055c",
+      "date": null,
+      "recorded_at": "2026-12-21T14:08:00Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://arxiv.org/abs/2606.06530",
+          "locator": "RTLScout author block: Ryan Amaudruz; same Huawei CSL team as Beyond Equivalence and OptiLean.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "ORGANIZATION_SAME_AS",
+      "source": "organization:nvidia-research",
+      "target": "organization:github:2695301",
+      "date": null,
+      "recorded_at": "2026-12-21T00:00:00Z",
+      "attributes": {
+        "basis": "official-research-project-list",
+        "note": "NVlabs is the GitHub organization under which NVIDIA publishes its research-project code; the same body is described as NVIDIA Research in paper affiliations. Aligned for display; both evidence sets are retained.",
+        "note_zh": "NVlabs 是 NVIDIA 发布研究项目代码的 GitHub 组织，与论文署名中的 NVIDIA Research 指向同一机构。仅用于展示对齐，双方证据均保留。"
+      },
+      "evidence": [
+        {
+          "url": "https://docs.nvidia.com/research-projects.pdf",
+          "locator": "NVIDIA Research Projects: official list mapping research projects to github.com/NVlabs repositories",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        },
+        {
+          "url": "https://github.com/orgs/NVlabs/repositories",
+          "locator": "GitHub organization NVlabs description: NVIDIA Research Projects",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "kind": "AUTHOR_OF",
+      "source": "person:chatfcm:66f30b22c1ad",
+      "target": "resource:chatfcm",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C22] ChatFCM (ICCAD 2026) author list: Yuan Pu, Yudong He, Zhenghao Chen, Mingjun Wang, Bingkun Yao, Zhaotan Lin, Qin Chen, Bing Li, Song Chen, Zhuolun He, Wenjian Yu, Yanfeng Li, Bei Yu (13 authors); Yuan Pu is the first author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "AUTHOR_OF",
+      "source": "person:chatfcm:7512c53c4416",
+      "target": "resource:chatfcm",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C22] ChatFCM (ICCAD 2026) author list: Yuan Pu, Yudong He, Zhenghao Chen, Mingjun Wang, Bingkun Yao, Zhaotan Lin, Qin Chen, Bing Li, Song Chen, Zhuolun He, Wenjian Yu, Yanfeng Li, Bei Yu (13 authors); Yuan Pu is the first author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "AUTHOR_OF",
+      "source": "person:chatfcm:84caa6c6d78d",
+      "target": "resource:chatfcm",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C22] ChatFCM (ICCAD 2026) author list: Yuan Pu, Yudong He, Zhenghao Chen, Mingjun Wang, Bingkun Yao, Zhaotan Lin, Qin Chen, Bing Li, Song Chen, Zhuolun He, Wenjian Yu, Yanfeng Li, Bei Yu (13 authors); Yuan Pu is the first author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "AUTHOR_OF",
+      "source": "person:formalpcell:fe3dfb978150",
+      "target": "resource:formalpcell",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C23] FormalPCell (ASP-DAC 2027) author list: Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu (4 authors); Yuhan Qin first, Yuan Pu second.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "AUTHOR_OF",
+      "source": "person:formalpcell:66f30b22c1ad",
+      "target": "resource:formalpcell",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C23] FormalPCell (ASP-DAC 2027) author list: Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu (4 authors); Yuhan Qin first, Yuan Pu second.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "AUTHOR_OF",
+      "source": "person:formalpcell:15dc52d1eb91",
+      "target": "resource:formalpcell",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C23] FormalPCell (ASP-DAC 2027) author list: Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu (4 authors); Yuhan Qin first, Yuan Pu second.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:yuan-pu",
+      "target": "person:slayout:66f30b22c1ad",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Personal academic homepage 'Yuan PU (蒲渊) -- CSE CUHK': research interest AI/LLM in EDA; publication list includes [C22] ChatFCM (ICCAD 2026) and [C23] FormalPCell (ASP-DAC 2027), both authored with Bei Yu's CUHK group. Same CUHK EDA group as SGLayout's 'Pu, Yuan' and 'Qin, Yuhan'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.25410",
+          "locator": "citation_author (first three names in source order): Chen, Siyang; Pu, Yuan; Qin, Yuhan — SGLayout, ICCAD 2026",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:yuan-pu",
+      "target": "person:chatfcm:66f30b22c1ad",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C22] ChatFCM (ICCAD 2026) author list: Yuan Pu, Yudong He, Zhenghao Chen, Mingjun Wang, Bingkun Yao, Zhaotan Lin, Qin Chen, Bing Li, Song Chen, Zhuolun He, Wenjian Yu, Yanfeng Li, Bei Yu (13 authors); Yuan Pu is the first author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:yuan-pu",
+      "target": "person:formalpcell:66f30b22c1ad",
+      "date": null,
+      "recorded_at": "2026-12-21T07:34:04Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "Publication [C23] FormalPCell (ASP-DAC 2027) author list: Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu (4 authors); Yuhan Qin first, Yuan Pu second.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:yuhan-qin",
+      "target": "person:slayout:fe3dfb978150",
+      "date": null,
+      "recorded_at": "2026-12-21T07:40:08Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://yuhanqin.github.io/",
+          "locator": "Personal academic homepage: Yuhan Qin, PhD student at CSE CUHK supervised by Prof. Bei Yu since Fall 2025; research interests LLM applications and computer architecture; publication list includes MAEDA (DATE 2026) with Yuan Pu and Bei Yu.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        },
+        {
+          "url": "https://www.cse.cuhk.edu.hk/~byu/publications.html",
+          "locator": "[C369] Siyang Chen, Yuan Pu, Yuhan Qin, Zhaotan Lin, Siyuan Liang, Zhuolun He, Lining Zhang, Bei Yu, 'SGLayout: Schema-Guided Closed-Loop Refinement for LLM-Driven Parameterized Layout Generation', ICCAD 2026; official CUHK CSE publication list, Yuhan Qin third author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.25410",
+          "locator": "citation_author (first three names in source order): Chen, Siyang; Pu, Yuan; Qin, Yuhan.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:yuhan-qin",
+      "target": "person:formalpcell:fe3dfb978150",
+      "date": null,
+      "recorded_at": "2026-12-21T07:40:08Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://yuhanqin.github.io/",
+          "locator": "Personal academic homepage: Yuhan Qin, PhD student at CSE CUHK supervised by Prof. Bei Yu since Fall 2025; research interests LLM applications and computer architecture; publication list includes MAEDA (DATE 2026) with Yuan Pu and Bei Yu.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        },
+        {
+          "url": "https://www.cse.cuhk.edu.hk/~byu/doc/cv-byu.pdf",
+          "locator": "[C404] Yuhan Qin, Yuan Pu, Zhuolun He, Bei Yu, 'FormalPCell: Formal DRC Verification of Parameterized Layout Cells via Symbolic Interpretation and SMT Solving', ASP-DAC 2027; Bei Yu's official CV lists Yuhan Qin as first author.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:shang-liu",
+      "target": "person:correctrtl:fd7f8d550f95",
+      "date": null,
+      "recorded_at": "2026-12-21T07:40:08Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页：Shang Liu 刘尚，HKUST ECE 博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.24977",
+          "locator": "CorrectRTL 作者列表：Jing Wang, Shang Liu, Hangan Zhou, Wenji Fang, ... Zhiyao Xie；与刘尚主页论文列表及 HKUST 谢志尧组共现一致",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:shang-liu",
+      "target": "person:openllm-rtl:fd7f8d550f95",
+      "date": null,
+      "recorded_at": "2026-12-21T07:40:08Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页：Shang Liu 刘尚，HKUST ECE 博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2503.15112",
+          "locator": "OpenLLM-RTL 作者列表首位：Shang Liu, Yao Lu, Wenji Fang, ... Zhiyao Xie；与刘尚主页论文列表一致",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:shang-liu",
+      "target": "person:rtl-benchls:fd7f8d550f95",
+      "date": null,
+      "recorded_at": "2026-12-21T07:40:08Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页：Shang Liu 刘尚，HKUST ECE 博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.08976",
+          "locator": "citation_author (first three names in source order); Shang Liu appears in the RTL-BenchLS author list, HKUST Zhiyao Xie group.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:shang-liu",
+      "target": "person:siliconbench:fd7f8d550f95",
+      "date": null,
+      "recorded_at": "2026-12-21T07:40:08Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页：Shang Liu 刘尚，HKUST ECE 博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.20526",
+          "locator": "citation_author (first three names in source order); Shang Liu appears in the SiliconBench author list, HKUST Zhiyao Xie group.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:danial-chitnis",
+      "target": "person:eeschematic:72fa5a754de6",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/45/9433.html",
+          "locator": "dblp person page 'Danial Chitnis': [i5] EEsizer (CoRR abs/2509.25510) and [i4] EEschematic (CoRR abs/2510.17002) are both listed with the author pair 'Chang Liu, Danial Chitnis'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.17002",
+          "locator": "EEschematic author block: Chang Liu, Danial Chitnis (first two citation_author names).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:danial-chitnis",
+      "target": "person:eesizer:72fa5a754de6",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/45/9433.html",
+          "locator": "dblp person page 'Danial Chitnis': [i5] EEsizer (CoRR abs/2509.25510) and [i4] EEschematic (CoRR abs/2510.17002) are both listed with the author pair 'Chang Liu, Danial Chitnis'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2509.25510",
+          "locator": "EEsizer author block: Chang Liu, Danial Chitnis (first two citation_author names).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:chang-liu",
+      "target": "person:eeschematic:95d55f82890f",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/45/9433.html",
+          "locator": "dblp person page 'Danial Chitnis': [i5] EEsizer (CoRR abs/2509.25510) and [i4] EEschematic (CoRR abs/2510.17002) are both listed with the author pair 'Chang Liu, Danial Chitnis'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.17002",
+          "locator": "EEschematic author block: Chang Liu, Danial Chitnis (first two citation_author names).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:chang-liu",
+      "target": "person:eesizer:95d55f82890f",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/45/9433.html",
+          "locator": "dblp person page 'Danial Chitnis': [i5] EEsizer (CoRR abs/2509.25510) and [i4] EEschematic (CoRR abs/2510.17002) are both listed with the author pair 'Chang Liu, Danial Chitnis'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2509.25510",
+          "locator": "EEsizer author block: Chang Liu, Danial Chitnis (first two citation_author names).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:zhongzhi-yu",
+      "target": "person:ace-rtl:9a670985e61e",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/198/8338.html",
+          "locator": "dblp person page 'Zhongzhi Yu': [i27] ACE-RTL (CoRR abs/2602.10218) and [i24] Spec2RTL-Agent (CoRR abs/2506.13905) both appear in this person's publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2602.10218",
+          "locator": "ACE-RTL author block: Chenhui Deng, Zhongzhi Yu, Guan-Ting Liu, Nathaniel Ross Pinckney, Haoxing Ren.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:zhongzhi-yu",
+      "target": "person:spec2rtl-agent:9a670985e61e",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/198/8338.html",
+          "locator": "dblp person page 'Zhongzhi Yu': [i27] ACE-RTL (CoRR abs/2602.10218) and [i24] Spec2RTL-Agent (CoRR abs/2506.13905) both appear in this person's publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2506.13905",
+          "locator": "Spec2RTL-Agent author block: Zhongzhi Yu, Mingjie Liu, Michael Zimmer, Yingyan (Celine) Lin, Yong Liu, Haoxing Ren.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:rongqian-chen",
+      "target": "person:pdagent-bench:840cf0f312ad",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.17253",
+          "locator": "PDAGENT-BENCH author block: Qiufeng Li, Rongqian Chen, Quan Cheng, ... (George Washington University).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:rongqian-chen",
+      "target": "person:place-reasoner-beta:840cf0f312ad",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.21263",
+          "locator": "PlaceReasoner-Beta author block: Qiufeng Li, Chengxuan Wang, Rongqian Chen, ... (George Washington University).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:qiufeng-li",
+      "target": "person:pdagent-bench:d21f5b8544ad",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/141/3803.html",
+          "locator": "dblp person page 'Qiufeng Li': PDAGENT-BENCH (CoRR abs/2606.17253) appears in the publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.17253",
+          "locator": "PDAGENT-BENCH author block: Qiufeng Li, Rongqian Chen, Quan Cheng, ... (George Washington University).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:qiufeng-li",
+      "target": "person:place-reasoner-beta:d21f5b8544ad",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/141/3803.html",
+          "locator": "dblp person page 'Qiufeng Li': PDAGENT-BENCH (CoRR abs/2606.17253) appears in the publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/31/83-1.html",
+          "locator": "dblp joint-publication view for Tian Lan: [i79] PDAGENT-BENCH (2606.17253) and [i72] PlaceReasoner-Beta (2609.21263) both list Qiufeng Li and Rongqian Chen as co-authors.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2609.21263",
+          "locator": "PlaceReasoner-Beta author block: Qiufeng Li, Chengxuan Wang, Rongqian Chen, ... (George Washington University).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:mingjie-liu",
+      "target": "person:rtlfixer:faf0fc34d6ae",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://research.nvidia.com/person/mingjie-liu",
+          "locator": "NVIDIA Research official profile: Mingjie Liu, Research Scientist working on EDA; publication list includes 'Spec2RTL-Agent' (2025).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/58/2578.html",
+          "locator": "dblp joint-publication view for Haoxing Ren with Mingjie Liu: [c74] RTLFixer (DAC 2024, 'Yun-Da Tsai, Mingjie Liu, Haoxing Ren') and [i40] Spec2RTL-Agent (2506.13905) both listed.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2506.13905v1",
+          "locator": "Spec2RTL-Agent PDF author block: 'Mingjie Liu, Nvidia Research, Austin, TX, mingjiel@nvidia.com'; same institutional email as the RTLFixer author block, confirming one identity.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2311.16543",
+          "locator": "RTLFixer author block: Yun-Da Tsai, Mingjie Liu (mingjiel@nvidia.com), Haoxing Ren; NVIDIA.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:mingjie-liu",
+      "target": "person:spec2rtl-agent:faf0fc34d6ae",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://research.nvidia.com/person/mingjie-liu",
+          "locator": "NVIDIA Research official profile: Mingjie Liu, Research Scientist working on EDA; publication list includes 'Spec2RTL-Agent' (2025).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp1.uni-trier.de/pid/58/2578.html",
+          "locator": "dblp joint-publication view for Haoxing Ren with Mingjie Liu: [c74] RTLFixer (DAC 2024, 'Yun-Da Tsai, Mingjie Liu, Haoxing Ren') and [i40] Spec2RTL-Agent (2506.13905) both listed.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2506.13905v1",
+          "locator": "Spec2RTL-Agent PDF author block: 'Mingjie Liu, Nvidia Research, Austin, TX, mingjiel@nvidia.com'; same institutional email as the RTLFixer author block, confirming one identity.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2506.13905",
+          "locator": "Spec2RTL-Agent author block: Zhongzhi Yu, Mingjie Liu, Michael Zimmer, Yingyan (Celine) Lin, Yong Liu, Haoxing Ren.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:grace-li-zhang",
+      "target": "person:autobench:f48397cbbdce",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/179/3068.html",
+          "locator": "dblp person page 'Grace Li Zhang': AutoBench (CoRR abs/2407.03891, MLCAD 2024) and CorrectHDL (CoRR abs/2511.16395) both appear in this person's publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2407.03891",
+          "locator": "AutoBench author block: Ruidi Qiu, Grace Li Zhang, Rolf Drechsler, Ulf Schlichtmann, Bing Li.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:grace-li-zhang",
+      "target": "person:correcthdl:f48397cbbdce",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/179/3068.html",
+          "locator": "dblp person page 'Grace Li Zhang': AutoBench (CoRR abs/2407.03891, MLCAD 2024) and CorrectHDL (CoRR abs/2511.16395) both appear in this person's publication list.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2511.16395",
+          "locator": "CorrectHDL author block: Kangwei Xu, Grace Li Zhang, Ulf Schlichtmann, Bing Li.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:ravi-krishna",
+      "target": "person:design-conductor:9cfd2660bec9",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/245/3444.html",
+          "locator": "dblp person page 'Ravi Krishna': [i8] Design Conductor (CoRR abs/2603.08716) and [i7] Design Conductor 2.0 (CoRR abs/2605.05170), both authored 'Ravi Krishna, Suresh Krishna, David Chin'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.08716",
+          "locator": "Design Conductor author block: Ravi Krishna, Suresh Krishna, David Chin.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:ravi-krishna",
+      "target": "person:design-conductor-2:9cfd2660bec9",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/245/3444.html",
+          "locator": "dblp person page 'Ravi Krishna': [i8] Design Conductor (CoRR abs/2603.08716) and [i7] Design Conductor 2.0 (CoRR abs/2605.05170), both authored 'Ravi Krishna, Suresh Krishna, David Chin'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.05170",
+          "locator": "Design Conductor 2.0 author block: Ravi Krishna, Suresh Krishna, David Chin.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:suresh-krishna",
+      "target": "person:design-conductor:890bc5624a6d",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/274/1967.html",
+          "locator": "dblp person page 'Suresh Krishna': [i2] Design Conductor (CoRR abs/2603.08716) with Ravi Krishna and David Chin; [i1] 'Accelerating Recommender Systems via Hardware scale-in' with Ravi Krishna (2020).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp.org/pid/245/3444.html",
+          "locator": "dblp person page 'Ravi Krishna': [i8] Design Conductor (CoRR abs/2603.08716) and [i7] Design Conductor 2.0 (CoRR abs/2605.05170), both authored 'Ravi Krishna, Suresh Krishna, David Chin'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.08716",
+          "locator": "Design Conductor author block: Ravi Krishna, Suresh Krishna, David Chin.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:suresh-krishna",
+      "target": "person:design-conductor-2:890bc5624a6d",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/274/1967.html",
+          "locator": "dblp person page 'Suresh Krishna': [i2] Design Conductor (CoRR abs/2603.08716) with Ravi Krishna and David Chin; [i1] 'Accelerating Recommender Systems via Hardware scale-in' with Ravi Krishna (2020).",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://dblp.org/pid/245/3444.html",
+          "locator": "dblp person page 'Ravi Krishna': [i8] Design Conductor (CoRR abs/2603.08716) and [i7] Design Conductor 2.0 (CoRR abs/2605.05170), both authored 'Ravi Krishna, Suresh Krishna, David Chin'.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.05170",
+          "locator": "Design Conductor 2.0 author block: Ravi Krishna, Suresh Krishna, David Chin.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:chenhui-deng",
+      "target": "person:ace-rtl:1e35315b0ce3",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/250/2396.html",
+          "locator": "dblp person page 'Chenhui Deng': [i15] ACE-RTL (CoRR abs/2602.10218) with Zhongzhi Yu, Guan-Ting Liu, Nathaniel Ross Pinckney and Haoxing Ren.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2602.10218",
+          "locator": "ACE-RTL author block: Chenhui Deng, Zhongzhi Yu, Guan-Ting Liu, Nathaniel Ross Pinckney, Haoxing Ren.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        }
+      ]
+    },
+    {
+      "kind": "SAME_AS",
+      "source": "person:chenhui-deng",
+      "target": "person:horizon:1e35315b0ce3",
+      "date": null,
+      "recorded_at": "2026-12-21T07:46:18Z",
+      "attributes": {
+        "basis": "editorial-approved-name-affiliation"
+      },
+      "evidence": [
+        {
+          "url": "https://dblp.org/pid/250/2396.html",
+          "locator": "dblp person page 'Chenhui Deng': [i15] ACE-RTL (CoRR abs/2602.10218) with Zhongzhi Yu, Guan-Ting Liu, Nathaniel Ross Pinckney and Haoxing Ren.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.28279",
+          "locator": "HORIZON / 'Agentic Hardware Design as Repository-Level Code Evolution' author block: Cunxi Yu, Chenhui Deng, Nathaniel Pinckney, Brucek Khailany; same NVIDIA/Cunxi Yu group as ACE-RTL.",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:46:18Z"
         }
       ]
     }

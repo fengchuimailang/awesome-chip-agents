@@ -14,10 +14,12 @@ export type Organization = {
 };
 export type Person = {
   id: string; slug: string; label: Pair; orcid: string | null;
+  card_kind: 'canonical' | 'signature';
   aliases: { id: string; label: Pair; resource_scope: string; basis: string | null; evidence: Evidence[] }[];
   resources: string[];
   affiliations: { organization: string; org_label: Pair; resource: string; evidence: Evidence[] }[];
   evidence: Evidence[]; recorded_at: string | null;
+  scope?: string; author_position?: number | null; listed_authors?: number | null;
 };
 export type Snapshot = {
   stars?: number; pushed_at?: string | null; fetched_at?: string;

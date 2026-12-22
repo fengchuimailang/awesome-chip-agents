@@ -62,6 +62,37 @@ class OrganizationTests(unittest.TestCase):
         self.assertEqual(card["persons"][0]["label"], ["A, Author", "A, Author"])
         self.assertEqual(card["persons"][0]["resource"], "a")
 
+    def test_reviewed_alignment_merges_github_account_into_named_institution(self):
+        supplement = json.loads((self.root / "data/knowledge-graph.json").read_text())
+        institution = {"id": "organization:lab", "kind": "organization", "label": ["Lab", "实验室"],
+                       "attributes": {"organization_kind": "research-lab"}, "evidence": PAPER}
+        supplement["nodes"].append(institution)
+        supplement["edges"].append({"kind": "ORGANIZATION_SAME_AS", "source": "organization:lab",
+                                    "target": "organization:github:1", "attributes": {"basis": "official-list"},
+                                    "evidence": SOURCE})
+        (self.root / "data/knowledge-graph.json").write_text(json.dumps(supplement))
+        cards = organizations.organization_facts(self.graph())
+        self.assertEqual(len(cards), 1)
+        card = cards[0]
+        self.assertEqual(card["id"], "organization:lab")
+        self.assertEqual(card["label"], ["Lab", "实验室"])
+        self.assertEqual(card["organization_kind"], "research-lab")
+        self.assertEqual(card["github"], "example-org")
+        self.assertEqual([r["name"] for r in card["repositories"]], ["Example/Repo"])
+        self.assertEqual(card["resources"], ["a", "b"])
+        self.assertTrue(all(any(item["kind"] == "primary" for item in p["evidence"])
+                            for p in [{"evidence": card["evidence"]}] + card["persons"]))
+
+    def test_alignment_requires_a_basis(self):
+        supplement = json.loads((self.root / "data/knowledge-graph.json").read_text())
+        institution = {"id": "organization:lab", "kind": "organization", "label": ["Lab", "实验室"], "evidence": PAPER}
+        supplement["nodes"].append(institution)
+        supplement["edges"].append({"kind": "ORGANIZATION_SAME_AS", "source": "organization:lab",
+                                    "target": "organization:github:1", "evidence": SOURCE})
+        (self.root / "data/knowledge-graph.json").write_text(json.dumps(supplement))
+        with self.assertRaisesRegex(ValueError, "basis"):
+            self.graph()
+
     def test_personal_account_never_becomes_an_organization_card(self):
         (self.root / "data/graph-sources.json").write_text(json.dumps({"schema_version": 1, "snapshots": {
             "owner:example/repo": {"url": "https://api.github.com/repos/example/repo", "retrieved_at": NOW,

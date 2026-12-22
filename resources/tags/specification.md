@@ -13,5 +13,7 @@
 | [Layered Formal Guidance](../../resources/rtl-generation/layered-formal-guidance.md) | 2026-11-23 | RTL Generation and Editing / RTL 生成与编辑 |
 | [HWRE-Bench](../../resources/verification-debugging/hwre-bench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [ChatFCM](../../resources/verification-debugging/chatfcm.md) | 2026-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [DRAMBench / memory autoformalization](../../resources/verification-debugging/drambench.md) | 2026-04-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [SpecLoop](../../resources/verification-debugging/specloop.md) | 2026-03 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Normative Language / NDF](../../resources/agent-infrastructure/normative-language-ndf.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

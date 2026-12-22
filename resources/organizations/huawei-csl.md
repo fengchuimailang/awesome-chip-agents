@@ -13,7 +13,8 @@
 | --- | --- |
 | [huawei-csl/optilean](https://github.com/huawei-csl/optilean) | [OptiLean](../verification-debugging/optilean.md) |
 | [huawei-csl/rtlscout](https://github.com/huawei-csl/rtlscout) | [RTLScout](../rtl-generation/rtlscout.md) |
-| [huawei-csl/verilax](https://github.com/huawei-csl/verilax) | [Verilax / NDF](../physical-design/verilax.md) |
+| [huawei-csl/spire-hdl](https://github.com/huawei-csl/spire-hdl) | [Spire HDL](../rtl-generation/spire-hdl.md) |
+| [huawei-csl/verilax](https://github.com/huawei-csl/verilax) | [Normative Language / NDF](../agent-infrastructure/normative-language-ndf.md) · [Verilax / NDF](../physical-design/verilax.md) |
 
 ## Paper-scoped affiliations / 论文署名机构
 
@@ -24,6 +25,7 @@ No reviewed affiliation recorded. / 暂未记录经过审阅的署名机构关�
 - [https://api.github.com/repos/huawei-csl/optilean](https://api.github.com/repos/huawei-csl/optilean) — owner.id / owner.login / owner.type (primary · 2026-12-21T04:54:52Z)
 - [https://api.github.com/repos/huawei-csl/rtlscout](https://api.github.com/repos/huawei-csl/rtlscout) — owner.id / owner.login / owner.type (primary · 2026-12-21T04:54:53Z)
 - [https://api.github.com/repos/huawei-csl/verilax](https://api.github.com/repos/huawei-csl/verilax) — owner.id / owner.login / owner.type (primary · 2026-12-21T04:54:54Z)
+- [https://api.github.com/repos/huawei-csl/spire-hdl](https://api.github.com/repos/huawei-csl/spire-hdl) — owner.id / owner.login / owner.type (primary · 2026-12-21T07:29:36Z)
 
 Cards aggregate recorded graph evidence; they are not a complete directory of an organization's work.
 
