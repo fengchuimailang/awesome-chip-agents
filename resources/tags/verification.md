@@ -7,6 +7,7 @@
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
 | [FormalPCell](../../resources/verification-debugging/formalpcell.md) | 2027 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [NetPilot](../../resources/verification-debugging/netpilot.md) | 2026-12-21 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [RTL Verify Agent](../../resources/rtl-generation/rtl-verify-agent.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
 | [TU/e Spike-1 chip-design case](../../resources/physical-design/tue-spike-1-chip-design-2026.md) | 2026-12-10 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |

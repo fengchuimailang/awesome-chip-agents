@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [MiniMax / EDA partnerships](../../resources/agent-infrastructure/minimax-eda-partnerships-2026.md) | 2026-12-22 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [OpenAI chip design progress](../../resources/agent-infrastructure/openai-chip-design-2026.md) | 2026-11-18 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [GOWIN FabricPilot](../../resources/agent-infrastructure/gowin-fabricpilot.md) | 2026-11-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

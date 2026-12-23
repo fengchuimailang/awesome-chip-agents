@@ -9,18 +9,18 @@
 | [RTL](rtl.md) | 83 |
 | [代码生成](generation.md) | 30 |
 | [代码编辑](editing.md) | 6 |
-| [验证](verification.md) | 49 |
+| [验证](verification.md) | 50 |
 | [调试](debugging.md) | 23 |
-| [形式验证](formal.md) | 25 |
+| [形式验证](formal.md) | 26 |
 | [仿真](simulation.md) | 33 |
 | [测试平台](testbench.md) | 12 |
 | [波形分析](waveform.md) | 12 |
 | [规格推断](specification.md) | 11 |
-| [物理设计](physical-design.md) | 30 |
-| [PPA / QoR](ppa.md) | 29 |
-| [DRC](drc.md) | 11 |
-| [EDA 流程](eda-flow.md) | 48 |
-| [模拟 / RF](analog-rf.md) | 28 |
+| [物理设计](physical-design.md) | 32 |
+| [PPA / QoR](ppa.md) | 30 |
+| [DRC](drc.md) | 12 |
+| [EDA 流程](eda-flow.md) | 51 |
+| [模拟 / RF](analog-rf.md) | 29 |
 | [电路尺寸优化](sizing.md) | 8 |
 | [架构探索](architecture.md) | 17 |
 | [HLS](hls.md) | 6 |
@@ -29,17 +29,17 @@
 | [FPGA](fpga.md) | 10 |
 | [仓库级任务](repository-level.md) | 7 |
 | [多 Agent](multi-agent.md) | 32 |
-| [工具调用](tool-use.md) | 84 |
+| [工具调用](tool-use.md) | 87 |
 | [记忆与经验](memory.md) | 7 |
 | [基础设施](infrastructure.md) | 48 |
-| [基准](benchmark.md) | 47 |
+| [基准](benchmark.md) | 48 |
 | [数据集](dataset.md) | 13 |
-| [评测](evaluation.md) | 63 |
-| [商业平台](commercial.md) | 29 |
+| [评测](evaluation.md) | 66 |
+| [商业平台](commercial.md) | 30 |
 | [综述 / 教程](overview.md) | 8 |
 | [板级 / PCB](board.md) | 9 |
 | [封装 / 3D IC](packaging.md) | 2 |
 | [系统设计](system.md) | 5 |
-| [厂商报告](vendor-report.md) | 53 |
-| [公告](news.md) | 20 |
+| [厂商报告](vendor-report.md) | 54 |
+| [公告](news.md) | 21 |
 | [演讲 / 视频](video.md) | 7 |

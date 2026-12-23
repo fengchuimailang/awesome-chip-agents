@@ -29,9 +29,9 @@ Each record has one primary direction. Cross-references link to the same detail 
 | Direction | Primary resources |
 | --- | ---: |
 | [RTL Generation and Editing](resources/rtl-generation/README.md) | 39 |
-| [Verification, Debugging and Specifications](resources/verification-debugging/README.md) | 33 |
-| [Physical Design and EDA Flows](resources/physical-design/README.md) | 22 |
-| [Analog and RF Design](resources/analog-rf/README.md) | 19 |
+| [Verification, Debugging and Specifications](resources/verification-debugging/README.md) | 34 |
+| [Physical Design and EDA Flows](resources/physical-design/README.md) | 23 |
+| [Analog and RF Design](resources/analog-rf/README.md) | 20 |
 | [Architecture, HLS and Hardware/Software Co-design](resources/architecture-hls-codesign/README.md) | 21 |
 | [Agent Infrastructure and Overviews](resources/agent-infrastructure/README.md) | 41 |
 | [Board, Packaging and System Design](resources/board-system-design/README.md) | 10 |

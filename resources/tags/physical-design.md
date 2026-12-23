@@ -7,6 +7,8 @@
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
 | [FormalPCell](../../resources/verification-debugging/formalpcell.md) | 2027 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [BeyondDRC](../../resources/analog-rf/beyonddrc.md) | 2026-12-21 | Analog and RF Design / 模拟与 RF 电路 |
+| [Agentic-EDA](../../resources/physical-design/agentic-eda.md) | 2026-12-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
 | [EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md) | 2026-12-14 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [IIC-OSIC-MCP](../../resources/agent-infrastructure/iic-osic-mcp.md) | 2026-12-10 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

@@ -6,6 +6,9 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [MiniMax / EDA partnerships](../../resources/agent-infrastructure/minimax-eda-partnerships-2026.md) | 2026-12-22 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [NetPilot](../../resources/verification-debugging/netpilot.md) | 2026-12-21 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Agentic-EDA](../../resources/physical-design/agentic-eda.md) | 2026-12-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Agentic AI for IC Design on Windows](../../resources/agent-infrastructure/agentic-ic-design-windows.md) | 2026-12-13 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [TU/e Spike-1 chip-design case](../../resources/physical-design/tue-spike-1-chip-design-2026.md) | 2026-12-10 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [IIC-OSIC-MCP](../../resources/agent-infrastructure/iic-osic-mcp.md) | 2026-12-10 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

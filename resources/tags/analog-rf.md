@@ -6,6 +6,7 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [BeyondDRC](../../resources/analog-rf/beyonddrc.md) | 2026-12-21 | Analog and RF Design / 模拟与 RF 电路 |
 | [TedBrain / OpenPDK](../../resources/analog-rf/tedbrain.md) | 2026-12-17 | Analog and RF Design / 模拟与 RF 电路 |
 | [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
 | [AnalogTriage](../../resources/analog-rf/analogtriage.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |

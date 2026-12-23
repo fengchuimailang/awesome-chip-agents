@@ -7,6 +7,7 @@
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
 | [FormalPCell](../../resources/verification-debugging/formalpcell.md) | 2027 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [BeyondDRC](../../resources/analog-rf/beyonddrc.md) | 2026-12-21 | Analog and RF Design / 模拟与 RF 电路 |
 | [SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md) | 2026-12-15 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
 | [DeepPCB](../../resources/board-system-design/deeppcb.md) | 2026-12-14 | Board, Packaging and System Design / 板级、封装与系统设计 |

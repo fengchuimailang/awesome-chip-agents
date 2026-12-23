@@ -4,14 +4,14 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-51 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+52 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
 | [RTL Generation and Editing](#rtl-generation) | 17 |
 | [Verification, Debugging and Specifications](#verification-debugging) | 9 |
 | [Physical Design and EDA Flows](#physical-design) | 8 |
-| [Analog and RF Design](#analog-rf) | 8 |
+| [Analog and RF Design](#analog-rf) | 9 |
 | [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 6 |
 | [Board, Packaging and System Design](#board-system-design) | 3 |
 
@@ -184,6 +184,7 @@
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
+| **[BeyondDRC](../../resources/analog-rf/beyonddrc.md)**<br>Evaluates LLM-agent layouts for 30 SKY130A analog circuits against human references using basic verification and five held-out physical stress tests. | [Analog / RF](../../resources/tags/analog-rf.md) · [Physical design](../../resources/tags/physical-design.md) · [DRC](../../resources/tags/drc.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.35410) | [LiixTT/BeyondDRC](https://github.com/LiixTT/BeyondDRC) | — | Metadata unavailable |
 | **[TedBrain / OpenPDK](../../resources/analog-rf/tedbrain.md)**<br>Analog circuit leaderboard platform announced with the MIT-licensed OpenPDK SDK shipping synthetic PDKs, QA suites and an agent development skill. | [Analog / RF](../../resources/tags/analog-rf.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Infrastructure](../../resources/tags/infrastructure.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>Tool / platform / Open-source project | — | [ted-team/openpdk](https://github.com/ted-team/openpdk) | 9 | 2026-12-19<br>Fetched 2026-12-21 |
 | **[AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md)**<br>Evaluates agent-generated layouts for 18 SKY130 analog and mixed-signal circuits with graded DRC/LVS and mismatch-aware post-layout simulation. | [Analog / RF](../../resources/tags/analog-rf.md) · [Physical design](../../resources/tags/physical-design.md) · [DRC](../../resources/tags/drc.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.24915) · [Citations: 0 · OpenAlex](https://openalex.org/W7252595810)<br>Fetched 2026-12-20 | — | — | — |
 | **[analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md)**<br>An agent skill for reviewing individual analog circuit benchmark items and their grading rubrics. | [Analog / RF](../../resources/tags/analog-rf.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Infrastructure](../../resources/tags/infrastructure.md)<br>Open-source project | — | [qpg93/analog-bench-audit](https://github.com/qpg93/analog-bench-audit) | 0 | 2026-12-19<br>Fetched 2026-12-21 |

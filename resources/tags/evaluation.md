@@ -7,6 +7,9 @@
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
 | [OpenAI Voyager chip-design results](../../resources/architecture-hls-codesign/openai-voyager-chip-design-2026.md) | 2026-12-21 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [NetPilot](../../resources/verification-debugging/netpilot.md) | 2026-12-21 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [BeyondDRC](../../resources/analog-rf/beyonddrc.md) | 2026-12-21 | Analog and RF Design / 模拟与 RF 电路 |
+| [Agentic-EDA](../../resources/physical-design/agentic-eda.md) | 2026-12-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [TedBrain / OpenPDK](../../resources/analog-rf/tedbrain.md) | 2026-12-17 | Analog and RF Design / 模拟与 RF 电路 |
 | [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
