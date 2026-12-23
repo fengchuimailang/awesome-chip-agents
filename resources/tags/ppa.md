@@ -6,12 +6,27 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md) | 2026-12-14 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [EDA-RTL-Optimization-Agent](../../resources/rtl-generation/eda-rtl-optimization-agent.md) | 2026-12-07 | RTL Generation and Editing / RTL 生成与编辑 |
+| [AION](../../resources/physical-design/aion.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [VeriPower](../../resources/verification-debugging/veripower.md) | 2026-12-01 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Beyond Equivalence](../../resources/architecture-hls-codesign/beyond-equivalence.md) | 2026-12-01 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [OptiLean](../../resources/verification-debugging/optilean.md) | 2026-12 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [hwc](../../resources/rtl-generation/hwc.md) | 2026-11-29 | RTL Generation and Editing / RTL 生成与编辑 |
+| [PILOT-Agent](../../resources/physical-design/pilot-agent.md) | 2026-11-27 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [AIChipBench](../../resources/rtl-generation/aichipbench.md) | 2026-11-24 | RTL Generation and Editing / RTL 生成与编辑 |
+| [ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Meta-RTL](../../resources/physical-design/meta-rtl.md) | 2026-11-19 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [OpenAI chip design progress](../../resources/agent-infrastructure/openai-chip-design-2026.md) | 2026-11-18 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [LATCH](../../resources/physical-design/latch.md) | 2026-10-12 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [ChipStack RTL / PPA announcement](../../resources/rtl-generation/chipstack-rtl-announcement.md) | 2026-09-22 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AHRR](../../resources/architecture-hls-codesign/ahrr.md) | 2026-09-17 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md) | 2026-09 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [GRADE-RTL](../../resources/rtl-generation/grade-rtl.md) | 2026-09 | RTL Generation and Editing / RTL 生成与编辑 |
 | [GoalEvolve](../../resources/physical-design/goalevolve.md) | 2026-08 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Synopsys / AMD / Microsoft](../../resources/physical-design/synopsys-amd-microsoft-2026.md) | 2026-07-27 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [Spire HDL](../../resources/rtl-generation/spire-hdl.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
+| [RTLScout](../../resources/rtl-generation/rtlscout.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [PostEDA-Bench](../../resources/physical-design/posteda-bench.md) | 2026-05 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Agentic Architect](../../resources/architecture-hls-codesign/agentic-architect.md) | 2026-04-28 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [SynthAgentic-Eval](../../resources/rtl-generation/synthagentic-eval.md) | 2026 | RTL Generation and Editing / RTL 生成与编辑 |

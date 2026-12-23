@@ -52,11 +52,22 @@
 - **Repository / 仓库：** [VeriBugBench](https://github.com/wndif/VeriBugBench)
 - **Paper / 论文：** [VeriBugBench: An Empirically Grounded Framework for Constructing Verilog RTL Debugging Benchmarks](https://arxiv.org/abs/2609.18022)
 
+## Paper citations / 论文引用
+
+- **OpenAlex：** [2 citations / 次引用](https://openalex.org/W7213502839)
+- **DOI：** [10.48550/arxiv.2609.18022](https://doi.org/10.48550/arxiv.2609.18022)
+- **Fetched (UTC) / 采集时间：** 2026-11-24T02:53:34Z
+- **Indexed in / 收录来源：** arXiv (Cornell University)
+
+Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
+
+按 DOI 精确匹配 OpenAlex，包含 arXiv 预印本。引用量受收录范围和发表时间影响，不代表质量评分或已通过同行评审。
+
 ## Repository activity / 仓库动态
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [wndif/VeriBugBench](https://github.com/wndif/VeriBugBench) | 3 | 2026-09-01T06:58:18Z | 2026-11-15T20:54:38Z | Snapshot / 快照 |
+| [wndif/VeriBugBench](https://github.com/wndif/VeriBugBench) | 3 | 2026-09-01T06:58:18Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

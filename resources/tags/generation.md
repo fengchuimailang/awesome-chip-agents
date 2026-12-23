@@ -6,8 +6,21 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [VeriMA](../../resources/rtl-generation/verima.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
+| [RTL Verify Agent](../../resources/rtl-generation/rtl-verify-agent.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
+| [AnalogTriage](../../resources/analog-rf/analogtriage.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
+| [LeanHardware](../../resources/verification-debugging/leanhardware.md) | 2026-12-03 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [RTLuminate](../../resources/rtl-generation/rtluminate.md) | 2026-11-30 | RTL Generation and Editing / RTL 生成与编辑 |
+| [hwc](../../resources/rtl-generation/hwc.md) | 2026-11-29 | RTL Generation and Editing / RTL 生成与编辑 |
+| [ChipArc](../../resources/rtl-generation/chiparc.md) | 2026-11-27 | RTL Generation and Editing / RTL 生成与编辑 |
+| [Kolpona](../../resources/rtl-generation/kolpona.md) | 2026-11-25 | RTL Generation and Editing / RTL 生成与编辑 |
+| [Layered Formal Guidance](../../resources/rtl-generation/layered-formal-guidance.md) | 2026-11-23 | RTL Generation and Editing / RTL 生成与编辑 |
+| [FPGA-GEN](../../resources/architecture-hls-codesign/fpga-gen.md) | 2026-11-19 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [SGLayout](../../resources/physical-design/slayout.md) | 2026-11 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [AMSchem](../../resources/analog-rf/amschem.md) | 2026-11 | Analog and RF Design / 模拟与 RF 电路 |
 | [ScaleBench](../../resources/rtl-generation/scalebench.md) | 2026-10-18 | RTL Generation and Editing / RTL 生成与编辑 |
 | [CorrectRTL](../../resources/rtl-generation/correctrtl.md) | 2026-10-18 | RTL Generation and Editing / RTL 生成与编辑 |
+| [Spire HDL](../../resources/rtl-generation/spire-hdl.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [ACE-RTL](../../resources/rtl-generation/ace-rtl.md) | 2026-02 | RTL Generation and Editing / RTL 生成与编辑 |
 | [Veri-Sure](../../resources/rtl-generation/veri-sure.md) | 2026-01-27 | RTL Generation and Editing / RTL 生成与编辑 |
 | [ChipBench](../../resources/rtl-generation/chipbench.md) | 2026-01 | RTL Generation and Editing / RTL 生成与编辑 |
@@ -17,7 +30,9 @@
 | [TuRTLe](../../resources/rtl-generation/turtle.md) | 2025-03-20 | RTL Generation and Editing / RTL 生成与编辑 |
 | [MAGE](../../resources/rtl-generation/mage.md) | 2024-12 | RTL Generation and Editing / RTL 生成与编辑 |
 | [VerilogCoder](../../resources/rtl-generation/verilogcoder.md) | 2024-08 | RTL Generation and Editing / RTL 生成与编辑 |
+| [CodeV / CodeV-R1](../../resources/rtl-generation/codev-series.md) | 2024-07 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AutoChip](../../resources/rtl-generation/autochip.md) | 2023-11 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTLLM](../../resources/rtl-generation/rtllm.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
 | [CVDP](../../resources/rtl-generation/cvdp.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
+| [AutoKiCad](../../resources/board-system-design/autokicad.md) | Unknown / 待核实 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [ArchXBench](../../resources/rtl-generation/archxbench.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |

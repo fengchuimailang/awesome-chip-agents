@@ -6,6 +6,8 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [VeriMA](../../resources/rtl-generation/verima.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
+| [RTLDetective](../../resources/verification-debugging/rtldetective.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Back to the Future](../../resources/verification-debugging/back-to-the-future.md) | 2026-10-05 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [TraceWeave](../../resources/agent-infrastructure/traceweave.md) | 2026-08-27 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [wave-mcp](../../resources/agent-infrastructure/wave-mcp.md) | 2026-08 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

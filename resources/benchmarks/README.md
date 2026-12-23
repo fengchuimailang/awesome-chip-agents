@@ -4,84 +4,111 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
-30 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
+51 resources, grouped by primary direction and newest publication month. Entries link to shared details with papers, repositories, tags, and activity snapshots. General datasets are included as supporting resources; announcements of evaluation plans remain in the news index.
 
 | Direction | Resources |
 | --- | ---: |
-| [RTL Generation and Editing](#rtl-generation) | 14 |
-| [Verification, Debugging and Specifications](#verification-debugging) | 4 |
-| [Physical Design and EDA Flows](#physical-design) | 4 |
-| [Analog and RF Design](#analog-rf) | 2 |
-| [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 5 |
-| [Board, Packaging and System Design](#board-system-design) | 1 |
+| [RTL Generation and Editing](#rtl-generation) | 17 |
+| [Verification, Debugging and Specifications](#verification-debugging) | 9 |
+| [Physical Design and EDA Flows](#physical-design) | 8 |
+| [Analog and RF Design](#analog-rf) | 8 |
+| [Architecture, HLS and Hardware/Software Co-design](#architecture-hls-codesign) | 6 |
+| [Board, Packaging and System Design](#board-system-design) | 3 |
 
 <a id="rtl-generation"></a>
 
 ## RTL Generation and Editing
 
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[VeriScope](../../resources/rtl-generation/veriscope.md)**<br>Benchmarks 568 Verilog tasks with functional execution plus RTL- and artifact-level review using waveform and circuit evidence. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md) · [Verification](../../resources/tags/verification.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.01356) · [Citations: 0 · OpenAlex](https://openalex.org/W7242122452)<br>Fetched 2026-12-06 | [zwpride/VeriScope](https://github.com/zwpride/VeriScope) | 1 | 2026-10-08<br>Fetched 2026-12-21 |
+
+### 2026-11
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[AIChipBench](../../resources/rtl-generation/aichipbench.md)**<br>Evaluates agents building and optimizing decoder RTL, with checks of stored state, unseen token sequences, resets and memory stalls. | [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [RTL](../../resources/tags/rtl.md) · [Verification](../../resources/tags/verification.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.33093) · [Citations: 0 · OpenAlex](https://openalex.org/W7239830798)<br>Fetched 2026-11-30 | [frontiereval/AIChipBench](https://github.com/frontiereval/AIChipBench) | 6 | 2026-11-25<br>Fetched 2026-12-21 |
+
 ### 2026-10
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[ScaleBench](../../resources/rtl-generation/scalebench.md)**<br>Evaluates specification-to-RTL generation on 200 designs with formal equivalence checks. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Formal verification](../../resources/tags/formal.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [hkust-zhiyao/CorrectRTL](https://github.com/hkust-zhiyao/CorrectRTL) | 4 | 2026-10-20<br>Fetched 2026-11-15 |
+| **[ScaleBench](../../resources/rtl-generation/scalebench.md)**<br>Evaluates specification-to-RTL generation on 200 designs with formal equivalence checks. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Formal verification](../../resources/tags/formal.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [hkust-zhiyao/CorrectRTL](https://github.com/hkust-zhiyao/CorrectRTL) | 6 | 2026-10-20<br>Fetched 2026-12-21 |
 
 ### 2026-09
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[GRADE-RTL](../../resources/rtl-generation/grade-rtl.md)**<br>Evaluation code and collateral for measuring generated RTL beyond compilation, including functional equivalence, completeness, and QoR. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.25335) | [hsc-research/GRADE-RTL](https://github.com/hsc-research/GRADE-RTL) | 0 | 2026-10-12<br>Fetched 2026-11-15 |
+| **[GRADE-RTL](../../resources/rtl-generation/grade-rtl.md)**<br>Evaluation code and collateral for measuring generated RTL beyond compilation, including functional equivalence, completeness, and QoR. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.25335) · [Citations: 1 · OpenAlex](https://openalex.org/W7214100608)<br>Fetched 2026-11-24 | [hsc-research/GRADE-RTL](https://github.com/hsc-research/GRADE-RTL) | 0 | 2026-11-29<br>Fetched 2026-12-21 |
 
 ### 2026-06
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[RTL-BenchLS](../../resources/rtl-generation/rtl-benchls.md)**<br>Provides more than 10,000 formally verified Verilog designs for round-trip reasoning, masked-content reasoning, and repository-issue repair, with data and evaluation code. | [RTL](../../resources/tags/rtl.md) · [Formal verification](../../resources/tags/formal.md) · [Dataset](../../resources/tags/dataset.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2606.08976) | [hkust-zhiyao/RTL-BenchLS](https://github.com/hkust-zhiyao/RTL-BenchLS) | 6 | 2026-06-08<br>Fetched 2026-11-15 |
+| **[RTLScout](../../resources/rtl-generation/rtlscout.md)**<br>LLM agent jointly optimizes RTL code and logic synthesis with open-source EDA feedback, with a public open-weights model leaderboard. | [RTL](../../resources/tags/rtl.md) · [Code editing](../../resources/tags/editing.md) · [Tool use](../../resources/tags/tool-use.md) · [PPA / QoR](../../resources/tags/ppa.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Paper / Open-source project | [Paper](https://arxiv.org/abs/2606.06530) · [Citations: 10 · OpenAlex](https://openalex.org/W7163905057)<br>Fetched 2026-12-21 | 1. [huawei-csl/rtlscout](https://github.com/huawei-csl/rtlscout)<br><br>2. [plex1/rtlscout-bench](https://github.com/plex1/rtlscout-bench) | 1. 78<br><br>2. 2 | 1. 2026-12-17<br>Fetched 2026-12-21<br><br>2. 2026-12-15<br>Fetched 2026-12-21 |
+| **[RTL-BenchLS](../../resources/rtl-generation/rtl-benchls.md)**<br>Provides more than 10,000 formally verified Verilog designs for round-trip reasoning, masked-content reasoning, and repository-issue repair, with data and evaluation code. | [RTL](../../resources/tags/rtl.md) · [Formal verification](../../resources/tags/formal.md) · [Dataset](../../resources/tags/dataset.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2606.08976) · [Citations: 5 · OpenAlex](https://openalex.org/W7164053248)<br>Fetched 2026-11-24 | [hkust-zhiyao/RTL-BenchLS](https://github.com/hkust-zhiyao/RTL-BenchLS) | 8 | 2026-12-08<br>Fetched 2026-12-21 |
 
 ### 2026-01
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[ChipBench](../../resources/rtl-generation/chipbench.md)**<br>Benchmark covering Verilog generation, debugging, and reference-model generation on realistic, hierarchical hardware modules. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Debugging](../../resources/tags/debugging.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2601.21448) | [zhongkaiyu/ChipBench](https://github.com/zhongkaiyu/ChipBench) | 49 | 2026-08-06<br>Fetched 2026-11-15 |
+| **[ChipBench](../../resources/rtl-generation/chipbench.md)**<br>Benchmark covering Verilog generation, debugging, and reference-model generation on realistic, hierarchical hardware modules. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Debugging](../../resources/tags/debugging.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2601.21448) · [Citations: 18 · OpenAlex](https://openalex.org/W7126243518)<br>Fetched 2026-11-24 | [zhongkaiyu/ChipBench](https://github.com/zhongkaiyu/ChipBench) | 55 | 2026-11-23<br>Fetched 2026-12-21 |
 
 ### 2026 · month not verified
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[SynthAgentic-Eval](../../resources/rtl-generation/synthagentic-eval.md)**<br>Synthesis-aware evaluation data for 32 models on 202 Verilog tasks. | [RTL](../../resources/tags/rtl.md) · [Evaluation](../../resources/tags/evaluation.md) · [Dataset](../../resources/tags/dataset.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Benchmark / dataset | — | [owenfucell/SynthAgentic](https://github.com/owenfucell/SynthAgentic) | 0 | 2026-05-10<br>Fetched 2026-11-15 |
-| **[RTL-BenchMT](../../resources/rtl-generation/rtl-benchmt.md)**<br>Public dataset and evaluation code for agent-assisted maintenance of RTL benchmarks. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md)<br>Benchmark / dataset | — | [hkust-zhiyao/RTL-BenchMT](https://github.com/hkust-zhiyao/RTL-BenchMT) | 6 | 2026-09-03<br>Fetched 2026-11-15 |
+| **[SynthAgentic-Eval](../../resources/rtl-generation/synthagentic-eval.md)**<br>Synthesis-aware evaluation data for 32 models on 202 Verilog tasks. | [RTL](../../resources/tags/rtl.md) · [Evaluation](../../resources/tags/evaluation.md) · [Dataset](../../resources/tags/dataset.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Benchmark / dataset | — | [owenfucell/SynthAgentic](https://github.com/owenfucell/SynthAgentic) | 0 | 2026-05-10<br>Fetched 2026-12-21 |
+| **[RTL-BenchMT](../../resources/rtl-generation/rtl-benchmt.md)**<br>Public dataset and evaluation code for agent-assisted maintenance of RTL benchmarks. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md)<br>Benchmark / dataset | — | [hkust-zhiyao/RTL-BenchMT](https://github.com/hkust-zhiyao/RTL-BenchMT) | 6 | 2026-09-03<br>Fetched 2026-12-21 |
 
 ### 2025-03
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[TuRTLe](../../resources/rtl-generation/turtle.md)**<br>Unifies RTL generation benchmarks and evaluates syntax, functionality, synthesis, PPA, and code completion with EDA tools. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Paper / Open-source project / Tool / platform | [Paper](https://arxiv.org/abs/2504.01986) | [HPAI-BSC/TuRTLe](https://github.com/HPAI-BSC/TuRTLe) | 53 | 2026-07-22<br>Fetched 2026-11-15 |
+| **[TuRTLe](../../resources/rtl-generation/turtle.md)**<br>Unifies RTL generation benchmarks and evaluates syntax, functionality, synthesis, PPA, and code completion with EDA tools. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Paper / Open-source project / Tool / platform | [Paper](https://arxiv.org/abs/2504.01986) | [HPAI-BSC/TuRTLe](https://github.com/HPAI-BSC/TuRTLe) | 54 | 2026-07-22<br>Fetched 2026-12-21 |
 | **[OpenLLM-RTL](../../resources/rtl-generation/openllm-rtl.md)**<br>Collection covering RTLLM 2.0, AssertEval, and RTL code datasets for RTL generation and assertion generation. | [RTL](../../resources/tags/rtl.md) · [Dataset](../../resources/tags/dataset.md) · [Benchmark](../../resources/tags/benchmark.md) · [Verification](../../resources/tags/verification.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2503.15112) | — | — | — |
 
 ### 2024 · month not verified
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[RTL-Repo](../../resources/rtl-generation/rtl-repo.md)**<br>Repository-level Verilog completion benchmark with more than 4,000 GitHub code samples and full-repository context. | [RTL](../../resources/tags/rtl.md) · [Repository-level tasks](../../resources/tags/repository-level.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [AUCOHL/RTL-Repo](https://github.com/AUCOHL/RTL-Repo) | 35 | 2024-06-05<br>Fetched 2026-11-15 |
+| **[RTL-Repo](../../resources/rtl-generation/rtl-repo.md)**<br>Repository-level Verilog completion benchmark with more than 4,000 GitHub code samples and full-repository context. | [RTL](../../resources/tags/rtl.md) · [Repository-level tasks](../../resources/tags/repository-level.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [AUCOHL/RTL-Repo](https://github.com/AUCOHL/RTL-Repo) | 35 | 2024-06-05<br>Fetched 2026-12-21 |
 
 ### Date not recorded
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[VerilogEval](../../resources/rtl-generation/verilogeval.md)**<br>HDLBits-based benchmark and harness for evaluating Verilog generation with simulation-based functional checks. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Simulation](../../resources/tags/simulation.md)<br>Benchmark / dataset | — | [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 493 | 2025-07-14<br>Fetched 2026-11-15 |
-| **[SCORE](../../resources/rtl-generation/score.md)**<br>Open dataset of consistently generated Verilog RTL from SoC generators and hardware construction languages, useful for reproducible synthesis, verification, and agent evaluation, but not itself an agent benchmark. | [RTL](../../resources/tags/rtl.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | — | [SJTU-YONGFU-RESEARCH-GRP/score](https://github.com/SJTU-YONGFU-RESEARCH-GRP/score)<br>Refresh failed; previous snapshot | 4 | 2026-09-03<br>Fetched 2026-11-08 |
-| **[RTLLM](../../resources/rtl-generation/rtllm.md)**<br>Open-source RTL generation benchmark and evaluation code. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Open-source project / Benchmark / dataset | — | [hkust-zhiyao/RTLLM](https://github.com/hkust-zhiyao/RTLLM) | 244 | 2026-08-15<br>Fetched 2026-11-15 |
-| **[CVDP](../../resources/rtl-generation/cvdp.md)**<br>Evaluates RTL coding and verification tasks, with CVDP results accessible through Si2's LBC-bench leaderboards. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Debugging](../../resources/tags/debugging.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [NVlabs/cvdp_benchmark](https://github.com/NVlabs/cvdp_benchmark) | 259 | 2026-06-08<br>Fetched 2026-11-15 |
-| **[ArchXBench](../../resources/rtl-generation/archxbench.md)**<br>Benchmark suite for more complex, multi-cycle, pipelined, and hierarchical RTL tasks across several application domains. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [sureshpurini/ArchXBench](https://github.com/sureshpurini/ArchXBench) | 18 | 2026-07-26<br>Fetched 2026-11-15 |
+| **[VerilogEval](../../resources/rtl-generation/verilogeval.md)**<br>HDLBits-based benchmark and harness for evaluating Verilog generation with simulation-based functional checks. | [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Simulation](../../resources/tags/simulation.md)<br>Benchmark / dataset | — | [NVlabs/verilog-eval](https://github.com/NVlabs/verilog-eval) | 505 | 2025-07-14<br>Fetched 2026-12-21 |
+| **[SCORE](../../resources/rtl-generation/score.md)**<br>Open dataset of consistently generated Verilog RTL from SoC generators and hardware construction languages, useful for reproducible synthesis, verification, and agent evaluation, but not itself an agent benchmark. | [RTL](../../resources/tags/rtl.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | — | [SJTU-YONGFU-RESEARCH-GRP/score](https://github.com/SJTU-YONGFU-RESEARCH-GRP/score) | 12 | 2026-12-12<br>Fetched 2026-12-21 |
+| **[RTLLM](../../resources/rtl-generation/rtllm.md)**<br>Open-source RTL generation benchmark and evaluation code. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Open-source project / Benchmark / dataset | — | [hkust-zhiyao/RTLLM](https://github.com/hkust-zhiyao/RTLLM) | 248 | 2026-08-15<br>Fetched 2026-12-21 |
+| **[CVDP](../../resources/rtl-generation/cvdp.md)**<br>Evaluates RTL coding and verification tasks, with CVDP results accessible through Si2's LBC-bench leaderboards. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Debugging](../../resources/tags/debugging.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [NVlabs/cvdp_benchmark](https://github.com/NVlabs/cvdp_benchmark) | 277 | 2026-12-03<br>Fetched 2026-12-21 |
+| **[ArchXBench](../../resources/rtl-generation/archxbench.md)**<br>Benchmark suite for more complex, multi-cycle, pipelined, and hierarchical RTL tasks across several application domains. | [RTL](../../resources/tags/rtl.md) · [Code generation](../../resources/tags/generation.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [sureshpurini/ArchXBench](https://github.com/sureshpurini/ArchXBench) | 18 | 2026-07-26<br>Fetched 2026-12-21 |
 
 <a id="verification-debugging"></a>
 
 ## Verification, Debugging and Specifications
 
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[Triptych](../../resources/verification-debugging/triptych.md)**<br>Benchmarks repository-level RTL agents on linked bug localization, assertion generation and bug-triggering stimulus tasks across 130 bugs in six processor and SoC designs. | [RTL](../../resources/tags/rtl.md) · [Debugging](../../resources/tags/debugging.md) · [Verification](../../resources/tags/verification.md) · [Testbench](../../resources/tags/testbench.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Repository-level tasks](../../resources/tags/repository-level.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.26821) · [Citations: 0 · OpenAlex](https://openalex.org/W7252668172)<br>Fetched 2026-12-21 | — | — | — |
+
+### 2026-11
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[SecRTL-Bench](../../resources/verification-debugging/secrtl-bench.md)**<br>Benchmarks LLM detection, localization, and repair of security vulnerabilities in real IP-level RTL, with verification-backed vulnerability evidence. | [RTL](../../resources/tags/rtl.md) · [Verification](../../resources/tags/verification.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Multi-agent](../../resources/tags/multi-agent.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.35437) · [Citations: 0 · OpenAlex](https://openalex.org/W7241592910)<br>Fetched 2026-12-06 | [QianPeng369/SecRTL-Bench](https://github.com/QianPeng369/SecRTL-Bench) | 2 | 2026-11-30<br>Fetched 2026-12-21 |
+| **[HWRE-Bench](../../resources/verification-debugging/hwre-bench.md)**<br>Proposes an early hardware reverse-engineering agent benchmark with executable deliverables and controls against copying the supplied netlist. | [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Specifications](../../resources/tags/specification.md) · [Physical design](../../resources/tags/physical-design.md) · [Tool use](../../resources/tags/tool-use.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.30422) · [Citations: 0 · OpenAlex](https://openalex.org/W7239384586)<br>Fetched 2026-11-29 | — | — | — |
+| **[ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md)**<br>Evaluates agents on 18 circuit-reconstruction tasks using pin-level experiments, hidden cycle-exact tests, and correctness-gated PPA scoring. | [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Specifications](../../resources/tags/specification.md) · [Simulation](../../resources/tags/simulation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.31082) · [Citations: 0 · OpenAlex](https://openalex.org/W7239351018)<br>Fetched 2026-11-29 | — | — | — |
+
 ### 2026-09
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[VeriBugBench](../../resources/verification-debugging/veribugbench.md)**<br>Benchmark construction code for empirically grounded Verilog debugging tasks with mutation and execution-based filtering. | [RTL](../../resources/tags/rtl.md) · [Debugging](../../resources/tags/debugging.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.18022) | [wndif/VeriBugBench](https://github.com/wndif/VeriBugBench) | 3 | 2026-09-01<br>Fetched 2026-11-15 |
+| **[VeriBugBench](../../resources/verification-debugging/veribugbench.md)**<br>Benchmark construction code for empirically grounded Verilog debugging tasks with mutation and execution-based filtering. | [RTL](../../resources/tags/rtl.md) · [Debugging](../../resources/tags/debugging.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.18022) · [Citations: 2 · OpenAlex](https://openalex.org/W7213502839)<br>Fetched 2026-11-24 | [wndif/VeriBugBench](https://github.com/wndif/VeriBugBench) | 3 | 2026-09-01<br>Fetched 2026-12-21 |
 
 ### 2026-07
 
@@ -89,28 +116,53 @@
 | --- | --- | --- | --- | ---: | --- |
 | **[WaveformQA](../../resources/verification-debugging/waveformqa.md)**<br>Tests temporal reasoning over digital waveforms for hardware debugging and verification. | [Waveforms](../../resources/tags/waveform.md) · [Debugging](../../resources/tags/debugging.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2607.20638) | — | — | — |
 
+### 2026-06
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[HierSVA](../../resources/verification-debugging/hiersva.md)**<br>Provides hierarchical RTL assertion data and evaluates generated SVA for proof, vacuity, specification faithfulness, and mutation coverage. | [Formal verification](../../resources/tags/formal.md) · [RTL](../../resources/tags/rtl.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2606.13706) · [Citations: 1 · OpenAlex](https://openalex.org/W7164826673)<br>Fetched 2026-11-24 | [HierSVAAnon/HierSVACodeAndArtifacts](https://github.com/HierSVAAnon/HierSVACodeAndArtifacts) | 4 | 2026-11-03<br>Fetched 2026-12-21 |
+
 ### 2026-04
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[DRAMBench / memory autoformalization](../../resources/verification-debugging/drambench.md)**<br>Evaluates agents translating DRAM specifications into timed Petri nets, with protocol-behavior and timing-constraint metrics. | [Specifications](../../resources/tags/specification.md) · [Formal verification](../../resources/tags/formal.md) · [Verification](../../resources/tags/verification.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2605.00058) | — | — | — |
-| **[HWE-Bench · Bug repair](../../resources/verification-debugging/hwe-bench-bug-repair.md)**<br>Repository-level benchmark with 417 fail-to-pass bug-fix tasks from six open-source hardware projects. | [RTL](../../resources/tags/rtl.md) · [Debugging](../../resources/tags/debugging.md) · [Repository-level tasks](../../resources/tags/repository-level.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2604.14709) | [pku-liang/hwe-bench](https://github.com/pku-liang/hwe-bench) | 73 | 2026-11-11<br>Fetched 2026-11-15 |
+| **[DRAMBench / memory autoformalization](../../resources/verification-debugging/drambench.md)**<br>Evaluates agents translating DRAM specifications into timed Petri nets, with protocol-behavior and timing-constraint metrics. | [Specifications](../../resources/tags/specification.md) · [Formal verification](../../resources/tags/formal.md) · [Verification](../../resources/tags/verification.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2605.00058) · [Citations: 0 · OpenAlex](https://openalex.org/W7160183707)<br>Fetched 2026-11-24 | — | — | — |
+| **[HWE-Bench · Bug repair](../../resources/verification-debugging/hwe-bench-bug-repair.md)**<br>Repository-level benchmark with 417 fail-to-pass bug-fix tasks from six open-source hardware projects. | [RTL](../../resources/tags/rtl.md) · [Debugging](../../resources/tags/debugging.md) · [Repository-level tasks](../../resources/tags/repository-level.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2604.14709) · [Citations: 17 · OpenAlex](https://openalex.org/W7154689853)<br>Fetched 2026-11-24 | [pku-liang/hwe-bench](https://github.com/pku-liang/hwe-bench) | 80 | 2026-12-01<br>Fetched 2026-12-21 |
 
 <a id="physical-design"></a>
 
 ## Physical Design and EDA Flows
 
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md)**<br>Provides measured OpenROAD tuning trajectories and offline analysis for comparing physical-design tuners, including LLM agents. | [Physical design](../../resources/tags/physical-design.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Open-source project / Benchmark / dataset | — | [yaoss96/eda-flow-bench](https://github.com/yaoss96/eda-flow-bench) | 0 | 2026-12-14<br>Fetched 2026-12-21 |
+
+### 2026-11
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[SiliconBench v1.0](../../resources/physical-design/siliconbench.md)**<br>Benchmarks agents on 94 SystemVerilog repository tasks with checks spanning RTL simulation, synthesis, timing and physical implementation. | [RTL](../../resources/tags/rtl.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Repository-level tasks](../../resources/tags/repository-level.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.20526) · [Citations: 0 · OpenAlex](https://openalex.org/W7252404302)<br>Fetched 2026-12-20 | [hkust-zhiyao/SiliconBench](https://github.com/hkust-zhiyao/SiliconBench) | 7 | 2026-11-21<br>Fetched 2026-12-21 |
+| **[SGLayout](../../resources/physical-design/slayout.md)**<br>Schema-guided self-refining framework that maps geometric DRC and intent findings back to precise code targets in LLM-generated parameterized layouts. | [Physical design](../../resources/tags/physical-design.md) · [Code generation](../../resources/tags/generation.md) · [DRC](../../resources/tags/drc.md) · [Evaluation](../../resources/tags/evaluation.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Paper / Open-source project | [Paper](https://arxiv.org/abs/2611.25410) | [Zeplll/SGLayout-benchmark](https://github.com/Zeplll/SGLayout-benchmark) | — | Metadata unavailable |
+
+### 2026-09
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md)**<br>Uses verifier-guided agents for macro placement and provides an open benchmark evaluated with routed PPA and DRC. | [Physical design](../../resources/tags/physical-design.md) · [Multi-agent](../../resources/tags/multi-agent.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [PPA / QoR](../../resources/tags/ppa.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.21263) · [Citations: 1 · OpenAlex](https://openalex.org/W7213876703)<br>Fetched 2026-11-24 | [fenggev56/PlaceReasoner-Beta](https://github.com/fenggev56/PlaceReasoner-Beta) | 5 | 2026-10-22<br>Fetched 2026-12-21 |
+
 ### 2026-06
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[PDAgent-Bench](../../resources/physical-design/pdagent-bench.md)**<br>Benchmarks grounding, task execution, and agent architecture choices for VLSI physical-design workflows. | [Physical design](../../resources/tags/physical-design.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2606.17253) | — | — | — |
+| **[PDAgent-Bench](../../resources/physical-design/pdagent-bench.md)**<br>Benchmarks grounding, task execution, and agent architecture choices for VLSI physical-design workflows. | [Physical design](../../resources/tags/physical-design.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2606.17253) · [Citations: 10 · OpenAlex](https://openalex.org/W7164992111)<br>Fetched 2026-11-24 | — | — | — |
 
 ### 2026-05
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[PostEDA-Bench](../../resources/physical-design/posteda-bench.md)**<br>Evaluates agent workflows that close PPA targets and repair DRC violations after initial EDA generation. | [Physical design](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [DRC](../../resources/tags/drc.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2605.06936) | — | — | — |
+| **[PostEDA-Bench](../../resources/physical-design/posteda-bench.md)**<br>Evaluates agent workflows that close PPA targets and repair DRC violations after initial EDA generation. | [Physical design](../../resources/tags/physical-design.md) · [PPA / QoR](../../resources/tags/ppa.md) · [DRC](../../resources/tags/drc.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2605.06936) · [Citations: 2 · OpenAlex](https://openalex.org/W7160842974)<br>Fetched 2026-11-24 | — | — | — |
 
 ### 2026 · month not verified
 
@@ -122,23 +174,39 @@
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[CircuitNet](../../resources/physical-design/circuitnet.md)**<br>CircuitNet provides supporting datasets for EDA tasks such as congestion, DRC, IR-drop, and timing prediction, and is not itself an agent benchmark. | [Physical design](../../resources/tags/physical-design.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2208.01040) | [circuitnet/CircuitNet](https://github.com/circuitnet/CircuitNet) | 524 | 2026-05-17<br>Fetched 2026-11-15 |
+| **[CircuitNet](../../resources/physical-design/circuitnet.md)**<br>CircuitNet provides supporting datasets for EDA tasks such as congestion, DRC, IR-drop, and timing prediction, and is not itself an agent benchmark. | [Physical design](../../resources/tags/physical-design.md) · [Dataset](../../resources/tags/dataset.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2208.01040) | [circuitnet/CircuitNet](https://github.com/circuitnet/CircuitNet) | 525 | 2026-05-17<br>Fetched 2026-12-21 |
 
 <a id="analog-rf"></a>
 
 ## Analog and RF Design
 
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[TedBrain / OpenPDK](../../resources/analog-rf/tedbrain.md)**<br>Analog circuit leaderboard platform announced with the MIT-licensed OpenPDK SDK shipping synthetic PDKs, QA suites and an agent development skill. | [Analog / RF](../../resources/tags/analog-rf.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Infrastructure](../../resources/tags/infrastructure.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>Tool / platform / Open-source project | — | [ted-team/openpdk](https://github.com/ted-team/openpdk) | 9 | 2026-12-19<br>Fetched 2026-12-21 |
+| **[AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md)**<br>Evaluates agent-generated layouts for 18 SKY130 analog and mixed-signal circuits with graded DRC/LVS and mismatch-aware post-layout simulation. | [Analog / RF](../../resources/tags/analog-rf.md) · [Physical design](../../resources/tags/physical-design.md) · [DRC](../../resources/tags/drc.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.24915) · [Citations: 0 · OpenAlex](https://openalex.org/W7252595810)<br>Fetched 2026-12-20 | — | — | — |
+| **[analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md)**<br>An agent skill for reviewing individual analog circuit benchmark items and their grading rubrics. | [Analog / RF](../../resources/tags/analog-rf.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Infrastructure](../../resources/tags/infrastructure.md)<br>Open-source project | — | [qpg93/analog-bench-audit](https://github.com/qpg93/analog-bench-audit) | 0 | 2026-12-19<br>Fetched 2026-12-21 |
+| **[TSUMIKI](../../resources/analog-rf/tsumiki.md)**<br>Generates analog layout intent with local open-weight LLMs, then compiles and verifies GDS through DRC, LVS and post-layout simulation. | [Analog / RF](../../resources/tags/analog-rf.md) · [Physical design](../../resources/tags/physical-design.md) · [Tool use](../../resources/tags/tool-use.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.03056) · [Citations: 0 · OpenAlex](https://openalex.org/W7242346233)<br>Fetched 2026-12-06 | [Keio-CSG/tsumiki](https://github.com/Keio-CSG/tsumiki) | 25 | 2026-12-14<br>Fetched 2026-12-21 |
+
+### 2026-11
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[SLIC](../../resources/analog-rf/slic.md)**<br>Trains a local small language model for simulator-guided analog sizing and evaluates it across amplifier topologies and process nodes. | [Analog / RF](../../resources/tags/analog-rf.md) · [Circuit sizing](../../resources/tags/sizing.md) · [Simulation](../../resources/tags/simulation.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.13452) · [Citations: 0 · OpenAlex](https://openalex.org/W7225832018)<br>Fetched 2026-11-24 | [slic-agent/slic-agent](https://github.com/slic-agent/slic-agent) | 18 | 2026-12-01<br>Fetched 2026-12-21 |
+| **[AMSchem](../../resources/analog-rf/amschem.md)**<br>Training-free verifier-guided agent turns AMS netlists into readable schematics, giving analog design agents visual feedback; includes AMSchem-Bench. | [Analog / RF](../../resources/tags/analog-rf.md) · [Code generation](../../resources/tags/generation.md) · [Verification](../../resources/tags/verification.md) · [Benchmark](../../resources/tags/benchmark.md) · [Tool use](../../resources/tags/tool-use.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2611.12333) · [Citations: 0 · OpenAlex](https://openalex.org/W7225717060)<br>Fetched 2026-12-21 | — | — | — |
+
 ### 2026-09
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[Long-Horizon Analog Design Bench](../../resources/analog-rf/long-horizon-analog-design-bench.md)**<br>Evaluates agents on 50 transistor-level design tasks contributed by 17 chip designers, using an open-source simulator and an isolated verifier to check electrical specifications over hours-long runs. | [Analog / RF](../../resources/tags/analog-rf.md) · [Simulation](../../resources/tags/simulation.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.33356) | — | — | — |
+| **[Long-Horizon Analog Design Bench](../../resources/analog-rf/long-horizon-analog-design-bench.md)**<br>Evaluates agents on 50 transistor-level design tasks contributed by 17 chip designers, using an open-source simulator and an isolated verifier to check electrical specifications over hours-long runs. | [Analog / RF](../../resources/tags/analog-rf.md) · [Simulation](../../resources/tags/simulation.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.33356) · [Citations: 5 · OpenAlex](https://openalex.org/W7214808131)<br>Fetched 2026-11-24 | [MiniMax-AI/Chip-First-Exam](https://github.com/MiniMax-AI/Chip-First-Exam) | — | Metadata unavailable |
 
 ### 2026-07
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[Razavi-Bench](../../resources/analog-rf/razavi-bench.md)**<br>Evaluates analog-circuit reasoning on 50 multimodal questions adapted from Razavi's articles, supporting direct QA and agent evaluation with optional ngspice/Sky130 tools. | [Analog / RF](../../resources/tags/analog-rf.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Tool use](../../resources/tags/tool-use.md) · [Simulation](../../resources/tags/simulation.md)<br>Benchmark / dataset | — | [Arcadia-1/razavi-bench](https://github.com/Arcadia-1/razavi-bench) | 105 | 2026-11-10<br>Fetched 2026-11-15 |
+| **[Razavi-Bench](../../resources/analog-rf/razavi-bench.md)**<br>Evaluates analog-circuit reasoning on 50 multimodal questions adapted from Razavi's articles, supporting direct QA and agent evaluation with optional ngspice/Sky130 tools. | [Analog / RF](../../resources/tags/analog-rf.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Tool use](../../resources/tags/tool-use.md) · [Simulation](../../resources/tags/simulation.md)<br>Benchmark / dataset | — | [Arcadia-1/razavi-bench](https://github.com/Arcadia-1/razavi-bench) | 121 | 2026-12-20<br>Fetched 2026-12-21 |
 
 <a id="architecture-hls-codesign"></a>
 
@@ -148,28 +216,41 @@
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[AgenticBBO-Bench](../../resources/architecture-hls-codesign/agentic-bbo-bench.md)**<br>Defines a finite-budget benchmark for agentic black-box optimization across five domains, including chip design. | [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Architecture exploration](../../resources/tags/architecture.md) · [Tool use](../../resources/tags/tool-use.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2610.12183) | [lamda-bbo/agentic-bbo](https://github.com/lamda-bbo/agentic-bbo) | 5 | 2026-10-12<br>Fetched 2026-11-15 |
+| **[AgenticBBO-Bench](../../resources/architecture-hls-codesign/agentic-bbo-bench.md)**<br>Defines a finite-budget benchmark for agentic black-box optimization across five domains, including chip design. | [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md) · [Architecture exploration](../../resources/tags/architecture.md) · [Tool use](../../resources/tags/tool-use.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2610.12183) · [Citations: 0 · OpenAlex](https://openalex.org/W7221155578)<br>Fetched 2026-11-24 | [lamda-bbo/agentic-bbo](https://github.com/lamda-bbo/agentic-bbo) | 6 | 2026-10-12<br>Fetched 2026-12-21 |
 
 ### 2026-09
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[HLSFactory-Agent](../../resources/architecture-hls-codesign/hlsfactory-agent.md)**<br>Extracts and evaluates agentic HLS tasks from repositories to build a reproducible large-scale dataset. | [HLS](../../resources/tags/hls.md) · [Dataset](../../resources/tags/dataset.md) · [Repository-level tasks](../../resources/tags/repository-level.md)<br>Paper / Open-source project | [Paper](https://arxiv.org/abs/2609.09519) | [sharc-lab/hlsfactory-agent](https://github.com/sharc-lab/hlsfactory-agent) | 2 | 2026-11-12<br>Fetched 2026-11-15 |
-| **[HLS-Eval](../../resources/architecture-hls-codesign/hls-eval.md)**<br>Evaluation framework for agentic HLS design tasks, compiler self-verification, and trajectory analysis. | [HLS](../../resources/tags/hls.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.09526) | [sharc-lab/HLS-Eval](https://github.com/sharc-lab/HLS-Eval) | 29 | 2026-11-14<br>Fetched 2026-11-15 |
+| **[HLSFactory-Agent](../../resources/architecture-hls-codesign/hlsfactory-agent.md)**<br>Extracts and evaluates agentic HLS tasks from repositories to build a reproducible large-scale dataset. | [HLS](../../resources/tags/hls.md) · [Dataset](../../resources/tags/dataset.md) · [Repository-level tasks](../../resources/tags/repository-level.md)<br>Paper / Open-source project | [Paper](https://arxiv.org/abs/2609.09519) · [Citations: 0 · OpenAlex](https://openalex.org/W7212106900)<br>Fetched 2026-11-24 | [sharc-lab/hlsfactory-agent](https://github.com/sharc-lab/hlsfactory-agent) | 2 | 2026-12-05<br>Fetched 2026-12-21 |
+| **[HLS-Eval](../../resources/architecture-hls-codesign/hls-eval.md)**<br>Evaluation framework for agentic HLS design tasks, compiler self-verification, and trajectory analysis. | [HLS](../../resources/tags/hls.md) · [Benchmark](../../resources/tags/benchmark.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Open-source project / Benchmark / dataset | [Paper](https://arxiv.org/abs/2609.09526) · [Citations: 1 · OpenAlex](https://openalex.org/W7212187774)<br>Fetched 2026-11-24 | [sharc-lab/HLS-Eval](https://github.com/sharc-lab/HLS-Eval) | 30 | 2026-12-07<br>Fetched 2026-12-21 |
+
+### 2026-07
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[ArchEval-Bench](../../resources/architecture-hls-codesign/archeval-bench.md)**<br>Evaluates AI agents on 15 open-ended computer architecture tasks using held-out workloads and published and improved baselines. | [Architecture exploration](../../resources/tags/architecture.md) · [Benchmark](../../resources/tags/benchmark.md) · [Simulation](../../resources/tags/simulation.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.21142) · [Citations: 0 · OpenAlex](https://openalex.org/W7252481775)<br>Fetched 2026-12-20 | — | — | — |
 
 ### 2026 · month not verified
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[HWE Bench · RISC-V design](../../resources/architecture-hls-codesign/hwe-bench-riscv.md)**<br>Evolves RV32IM CPUs with formal and simulation gates; V2 scores vendor-timed FPGA designs on hidden programs. | [RISC-V](../../resources/tags/risc-v.md) · [Formal verification](../../resources/tags/formal.md) · [FPGA](../../resources/tags/fpga.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [FeSens/auto-arch-tournament](https://github.com/FeSens/auto-arch-tournament) | 209 | 2026-10-05<br>Fetched 2026-11-15 |
+| **[HWE Bench · RISC-V design](../../resources/architecture-hls-codesign/hwe-bench-riscv.md)**<br>Evolves RV32IM CPUs with formal and simulation gates; V2 scores vendor-timed FPGA designs on hidden programs. | [RISC-V](../../resources/tags/risc-v.md) · [Formal verification](../../resources/tags/formal.md) · [FPGA](../../resources/tags/fpga.md) · [Benchmark](../../resources/tags/benchmark.md)<br>Benchmark / dataset | — | [FeSens/auto-arch-tournament](https://github.com/FeSens/auto-arch-tournament) | 216 | 2026-11-27<br>Fetched 2026-12-21 |
 | **[DPC4](../../resources/architecture-hls-codesign/dpc4.md)**<br>CPU data-prefetcher design competition evaluated with ChampSim. | [Architecture exploration](../../resources/tags/architecture.md) · [Simulation](../../resources/tags/simulation.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | [Source](https://sites.google.com/view/dpc4-2026/home) | — | — | — |
 
 <a id="board-system-design"></a>
 
 ## Board, Packaging and System Design
 
+### 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md)**<br>Archives 28 agent submissions for placing and routing one six-layer module, with prompts, KiCad checks and review records. | [Board / PCB](../../resources/tags/board.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [DRC](../../resources/tags/drc.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Benchmark / dataset | — | [mfiumara/pcb-routing-benchmark](https://github.com/mfiumara/pcb-routing-benchmark) | 6 | 2026-12-15<br>Fetched 2026-12-21 |
+| **[DeepPCB](../../resources/board-system-design/deeppcb.md)**<br>Evaluates AI agents on 14 KiCad placement and routing tasks using connectivity, design-rule checks and engineering criteria. | [Board / PCB](../../resources/tags/board.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md) · [DRC](../../resources/tags/drc.md) · [Evaluation](../../resources/tags/evaluation.md)<br>Paper / Benchmark / dataset | [Paper](https://arxiv.org/abs/2612.22897) · [Citations: 0 · OpenAlex](https://openalex.org/W7252495158)<br>Fetched 2026-12-20 | [arx-lab/deeppcb](https://github.com/arx-lab/deeppcb) | 3 | 2026-12-14<br>Fetched 2026-12-21 |
+
 ### 2026-03
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
-| **[HWE-Bench · Schematic design](../../resources/board-system-design/hwe-bench-schematic.md)**<br>Board-level design benchmark with 300 tasks and a knowledge base of 2,914 IC datasheets. | [Board / PCB](../../resources/tags/board.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2603.18102) | — | — | — |
+| **[HWE-Bench · Schematic design](../../resources/board-system-design/hwe-bench-schematic.md)**<br>Board-level design benchmark with 300 tasks and a knowledge base of 2,914 IC datasheets. | [Board / PCB](../../resources/tags/board.md) · [Benchmark](../../resources/tags/benchmark.md) · [Dataset](../../resources/tags/dataset.md)<br>Benchmark / dataset | [Paper](https://arxiv.org/abs/2603.18102) · [Citations: 3 · OpenAlex](https://openalex.org/W7139923325)<br>Fetched 2026-11-24 | — | — | — |

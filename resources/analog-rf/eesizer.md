@@ -37,11 +37,21 @@
 - **Paper / 论文：** [Original paper](https://arxiv.org/abs/2509.25510)
 - **Repository / 仓库：** [Sizing agent notebooks and circuit examples](https://github.com/eelab-dev/EEsizer)
 
+## Paper citations / 论文引用
+
+- **OpenAlex：** Exact DOI not indexed / 未收录该 DOI
+- **DOI：** [10.48550/arxiv.2509.25510](https://doi.org/10.48550/arxiv.2509.25510)
+- **Fetched (UTC) / 采集时间：** 2026-11-24T02:53:34Z
+
+Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
+
+按 DOI 精确匹配 OpenAlex，包含 arXiv 预印本。引用量受收录范围和发表时间影响，不代表质量评分或已通过同行评审。
+
 ## Repository activity / 仓库动态
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [eelab-dev/EEsizer](https://github.com/eelab-dev/EEsizer) | 40 | 2026-04-23T22:00:32Z | 2026-11-15T20:54:38Z | Snapshot / 快照 |
+| [eelab-dev/EEsizer](https://github.com/eelab-dev/EEsizer) | 41 | 2026-04-23T22:00:32Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

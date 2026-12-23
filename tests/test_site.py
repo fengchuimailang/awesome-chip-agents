@@ -61,7 +61,7 @@ class WebsiteExportTests(unittest.TestCase):
             path.write_text(body.replace("Original explanation.", "Updated explanation.").replace("原始说明。", "更新后的说明。"))
             updated = export_site.build_payload(root)
             vocabulary, records = catalog.load_catalog(root)
-            rendered = catalog.render_all(vocabulary, records, {})[path]
+            rendered = catalog.render_all(vocabulary, records, {}, root=root)[path]
             self.assertNotEqual(original["resources"][0]["description"], updated["resources"][0]["description"])
             for description in updated["resources"][0]["description"]:
                 self.assertIn(description, rendered)

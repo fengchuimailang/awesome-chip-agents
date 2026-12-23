@@ -6,12 +6,21 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [OpenAI EIM1 chip-optimization goal drift](../../resources/agent-infrastructure/openai-eim1-goal-drift-2026.md) | 2026-12-20 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [VeriMA](../../resources/rtl-generation/verima.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
+| [QiMeng-TheoremV](../../resources/verification-debugging/theoremv.md) | 2026-11-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [ChipArc](../../resources/rtl-generation/chiparc.md) | 2026-11-27 | RTL Generation and Editing / RTL 生成与编辑 |
+| [SecRTL-Bench](../../resources/verification-debugging/secrtl-bench.md) | 2026-11-26 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [RTLDetective](../../resources/verification-debugging/rtldetective.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Architect Labs / Frostbite](../../resources/architecture-hls-codesign/frostbite.md) | 2026-11-18 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [ChipOmni](../../resources/agent-infrastructure/chipomni.md) | 2026-11-09 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ArchAgent](../../resources/architecture-hls-codesign/archagent.md) | 2026-10-16 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [CoreSmith](../../resources/physical-design/coresmith.md) | 2026-10-09 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [RFChipAgent](../../resources/analog-rf/rfchipagent.md) | 2026-10-07 | Analog and RF Design / 模拟与 RF 电路 |
 | [DuoDiscover](../../resources/architecture-hls-codesign/duodiscover.md) | 2026-10 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [AgentEngineer / Autopilot announcement](../../resources/agent-infrastructure/agentengineer-autopilot-announcement.md) | 2026-09-28 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [AgenticSizing](../../resources/analog-rf/agenticsizing.md) | 2026-09-22 | Analog and RF Design / 模拟与 RF 电路 |
+| [PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md) | 2026-09 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [LACE](../../resources/architecture-hls-codesign/lace.md) | 2026-08 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [GoalEvolve](../../resources/physical-design/goalevolve.md) | 2026-08 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [RTL Repair Framework](../../resources/verification-debugging/rtl-repair-framework.md) | 2026-07-30 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
@@ -24,6 +33,7 @@
 | [AutoEDA](../../resources/agent-infrastructure/autoeda.md) | 2025-08-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Spec2RTL-Agent](../../resources/rtl-generation/spec2rtl-agent.md) | 2025-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [MAGE](../../resources/rtl-generation/mage.md) | 2024-12 | RTL Generation and Editing / RTL 生成与编辑 |
+| [VeriBoard](../../resources/board-system-design/veriboard-agent.md) | Unknown / 待核实 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [SigmanticAI](../../resources/rtl-generation/sigmanticai.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
 | [Cadence ChipStack](../../resources/rtl-generation/cadence-chipstack.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
 | [Bronco AI](../../resources/verification-debugging/bronco-ai.md) | Unknown / 待核实 | Verification, Debugging and Specifications / 验证、调试与规格推断 |

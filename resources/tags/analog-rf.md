@@ -6,6 +6,18 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [TedBrain / OpenPDK](../../resources/analog-rf/tedbrain.md) | 2026-12-17 | Analog and RF Design / 模拟与 RF 电路 |
+| [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
+| [AnalogTriage](../../resources/analog-rf/analogtriage.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
+| [AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
+| [IIC-OSIC-MCP](../../resources/agent-infrastructure/iic-osic-mcp.md) | 2026-12-10 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Graph-grounded Analog Testbench Agent](../../resources/analog-rf/graph-grounded-analog-testbench.md) | 2026-12-09 | Analog and RF Design / 模拟与 RF 电路 |
+| [analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md) | 2026-12-08 | Analog and RF Design / 模拟与 RF 电路 |
+| [Virtuoso Agent Bridge](../../resources/agent-infrastructure/virtuoso-agent-bridge.md) | 2026-12-06 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [TSUMIKI](../../resources/analog-rf/tsumiki.md) | 2026-12-02 | Analog and RF Design / 模拟与 RF 电路 |
+| [ChipAgents analog design webinar](../../resources/analog-rf/chipagents-analog-webinar-2026.md) | 2026-12-01 | Analog and RF Design / 模拟与 RF 电路 |
+| [SLIC](../../resources/analog-rf/slic.md) | 2026-11-10 | Analog and RF Design / 模拟与 RF 电路 |
+| [AMSchem](../../resources/analog-rf/amschem.md) | 2026-11 | Analog and RF Design / 模拟与 RF 电路 |
 | [TACS-RF](../../resources/analog-rf/tacs-rf.md) | 2026-10-22 | Analog and RF Design / 模拟与 RF 电路 |
 | [RFChipAgent](../../resources/analog-rf/rfchipagent.md) | 2026-10-07 | Analog and RF Design / 模拟与 RF 电路 |
 | [Long-Horizon Analog Design Bench](../../resources/analog-rf/long-horizon-analog-design-bench.md) | 2026-09-27 | Analog and RF Design / 模拟与 RF 电路 |
@@ -17,6 +29,7 @@
 | [EEschematic](../../resources/analog-rf/eeschematic.md) | 2025-10-19 | Analog and RF Design / 模拟与 RF 电路 |
 | [EEsizer](../../resources/analog-rf/eesizer.md) | 2025-09-29 | Analog and RF Design / 模拟与 RF 电路 |
 | [Virtuoso-Bridge-Lite](../../resources/agent-infrastructure/virtuoso-bridge-lite.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [RFIC Design Agent](../../resources/analog-rf/rfic-design-agent.md) | Unknown / 待核实 | Analog and RF Design / 模拟与 RF 电路 |
 | [qucs-mcp](../../resources/agent-infrastructure/qucs-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [EDA_MCP](../../resources/agent-infrastructure/eda-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [circuit-sim-mcp](../../resources/agent-infrastructure/circuit-sim-mcp.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

@@ -4,6 +4,13 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
+## 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[ChipAgents analog design webinar](../../resources/analog-rf/chipagents-analog-webinar-2026.md)**<br>ChipAgents and EE Times webinar describing IC-star workflows for analog design, simulation, verification, and behavioral-model generation. | [Talk / video](../../resources/tags/video.md) · [Analog / RF](../../resources/tags/analog-rf.md) · [Simulation](../../resources/tags/simulation.md) · [Verification](../../resources/tags/verification.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>Talk / video | [Source](https://chipagents.ai/events/analog-design-webinar-2026) | — | — | — |
+| **[Chip design and frontier models podcast](../../resources/agent-infrastructure/chip-design-frontier-models-podcast-2026.md)**<br>EE Times podcast sponsored by ChipAgents discussing engineering knowledge, customer workflows, and physical feedback for chip-design agents. | [Talk / video](../../resources/tags/video.md) · [Overview / tutorial](../../resources/tags/overview.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>Talk / video | [Source](https://www.eetimes.com/podcasts/chip-design-needs-more-than-frontier-models/) | — | — | — |
+
 ## 2026-07
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |

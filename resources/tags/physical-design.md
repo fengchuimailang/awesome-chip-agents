@@ -6,9 +6,23 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [FormalPCell](../../resources/verification-debugging/formalpcell.md) | 2027 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
+| [EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md) | 2026-12-14 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [IIC-OSIC-MCP](../../resources/agent-infrastructure/iic-osic-mcp.md) | 2026-12-10 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [pcb-router](../../resources/board-system-design/pcb-router.md) | 2026-12-07 | Board, Packaging and System Design / 板级、封装与系统设计 |
+| [AION](../../resources/physical-design/aion.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [Agent Channel for KLayout](../../resources/physical-design/agent-for-klayout.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [Agent Channel for KLayout](../../resources/agent-infrastructure/agent-channel-klayout.md) | 2026-12-07 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [TSUMIKI](../../resources/analog-rf/tsumiki.md) | 2026-12-02 | Analog and RF Design / 模拟与 RF 电路 |
+| [PILOT-Agent](../../resources/physical-design/pilot-agent.md) | 2026-11-27 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [HWRE-Bench](../../resources/verification-debugging/hwre-bench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Meta-RTL](../../resources/physical-design/meta-rtl.md) | 2026-11-19 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [SGLayout](../../resources/physical-design/slayout.md) | 2026-11 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [LATCH](../../resources/physical-design/latch.md) | 2026-10-12 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [CoreSmith](../../resources/physical-design/coresmith.md) | 2026-10-09 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [agentic-asic](../../resources/agent-infrastructure/agentic-asic.md) | 2026-09-05 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md) | 2026-09 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [GoalEvolve](../../resources/physical-design/goalevolve.md) | 2026-08 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [InnoStack demo](../../resources/physical-design/innostack-demo.md) | 2026-07-22 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [PDAgent-Bench](../../resources/physical-design/pdagent-bench.md) | 2026-06 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |

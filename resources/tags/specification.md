@@ -6,5 +6,14 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [AssertLLM-Agent](../../resources/verification-debugging/assertllm-agent.md) | 2026-12-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Verilax / NDF](../../resources/physical-design/verilax.md) | 2026-12-03 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [QiMeng-TheoremV](../../resources/verification-debugging/theoremv.md) | 2026-11-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [NEVA](../../resources/architecture-hls-codesign/neva.md) | 2026-11-24 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [Layered Formal Guidance](../../resources/rtl-generation/layered-formal-guidance.md) | 2026-11-23 | RTL Generation and Editing / RTL 生成与编辑 |
+| [HWRE-Bench](../../resources/verification-debugging/hwre-bench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [ChatFCM](../../resources/verification-debugging/chatfcm.md) | 2026-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [DRAMBench / memory autoformalization](../../resources/verification-debugging/drambench.md) | 2026-04-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [SpecLoop](../../resources/verification-debugging/specloop.md) | 2026-03 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Normative Language / NDF](../../resources/agent-infrastructure/normative-language-ndf.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |

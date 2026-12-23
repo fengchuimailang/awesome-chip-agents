@@ -6,6 +6,33 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [OpenAI Voyager chip-design results](../../resources/architecture-hls-codesign/openai-voyager-chip-design-2026.md) | 2026-12-21 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [VeriMA](../../resources/rtl-generation/verima.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
+| [RTL Verify Agent](../../resources/rtl-generation/rtl-verify-agent.md) | 2026-12-15 | RTL Generation and Editing / RTL 生成与编辑 |
+| [AssertLLM-Agent](../../resources/verification-debugging/assertllm-agent.md) | 2026-12-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [EDA-RTL-Optimization-Agent](../../resources/rtl-generation/eda-rtl-optimization-agent.md) | 2026-12-07 | RTL Generation and Editing / RTL 生成与编辑 |
+| [LeanHardware](../../resources/verification-debugging/leanhardware.md) | 2026-12-03 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [svlang-sdk](../../resources/agent-infrastructure/svlang-sdk.md) | 2026-12-02 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [VeriScope](../../resources/rtl-generation/veriscope.md) | 2026-12-01 | RTL Generation and Editing / RTL 生成与编辑 |
+| [VeriPower](../../resources/verification-debugging/veripower.md) | 2026-12-01 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Beyond Equivalence](../../resources/architecture-hls-codesign/beyond-equivalence.md) | 2026-12-01 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [RTLuminate](../../resources/rtl-generation/rtluminate.md) | 2026-11-30 | RTL Generation and Editing / RTL 生成与编辑 |
+| [hwc](../../resources/rtl-generation/hwc.md) | 2026-11-29 | RTL Generation and Editing / RTL 生成与编辑 |
+| [QiMeng-TheoremV](../../resources/verification-debugging/theoremv.md) | 2026-11-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [ChipArc](../../resources/rtl-generation/chiparc.md) | 2026-11-27 | RTL Generation and Editing / RTL 生成与编辑 |
+| [SecRTL-Bench](../../resources/verification-debugging/secrtl-bench.md) | 2026-11-26 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Kolpona](../../resources/rtl-generation/kolpona.md) | 2026-11-25 | RTL Generation and Editing / RTL 生成与编辑 |
+| [AFRA](../../resources/verification-debugging/afra.md) | 2026-11-25 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [AIChipBench](../../resources/rtl-generation/aichipbench.md) | 2026-11-24 | RTL Generation and Editing / RTL 生成与编辑 |
+| [RTLDetective](../../resources/verification-debugging/rtldetective.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Layered Formal Guidance](../../resources/rtl-generation/layered-formal-guidance.md) | 2026-11-23 | RTL Generation and Editing / RTL 生成与编辑 |
+| [SiliconBench v1.0](../../resources/physical-design/siliconbench.md) | 2026-11-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [Meta-RTL](../../resources/physical-design/meta-rtl.md) | 2026-11-19 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [From FIPS to FPGA with LLM Agents](../../resources/verification-debugging/from-fips-to-fpga.md) | 2026-11-19 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [FPGA-GEN](../../resources/architecture-hls-codesign/fpga-gen.md) | 2026-11-19 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [OpenAI chip design progress](../../resources/agent-infrastructure/openai-chip-design-2026.md) | 2026-11-18 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [ChipOmni](../../resources/agent-infrastructure/chipomni.md) | 2026-11-09 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ScaleBench](../../resources/rtl-generation/scalebench.md) | 2026-10-18 | RTL Generation and Editing / RTL 生成与编辑 |
 | [CorrectRTL](../../resources/rtl-generation/correctrtl.md) | 2026-10-18 | RTL Generation and Editing / RTL 生成与编辑 |
 | [CoreSmith](../../resources/physical-design/coresmith.md) | 2026-10-09 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
@@ -18,6 +45,9 @@
 | [wave-mcp](../../resources/agent-infrastructure/wave-mcp.md) | 2026-08 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [NoTB](../../resources/verification-debugging/notb.md) | 2026-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [RTL Repair Framework](../../resources/verification-debugging/rtl-repair-framework.md) | 2026-07-30 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [HierSVA](../../resources/verification-debugging/hiersva.md) | 2026-06-09 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Spire HDL](../../resources/rtl-generation/spire-hdl.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
+| [RTLScout](../../resources/rtl-generation/rtlscout.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTL-BenchLS](../../resources/rtl-generation/rtl-benchls.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [HORIZON](../../resources/rtl-generation/horizon.md) | 2026-06 | RTL Generation and Editing / RTL 生成与编辑 |
 | [HWE-Bench · Bug repair](../../resources/verification-debugging/hwe-bench-bug-repair.md) | 2026-04 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
@@ -40,15 +70,20 @@
 | [OpenLLM-RTL](../../resources/rtl-generation/openllm-rtl.md) | 2025-03 | RTL Generation and Editing / RTL 生成与编辑 |
 | [MAGE](../../resources/rtl-generation/mage.md) | 2024-12 | RTL Generation and Editing / RTL 生成与编辑 |
 | [VerilogCoder](../../resources/rtl-generation/verilogcoder.md) | 2024-08 | RTL Generation and Editing / RTL 生成与编辑 |
+| [CodeV / CodeV-R1](../../resources/rtl-generation/codev-series.md) | 2024-07 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AutoBench](../../resources/verification-debugging/autobench.md) | 2024-07 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [RTL-Repo](../../resources/rtl-generation/rtl-repo.md) | 2024 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTLFixer](../../resources/verification-debugging/rtlfixer.md) | 2023-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [AutoChip](../../resources/rtl-generation/autochip.md) | 2023-11 | RTL Generation and Editing / RTL 生成与编辑 |
 | [VerilogEval](../../resources/rtl-generation/verilogeval.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
+| [verilog-agent-mcp-docker](../../resources/agent-infrastructure/verilog-agent-mcp-docker.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [UCAgent](../../resources/verification-debugging/ucagent.md) | Unknown / 待核实 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Silimate](../../resources/rtl-generation/silimate.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
 | [SigmanticAI](../../resources/rtl-generation/sigmanticai.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
 | [SCORE](../../resources/rtl-generation/score.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTLLM](../../resources/rtl-generation/rtllm.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
+| [OpenChipSkills](../../resources/agent-infrastructure/openchipskills.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [IC Design Agent Skills](../../resources/agent-infrastructure/ic-design-agent-skills.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [eda-mcp (LittleBlackCQ)](../../resources/agent-infrastructure/eda-mcp-littleblackcq.md) | Unknown / 待核实 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [CVDP](../../resources/rtl-generation/cvdp.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
 | [Cadence ChipStack](../../resources/rtl-generation/cadence-chipstack.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |

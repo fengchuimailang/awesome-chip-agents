@@ -6,19 +6,30 @@
 
 按发布月份倒序排列。跨方向索引共用原始详情；仓库动态不影响排序。
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md)**<br>归档同一六层模组的 28 份 Agent 布局布线方案，并提供任务提示词、KiCad 检查脚本和评审记录。 | [板级 / PCB](../../resources/tags/board.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md) · [DRC](../../resources/tags/drc.md) · [评测](../../resources/tags/evaluation.md)<br>基准 / 数据集 | — | [mfiumara/pcb-routing-benchmark](https://github.com/mfiumara/pcb-routing-benchmark) | 6 | 2026-12-15<br>采集 2026-12-21 |
+| **[Pallas14](../../resources/board-system-design/pallas14.md)**<br>通过 MCP 连接 KiCad、ngspice、FreeCAD、Elmer 和 openEMS，研究工具经验复用与跨软件工程流程。 | [板级 / PCB](../../resources/tags/board.md) · [系统设计](../../resources/tags/system.md) · [工具调用](../../resources/tags/tool-use.md) · [记忆与经验](../../resources/tags/memory.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 工具 / 平台 | [论文](https://arxiv.org/abs/2612.23474) · [引用: 0 · OpenAlex](https://openalex.org/W7252496133)<br>采集 2026-12-20 | — | — | — |
+| **[DeepPCB](../../resources/board-system-design/deeppcb.md)**<br>用连通性、设计规则检查和工程准则评测 AI Agent 完成 14 项 KiCad 布局布线任务的能力。 | [板级 / PCB](../../resources/tags/board.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md) · [DRC](../../resources/tags/drc.md) · [评测](../../resources/tags/evaluation.md)<br>论文 / 基准 / 数据集 | [论文](https://arxiv.org/abs/2612.22897) · [引用: 0 · OpenAlex](https://openalex.org/W7252495158)<br>采集 2026-12-20 | [arx-lab/deeppcb](https://github.com/arx-lab/deeppcb) | 3 | 2026-12-14<br>采集 2026-12-21 |
+| **[pcb-router](../../resources/board-system-design/pcb-router.md)**<br>提供 Agent 驱动的 KiCad 布线循环，处理 BGA 扇出、FPGA 引脚交换和总线布线，并以 KiCad DRC 检查结果。 | [板级 / PCB](../../resources/tags/board.md) · [物理设计](../../resources/tags/physical-design.md) · [工具调用](../../resources/tags/tool-use.md) · [DRC](../../resources/tags/drc.md) · [FPGA](../../resources/tags/fpga.md)<br>开源项目 / 工具 / 平台 | — | [embeddedci-com/pcb-router](https://github.com/embeddedci-com/pcb-router) | 77 | 2026-12-15<br>采集 2026-12-21 |
+
 ## 2026-03
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
-| **[HWE-Bench · Schematic design](../../resources/board-system-design/hwe-bench-schematic.md)**<br>板级设计基准，包含 300 个任务和 2,914 个 IC 数据手册组成的知识库。 | [板级 / PCB](../../resources/tags/board.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2603.18102) | — | — | — |
+| **[HWE-Bench · Schematic design](../../resources/board-system-design/hwe-bench-schematic.md)**<br>板级设计基准，包含 300 个任务和 2,914 个 IC 数据手册组成的知识库。 | [板级 / PCB](../../resources/tags/board.md) · [基准](../../resources/tags/benchmark.md) · [数据集](../../resources/tags/dataset.md)<br>基准 / 数据集 | [论文](https://arxiv.org/abs/2603.18102) · [引用: 3 · OpenAlex](https://openalex.org/W7139923325)<br>采集 2026-11-24 | — | — | — |
 
 ## 日期待核实
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
+| **[VeriBoard](../../resources/board-system-design/veriboard-agent.md)**<br>结合硬件契约、规则检查和模型审查，支持嘉立创 EDA 板级设计、修复及器件替换。 | [板级 / PCB](../../resources/tags/board.md) · [验证](../../resources/tags/verification.md) · [多 Agent](../../resources/tags/multi-agent.md) · [工具调用](../../resources/tags/tool-use.md) · [评测](../../resources/tags/evaluation.md)<br>开源项目 / 工具 / 平台 | — | [yangr8640-eng/veriboard-agent](https://github.com/yangr8640-eng/veriboard-agent) | 1 | 2026-12-21<br>采集 2026-12-21 |
 | **[Flux.ai](../../resources/board-system-design/flux-ai.md)**<br>面向原理图与 PCB 的硬件设计 Agent，支持工程检查及外部 Agent 通过 MCP 接入；能力为厂商报告。 | [板级 / PCB](../../resources/tags/board.md) · [系统设计](../../resources/tags/system.md) · [工具调用](../../resources/tags/tool-use.md) · [商业平台](../../resources/tags/commercial.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>工具 / 平台 | [原始来源](https://www.flux.ai/copilot) | — | — | — |
 | **[Cadence SystemStack](../../resources/board-system-design/cadence-systemstack.md)**<br>厂商产品组合中列出的多物理场 Agent；具体功能和可用情况尚不明确。 | [商业平台](../../resources/tags/commercial.md) · [系统设计](../../resources/tags/system.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>工具 / 平台 | [原始来源](https://www.cadence.com/en_US/home/ai/agentic-ai-super-agents.html) | — | — | — |
 | **[Cadence AuraStack](../../resources/board-system-design/cadence-aurastack.md)**<br>Cadence 所述的 PCB 与先进封装设计 Agent 协同，涉及规划、实现、约束管理、可制造性和多物理场分析。 | [商业平台](../../resources/tags/commercial.md) · [板级 / PCB](../../resources/tags/board.md) · [封装 / 3D IC](../../resources/tags/packaging.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>工具 / 平台 | [原始来源](https://www.cadence.com/en_US/home/tools/pcb-design-and-analysis/aurastack-ai-super-agent.html) | — | — | — |
+| **[AutoKiCad](../../resources/board-system-design/autokicad.md)**<br>通过分阶段 KiCad 流程为 Agent 提供原理图生成、PCB 布局布线、设计规则审查与制造文件导出。 | [板级 / PCB](../../resources/tags/board.md) · [代码生成](../../resources/tags/generation.md) · [工具调用](../../resources/tags/tool-use.md) · [DRC](../../resources/tags/drc.md) · [基础设施](../../resources/tags/infrastructure.md)<br>开源项目 / 工具 / 平台 | — | [OHNope/AutoKiCad](https://github.com/OHNope/AutoKiCad) | 0 | 2026-12-15<br>采集 2026-12-21 |
 
 # 相关动态与视频
 

@@ -6,40 +6,40 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 48 |
-| [代码生成](generation.md) | 15 |
-| [代码编辑](editing.md) | 3 |
-| [验证](verification.md) | 20 |
-| [调试](debugging.md) | 19 |
-| [形式验证](formal.md) | 13 |
-| [仿真](simulation.md) | 18 |
-| [测试平台](testbench.md) | 6 |
-| [波形分析](waveform.md) | 10 |
-| [规格推断](specification.md) | 2 |
-| [物理设计](physical-design.md) | 16 |
-| [PPA / QoR](ppa.md) | 14 |
-| [DRC](drc.md) | 2 |
-| [EDA 流程](eda-flow.md) | 27 |
-| [模拟 / RF](analog-rf.md) | 15 |
-| [电路尺寸优化](sizing.md) | 4 |
-| [架构探索](architecture.md) | 13 |
-| [HLS](hls.md) | 5 |
-| [软硬件协同](codesign.md) | 5 |
-| [RISC-V](risc-v.md) | 4 |
-| [FPGA](fpga.md) | 5 |
-| [仓库级任务](repository-level.md) | 4 |
-| [多 Agent](multi-agent.md) | 22 |
-| [工具调用](tool-use.md) | 39 |
-| [记忆与经验](memory.md) | 1 |
-| [基础设施](infrastructure.md) | 26 |
-| [基准](benchmark.md) | 26 |
-| [数据集](dataset.md) | 9 |
-| [评测](evaluation.md) | 24 |
-| [商业平台](commercial.md) | 22 |
-| [综述 / 教程](overview.md) | 4 |
-| [板级 / PCB](board.md) | 3 |
+| [RTL](rtl.md) | 83 |
+| [代码生成](generation.md) | 30 |
+| [代码编辑](editing.md) | 6 |
+| [验证](verification.md) | 49 |
+| [调试](debugging.md) | 23 |
+| [形式验证](formal.md) | 25 |
+| [仿真](simulation.md) | 33 |
+| [测试平台](testbench.md) | 12 |
+| [波形分析](waveform.md) | 12 |
+| [规格推断](specification.md) | 11 |
+| [物理设计](physical-design.md) | 30 |
+| [PPA / QoR](ppa.md) | 29 |
+| [DRC](drc.md) | 11 |
+| [EDA 流程](eda-flow.md) | 48 |
+| [模拟 / RF](analog-rf.md) | 28 |
+| [电路尺寸优化](sizing.md) | 8 |
+| [架构探索](architecture.md) | 17 |
+| [HLS](hls.md) | 6 |
+| [软硬件协同](codesign.md) | 6 |
+| [RISC-V](risc-v.md) | 7 |
+| [FPGA](fpga.md) | 10 |
+| [仓库级任务](repository-level.md) | 7 |
+| [多 Agent](multi-agent.md) | 32 |
+| [工具调用](tool-use.md) | 84 |
+| [记忆与经验](memory.md) | 7 |
+| [基础设施](infrastructure.md) | 48 |
+| [基准](benchmark.md) | 47 |
+| [数据集](dataset.md) | 13 |
+| [评测](evaluation.md) | 63 |
+| [商业平台](commercial.md) | 29 |
+| [综述 / 教程](overview.md) | 8 |
+| [板级 / PCB](board.md) | 9 |
 | [封装 / 3D IC](packaging.md) | 2 |
-| [系统设计](system.md) | 4 |
-| [厂商报告](vendor-report.md) | 40 |
-| [公告](news.md) | 15 |
-| [演讲 / 视频](video.md) | 5 |
+| [系统设计](system.md) | 5 |
+| [厂商报告](vendor-report.md) | 53 |
+| [公告](news.md) | 20 |
+| [演讲 / 视频](video.md) | 7 |

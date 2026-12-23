@@ -6,6 +6,40 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [OpenAI Voyager chip-design results](../../resources/architecture-hls-codesign/openai-voyager-chip-design-2026.md) | 2026-12-21 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [TedBrain / OpenPDK](../../resources/analog-rf/tedbrain.md) | 2026-12-17 | Analog and RF Design / 模拟与 RF 电路 |
+| [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
+| [SOM-C1 PCB Routing Benchmark](../../resources/board-system-design/som-c1-pcb-routing-benchmark.md) | 2026-12-15 | Board, Packaging and System Design / 板级、封装与系统设计 |
+| [Pallas14](../../resources/board-system-design/pallas14.md) | 2026-12-15 | Board, Packaging and System Design / 板级、封装与系统设计 |
+| [AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
+| [EDA Flow Bench](../../resources/physical-design/eda-flow-bench.md) | 2026-12-14 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [DeepPCB](../../resources/board-system-design/deeppcb.md) | 2026-12-14 | Board, Packaging and System Design / 板级、封装与系统设计 |
+| [Graph-grounded Analog Testbench Agent](../../resources/analog-rf/graph-grounded-analog-testbench.md) | 2026-12-09 | Analog and RF Design / 模拟与 RF 电路 |
+| [AssertLLM-Agent](../../resources/verification-debugging/assertllm-agent.md) | 2026-12-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [analog-bench-audit](../../resources/analog-rf/analog-bench-audit.md) | 2026-12-08 | Analog and RF Design / 模拟与 RF 电路 |
+| [AION](../../resources/physical-design/aion.md) | 2026-12-07 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [self-checking_tb_gen](../../resources/verification-debugging/self-checking-tb-gen.md) | 2026-12-06 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [LeanHardware](../../resources/verification-debugging/leanhardware.md) | 2026-12-03 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [TSUMIKI](../../resources/analog-rf/tsumiki.md) | 2026-12-02 | Analog and RF Design / 模拟与 RF 电路 |
+| [VeriScope](../../resources/rtl-generation/veriscope.md) | 2026-12-01 | RTL Generation and Editing / RTL 生成与编辑 |
+| [VeriPower](../../resources/verification-debugging/veripower.md) | 2026-12-01 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md) | 2026-12-01 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Beyond Equivalence](../../resources/architecture-hls-codesign/beyond-equivalence.md) | 2026-12-01 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [PILOT-Agent](../../resources/physical-design/pilot-agent.md) | 2026-11-27 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [SecRTL-Bench](../../resources/verification-debugging/secrtl-bench.md) | 2026-11-26 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [AFRA](../../resources/verification-debugging/afra.md) | 2026-11-25 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [NEVA](../../resources/architecture-hls-codesign/neva.md) | 2026-11-24 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [AIChipBench](../../resources/rtl-generation/aichipbench.md) | 2026-11-24 | RTL Generation and Editing / RTL 生成与编辑 |
+| [HWRE-Bench](../../resources/verification-debugging/hwre-bench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [ChiProgramBench](../../resources/verification-debugging/chiprogrambench.md) | 2026-11-23 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [SiliconBench v1.0](../../resources/physical-design/siliconbench.md) | 2026-11-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [Meta-RTL](../../resources/physical-design/meta-rtl.md) | 2026-11-19 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [From FIPS to FPGA with LLM Agents](../../resources/verification-debugging/from-fips-to-fpga.md) | 2026-11-19 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [FPGA-GEN](../../resources/architecture-hls-codesign/fpga-gen.md) | 2026-11-19 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [SLIC](../../resources/analog-rf/slic.md) | 2026-11-10 | Analog and RF Design / 模拟与 RF 电路 |
+| [SGLayout](../../resources/physical-design/slayout.md) | 2026-11 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [ChatFCM](../../resources/verification-debugging/chatfcm.md) | 2026-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Formulaic](../../resources/architecture-hls-codesign/formulaic.md) | 2026-10-29 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [Mistral / NVIDIA · Evaluation plans](../../resources/agent-infrastructure/mistral-nvidia-evaluation-2026.md) | 2026-10-21 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [ArchAgent](../../resources/architecture-hls-codesign/archagent.md) | 2026-10-16 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
@@ -16,17 +50,22 @@
 | [Long-Horizon Analog Design Bench](../../resources/analog-rf/long-horizon-analog-design-bench.md) | 2026-09-27 | Analog and RF Design / 模拟与 RF 电路 |
 | [CovR](../../resources/verification-debugging/covr.md) | 2026-09-15 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [TraceDSE](../../resources/architecture-hls-codesign/tracedse.md) | 2026-09 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [PlaceReasoner-Beta](../../resources/physical-design/place-reasoner-beta.md) | 2026-09 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [HLS-Eval](../../resources/architecture-hls-codesign/hls-eval.md) | 2026-09 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [GRADE-RTL](../../resources/rtl-generation/grade-rtl.md) | 2026-09 | RTL Generation and Editing / RTL 生成与编辑 |
 | [NoTB](../../resources/verification-debugging/notb.md) | 2026-08 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Bronco DVBench announcement](../../resources/verification-debugging/dvbench-announcement.md) | 2026-07-28 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Razavi-Bench](../../resources/analog-rf/razavi-bench.md) | 2026-07-02 | Analog and RF Design / 模拟与 RF 电路 |
+| [ArchEval-Bench](../../resources/architecture-hls-codesign/archeval-bench.md) | 2026-07 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
+| [HierSVA](../../resources/verification-debugging/hiersva.md) | 2026-06-09 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [PDAgent-Bench](../../resources/physical-design/pdagent-bench.md) | 2026-06 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Agentic Architect](../../resources/architecture-hls-codesign/agentic-architect.md) | 2026-04-28 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [SynthAgentic-Eval](../../resources/rtl-generation/synthagentic-eval.md) | 2026 | RTL Generation and Editing / RTL 生成与编辑 |
 | [DPC4](../../resources/architecture-hls-codesign/dpc4.md) | 2026 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [TuRTLe](../../resources/rtl-generation/turtle.md) | 2025-03-20 | RTL Generation and Editing / RTL 生成与编辑 |
 | [LLMs for EDA: Future or Mirage?](../../resources/agent-infrastructure/llms-for-eda-survey.md) | 2025 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [CodeV / CodeV-R1](../../resources/rtl-generation/codev-series.md) | 2024-07 | RTL Generation and Editing / RTL 生成与编辑 |
 | [CircuitNet](../../resources/physical-design/circuitnet.md) | 2022-08-01 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [VeriBoard](../../resources/board-system-design/veriboard-agent.md) | Unknown / 待核实 | Board, Packaging and System Design / 板级、封装与系统设计 |
 | [SCORE](../../resources/rtl-generation/score.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTLLM](../../resources/rtl-generation/rtllm.md) | Unknown / 待核实 | RTL Generation and Editing / RTL 生成与编辑 |

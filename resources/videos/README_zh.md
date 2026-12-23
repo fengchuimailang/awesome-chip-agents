@@ -4,6 +4,13 @@
 
 [首页](../../README_zh.md) · [English](README.md)
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[ChipAgents analog design webinar](../../resources/analog-rf/chipagents-analog-webinar-2026.md)**<br>ChipAgents 与 EE Times 介绍 IC-star 在模拟设计、仿真、验证和行为模型生成中的工作流。 | [演讲 / 视频](../../resources/tags/video.md) · [模拟 / RF](../../resources/tags/analog-rf.md) · [仿真](../../resources/tags/simulation.md) · [验证](../../resources/tags/verification.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>演讲 / 视频 | [原始来源](https://chipagents.ai/events/analog-design-webinar-2026) | — | — | — |
+| **[Chip design and frontier models podcast](../../resources/agent-infrastructure/chip-design-frontier-models-podcast-2026.md)**<br>由 ChipAgents 赞助的 EE Times 播客，讨论芯片设计 Agent 所需的工程知识、客户工作流和物理反馈。 | [演讲 / 视频](../../resources/tags/video.md) · [综述 / 教程](../../resources/tags/overview.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>演讲 / 视频 | [原始来源](https://www.eetimes.com/podcasts/chip-design-needs-more-than-frontier-models/) | — | — | — |
+
 ## 2026-07
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |

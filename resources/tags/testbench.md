@@ -6,9 +6,15 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Graph-grounded Analog Testbench Agent](../../resources/analog-rf/graph-grounded-analog-testbench.md) | 2026-12-09 | Analog and RF Design / 模拟与 RF 电路 |
+| [self-checking_tb_gen](../../resources/verification-debugging/self-checking-tb-gen.md) | 2026-12-06 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [From FIPS to FPGA with LLM Agents](../../resources/verification-debugging/from-fips-to-fpga.md) | 2026-11-19 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [ChatFCM](../../resources/verification-debugging/chatfcm.md) | 2026-11 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [CovR](../../resources/verification-debugging/covr.md) | 2026-09-15 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [GTC San Jose · Chip-design agents](../../resources/rtl-generation/gtc-san-jose-2026.md) | 2026-03 | RTL Generation and Editing / RTL 生成与编辑 |
 | [GTC Taipei 2026 keynote](../../resources/rtl-generation/gtc-taipei-2026-keynote.md) | 2026 | RTL Generation and Editing / RTL 生成与编辑 |
 | [AutoBench](../../resources/verification-debugging/autobench.md) | 2024-07 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [UCAgent](../../resources/verification-debugging/ucagent.md) | Unknown / 待核实 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [MooresLabAI / MooreIP](../../resources/verification-debugging/mooreip.md) | Unknown / 待核实 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [ai-chip-design-platform](../../resources/verification-debugging/ai-chip-design-platform.md) | Unknown / 待核实 | Verification, Debugging and Specifications / 验证、调试与规格推断 |

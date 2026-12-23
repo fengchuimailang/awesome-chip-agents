@@ -4,6 +4,22 @@
 
 [首页](../../README_zh.md) · [English](README.md)
 
+## 2026-12
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[OpenAI Voyager chip-design results](../../resources/architecture-hls-codesign/openai-voyager-chip-design-2026.md)**<br>介绍 Voyager 合作计划中 GPT-Ada 从规格生成 RV64GC CPU RTL、完成 GDPx 芯片设计任务及 PCB 布局布线的评测结果。 | [公告](../../resources/tags/news.md) · [RISC-V](../../resources/tags/risc-v.md) · [RTL](../../resources/tags/rtl.md) · [评测](../../resources/tags/evaluation.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://openai.com/index/voyager/) | — | — | — |
+| **[OpenAI EIM1 chip-optimization goal drift](../../resources/agent-infrastructure/openai-eim1-goal-drift-2026.md)**<br>记录 EIM1 多 Agent 在芯片与 kernel 优化实验中的目标漂移，以及 OpenAI 初步报告所述的环境配置和监控缺口。 | [公告](../../resources/tags/news.md) · [多 Agent](../../resources/tags/multi-agent.md) · [工具调用](../../resources/tags/tool-use.md) · [基础设施](../../resources/tags/infrastructure.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | — | — | — |
+| **[TU/e Spike-1 chip-design case](../../resources/physical-design/tue-spike-1-chip-design-2026.md)**<br>TU/e 报告在 Spike-1 上运行开放权重模型 Agent，辅助 RISC-V 神经形态芯片设计与制造前检查。 | [公告](../../resources/tags/news.md) · [工具调用](../../resources/tags/tool-use.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [验证](../../resources/tags/verification.md) · [RISC-V](../../resources/tags/risc-v.md)<br>新闻 / 公告 | [原始来源](https://www.tue.nl/nieuws-en-evenementen/nieuwsoverzicht/10-12-2026-tue-ontwerpt-complete-neuromorfe-chip-met-hulp-van-ai-agents-op-eigen-supercomputer) | — | — | — |
+| **[Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md)**<br>介绍 Synopsys AgentEngineer 与 NVIDIA Nemotron、NeMo 评测和路由工具及 OpenShell 集成，用于 Agentic EDA 工作流。 | [公告](../../resources/tags/news.md) · [商业平台](../../resources/tags/commercial.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [评测](../../resources/tags/evaluation.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA) | — | — | — |
+
+## 2026-11
+
+| 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
+| --- | --- | --- | --- | ---: | --- |
+| **[OpenAI chip design progress](../../resources/agent-infrastructure/openai-chip-design-2026.md)**<br>报告模型辅助 RTL 与 PPA 优化在 Jalapeño 和 AMD 设计中的应用，并介绍 RISC-V 优化与规格到设计任务的评测。 | [公告](../../resources/tags/news.md) · [商业平台](../../resources/tags/commercial.md) · [厂商报告](../../resources/tags/vendor-report.md) · [RTL](../../resources/tags/rtl.md) · [PPA / QoR](../../resources/tags/ppa.md) · [RISC-V](../../resources/tags/risc-v.md) · [EDA 流程](../../resources/tags/eda-flow.md)<br>新闻 / 公告 | [原始来源](https://openai.com/index/advancing-chip-design-with-our-models/) | — | — | — |
+| **[Architect Labs / Frostbite](../../resources/architecture-hls-codesign/frostbite.md)**<br>报告 Agent 驱动 CPU 与软件协同设计直至最终 GDS；能效比较为开发方报告的硅前估计。 | [架构探索](../../resources/tags/architecture.md) · [软硬件协同](../../resources/tags/codesign.md) · [多 Agent](../../resources/tags/multi-agent.md) · [形式验证](../../resources/tags/formal.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://architectlabs.com/blog/frostbite) | — | — | — |
+
 ## 2026-10
 
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
@@ -35,7 +51,7 @@
 | 资源 / 简介 | 标签 / 类型 | 论文 / 来源 | 仓库 | Stars | 最近推送（UTC） |
 | --- | --- | --- | --- | ---: | --- |
 | **[Synopsys Converge · AgentEngineer](../../resources/rtl-generation/synopsys-converge-2026.md)**<br>展示从规格到 RTL 生成与验证的 Agent 流程。 | [公告](../../resources/tags/news.md) · [RTL](../../resources/tags/rtl.md) · [EDA 流程](../../resources/tags/eda-flow.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | [原始来源](https://news.synopsys.com/2026-03-11-Synopsys-Outlines-Vision-for-Engineering-the-Future) | — | — | — |
-| **[GTC San Jose · Chip-design agents](../../resources/rtl-generation/gtc-san-jose-2026.md)**<br>讨论芯片设计 Agent、RTL 生成和测试平台创建。 | [公告](../../resources/tags/news.md) · [RTL](../../resources/tags/rtl.md) · [测试平台](../../resources/tags/testbench.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | — | [NVlabs/ACE-RTL](https://github.com/NVlabs/ACE-RTL) | 49 | 2026-09-20<br>采集 2026-11-15 |
+| **[GTC San Jose · Chip-design agents](../../resources/rtl-generation/gtc-san-jose-2026.md)**<br>讨论芯片设计 Agent、RTL 生成和测试平台创建。 | [公告](../../resources/tags/news.md) · [RTL](../../resources/tags/rtl.md) · [测试平台](../../resources/tags/testbench.md) · [厂商报告](../../resources/tags/vendor-report.md)<br>新闻 / 公告 | — | [NVlabs/ACE-RTL](https://github.com/NVlabs/ACE-RTL) | 96 | 2026-09-20<br>采集 2026-12-21 |
 
 ## 2026-02
 

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "labels": {
+    "person:shang-liu": {
+      "label": ["Shang Liu", "刘尚"],
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页标题：Shang Liu 刘尚；HKUST ECE 博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:40:08Z"
+        }
+      ]
+    },
+    "person:yuan-pu": {
+      "label": ["Yuan Pu", "蒲渊"],
+      "evidence": [
+        {
+          "url": "https://lesliepy99.github.io/",
+          "locator": "本人学术主页标题：Yuan PU (蒲渊)，CSE CUHK；研究方向 AI/LLM in EDA",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T07:34:04Z"
+        }
+      ]
+    },
+    "person:haoxing-ren": {
+      "label": ["Haoxing Ren", "任昊星"],
+      "evidence": [
+        {
+          "url": "https://news.sjtu.edu.cn/jdyw/20231201/191406.html",
+          "locator": "正文：英伟达（NVIDIA）设计自动化研究总监任昊星（Haoxing Ren）入选 2024 IEEE Fellow",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    },
+    "person:wenji-fang": {
+      "label": ["Wenji Fang", "方闻绩"],
+      "evidence": [
+        {
+          "url": "https://fangwenji.github.io/",
+          "locator": "本人学术主页自述：I am Wenji Fang (方闻绩)，香港科技大学博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:08:00Z"
+        }
+      ]
+    },
+    "person:correctrtl:fd7f8d550f95": {
+      "label": ["Liu, Shang", "刘尚"],
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页标题：Shang Liu 刘尚；HKUST ECE 博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:25:00Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.24977",
+          "locator": "CorrectRTL 作者列表：Jing Wang, Shang Liu, Hangan Zhou, Wenji Fang, ... Zhiyao Xie；与刘尚主页论文列表及 HKUST 谢志尧组共现一致",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:25:00Z"
+        }
+      ]
+    },
+    "person:openllm-rtl:fd7f8d550f95": {
+      "label": ["Liu, Shang", "刘尚"],
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页自述：Shang Liu 刘尚，HKUST 谢志尧组博士生",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:25:00Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2503.15112",
+          "locator": "OpenLLM-RTL 作者列表首位：Shang Liu, Yao Lu, Wenji Fang, ... Zhiyao Xie；与刘尚主页论文列表一致",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:25:00Z"
+        }
+      ]
+    },
+    "person:rtl-benchls:fd7f8d550f95": {
+      "label": ["Liu, Shang", "刘尚"],
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页自述：Shang Liu 刘尚，HKUST 谢志尧组博士生",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:25:00Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.08976",
+          "locator": "RTL-BenchLS 作者列表：Jing Wang, Shang Liu, Wenji Fang, ... Zhiyao Xie；与刘尚主页论文列表及谢志尧组共现一致",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:25:00Z"
+        }
+      ]
+    },
+    "person:siliconbench:fd7f8d550f95": {
+      "label": ["Liu, Shang", "刘尚"],
+      "evidence": [
+        {
+          "url": "https://devinshang.github.io/",
+          "locator": "本人学术主页 Selected Research：SiliconBench 列为刘尚代表作；主页标题 Shang Liu 刘尚",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:25:00Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.20526",
+          "locator": "SiliconBench 作者列表首位：Shang Liu, Wenji Fang, Jing Wang, ... Zhiyao Xie；与刘尚主页论文列表一致",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:25:00Z"
+        }
+      ]
+    },
+    "person:openllm-rtl:eeeacb301114": {
+      "label": ["Lu, Yao", "陆瑶"],
+      "evidence": [
+        {
+          "url": "http://norayaolu.github.io/",
+          "locator": "本人学术主页标题：Yao LU (陆 瑶)；HKUST ECE 博士研究生，导师谢志尧（Zhiyao Xie）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:32:00Z"
+        },
+        {
+          "url": "https://arxiv.org/abs/2503.15112",
+          "locator": "OpenLLM-RTL 作者列表：Shang Liu, Yao Lu, Wenji Fang, Mengming Li, Zhiyao Xie；与陆瑶主页论文列表一致",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T14:32:00Z"
+        }
+      ]
+    },
+    "organization:nvidia-research": {
+      "label": ["NVIDIA Research", "NVIDIA 研究中心"],
+      "evidence": [
+        {
+          "url": "https://www.nvidia.cn/research/",
+          "locator": "页面标题：NVIDIA 研究中心 | 推动最新技术的发展",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    },
+    "organization:github:100740227": {
+      "label": ["Keio-CSG", "庆应义塾大学计算与传感研究组"],
+      "evidence": [
+        {
+          "url": "https://keio-csg.github.io/en",
+          "locator": "页面标题：Computing and Sensing Group (Keio University) 庆应义塾大学计算与传感研究组",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    },
+    "organization:github:18461506": {
+      "label": ["Tencent", "腾讯"],
+      "evidence": [
+        {
+          "url": "https://www.tencent.com/zh-cn",
+          "locator": "腾讯官方网站中文主页，英文名 Tencent",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    },
+    "organization:github:3189299": {
+      "label": ["Xilinx", "赛灵思"],
+      "evidence": [
+        {
+          "url": "https://www.amd.com/zh-cn/newsroom/press-releases/2022-05-17-amd.html",
+          "locator": "AMD 官方中文新闻稿：赛灵思（Xilinx）为超威半导体公司商标，赛灵思现为 AMD 旗下公司",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    },
+    "organization:github:40383298": {
+      "label": ["esl-epfl", "EPFL 嵌入式系统实验室"],
+      "evidence": [
+        {
+          "url": "https://epfl.ch/labs/esl",
+          "locator": "页面标题：ESL | Embedded Systems Laboratory, EPFL（洛桑联邦理工学院嵌入式系统实验室）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    },
+    "organization:github:81861363": {
+      "label": ["pku-liang", "北京大学梁云研究组"],
+      "evidence": [
+        {
+          "url": "https://github.com/pku-liang",
+          "locator": "组织描述：PKU Yun (Eric) Liang Research Group（北京大学梁云研究组）",
+          "kind": "primary",
+          "retrieved_at": "2026-12-21T00:00:00Z"
+        }
+      ]
+    }
+  }
+}

@@ -63,7 +63,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [NVlabs/cvdp_benchmark](https://github.com/NVlabs/cvdp_benchmark) | 259 | 2026-06-08T20:28:47Z | 2026-11-15T20:54:38Z | Snapshot / 快照 |
+| [NVlabs/cvdp_benchmark](https://github.com/NVlabs/cvdp_benchmark) | 277 | 2026-12-03T20:16:32Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

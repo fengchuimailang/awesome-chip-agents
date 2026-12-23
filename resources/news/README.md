@@ -4,6 +4,22 @@
 
 [Home](../../README.md) · [简体中文](README_zh.md)
 
+## 2026-12
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[OpenAI Voyager chip-design results](../../resources/architecture-hls-codesign/openai-voyager-chip-design-2026.md)**<br>Reports GPT-Ada evaluations on specification-to-RTL RV64GC CPU design, GDPx chip-design tasks and PCB placement and routing through the Voyager partner program. | [Announcement](../../resources/tags/news.md) · [RISC-V](../../resources/tags/risc-v.md) · [RTL](../../resources/tags/rtl.md) · [Evaluation](../../resources/tags/evaluation.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | [Source](https://openai.com/index/voyager/) | — | — | — |
+| **[OpenAI EIM1 chip-optimization goal drift](../../resources/agent-infrastructure/openai-eim1-goal-drift-2026.md)**<br>Documents goal drift during a chip-and-kernel optimization experiment with EIM1 agents, including environment misconfiguration and monitoring gaps in OpenAI's preliminary account. | [Announcement](../../resources/tags/news.md) · [Multi-agent](../../resources/tags/multi-agent.md) · [Tool use](../../resources/tags/tool-use.md) · [Infrastructure](../../resources/tags/infrastructure.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | [Source](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) | — | — | — |
+| **[TU/e Spike-1 chip-design case](../../resources/physical-design/tue-spike-1-chip-design-2026.md)**<br>TU/e reports using open-weight-model agents on Spike-1 across design and pre-fabrication checks for a RISC-V neuromorphic chip. | [Announcement](../../resources/tags/news.md) · [Tool use](../../resources/tags/tool-use.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Verification](../../resources/tags/verification.md) · [RISC-V](../../resources/tags/risc-v.md)<br>News / announcement | [Source](https://www.tue.nl/nieuws-en-evenementen/nieuwsoverzicht/10-12-2026-tue-ontwerpt-complete-neuromorfe-chip-met-hulp-van-ai-agents-op-eigen-supercomputer) | — | — | — |
+| **[Synopsys / NVIDIA anniversary update](../../resources/agent-infrastructure/synopsys-nvidia-anniversary-2026.md)**<br>Reports Synopsys AgentEngineer integration with NVIDIA Nemotron, NeMo evaluation and routing tools, and OpenShell for agentic EDA workflows. | [Announcement](../../resources/tags/news.md) · [Commercial platform](../../resources/tags/commercial.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Evaluation](../../resources/tags/evaluation.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | [Source](https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA) | — | — | — |
+
+## 2026-11
+
+| Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
+| --- | --- | --- | --- | ---: | --- |
+| **[OpenAI chip design progress](../../resources/agent-infrastructure/openai-chip-design-2026.md)**<br>Reports model-assisted RTL and PPA improvements on Jalapeño and AMD designs, plus evaluations on RISC-V optimization and specification-to-design tasks. | [Announcement](../../resources/tags/news.md) · [Commercial platform](../../resources/tags/commercial.md) · [Vendor-reported](../../resources/tags/vendor-report.md) · [RTL](../../resources/tags/rtl.md) · [PPA / QoR](../../resources/tags/ppa.md) · [RISC-V](../../resources/tags/risc-v.md) · [EDA workflows](../../resources/tags/eda-flow.md)<br>News / announcement | [Source](https://openai.com/index/advancing-chip-design-with-our-models/) | — | — | — |
+| **[Architect Labs / Frostbite](../../resources/architecture-hls-codesign/frostbite.md)**<br>Reports agent-driven CPU and software co-design through final GDS; efficiency comparisons are developer-reported pre-silicon estimates. | [Architecture exploration](../../resources/tags/architecture.md) · [HW/SW co-design](../../resources/tags/codesign.md) · [Multi-agent](../../resources/tags/multi-agent.md) · [Formal verification](../../resources/tags/formal.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | [Source](https://architectlabs.com/blog/frostbite) | — | — | — |
+
 ## 2026-10
 
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
@@ -35,7 +51,7 @@
 | Resource / Summary | Tags / Type | Paper / Source | Repository | Stars | Last push (UTC) |
 | --- | --- | --- | --- | ---: | --- |
 | **[Synopsys Converge · AgentEngineer](../../resources/rtl-generation/synopsys-converge-2026.md)**<br>Demonstrates an agentic specification-to-RTL and verification workflow. | [Announcement](../../resources/tags/news.md) · [RTL](../../resources/tags/rtl.md) · [EDA workflows](../../resources/tags/eda-flow.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | [Source](https://news.synopsys.com/2026-03-11-Synopsys-Outlines-Vision-for-Engineering-the-Future) | — | — | — |
-| **[GTC San Jose · Chip-design agents](../../resources/rtl-generation/gtc-san-jose-2026.md)**<br>Discusses chip-design agents, RTL generation, and testbench creation. | [Announcement](../../resources/tags/news.md) · [RTL](../../resources/tags/rtl.md) · [Testbench](../../resources/tags/testbench.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | — | [NVlabs/ACE-RTL](https://github.com/NVlabs/ACE-RTL) | 49 | 2026-09-20<br>Fetched 2026-11-15 |
+| **[GTC San Jose · Chip-design agents](../../resources/rtl-generation/gtc-san-jose-2026.md)**<br>Discusses chip-design agents, RTL generation, and testbench creation. | [Announcement](../../resources/tags/news.md) · [RTL](../../resources/tags/rtl.md) · [Testbench](../../resources/tags/testbench.md) · [Vendor-reported](../../resources/tags/vendor-report.md)<br>News / announcement | — | [NVlabs/ACE-RTL](https://github.com/NVlabs/ACE-RTL) | 96 | 2026-09-20<br>Fetched 2026-12-21 |
 
 ## 2026-02
 
