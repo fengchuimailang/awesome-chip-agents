@@ -8,7 +8,9 @@
 | --- | --- | --- |
 | [FormalPCell](../../resources/verification-debugging/formalpcell.md) | 2027 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [MiniMax / EDA partnerships](../../resources/agent-infrastructure/minimax-eda-partnerships-2026.md) | 2026-12-22 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
+| [Chip Design by Conversation](../../resources/physical-design/chip-design-by-conversation.md) | 2026-12-22 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [NetPilot](../../resources/verification-debugging/netpilot.md) | 2026-12-21 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [MetaEDA-Bench](../../resources/physical-design/metaeda-bench.md) | 2026-12-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [Agentic-EDA](../../resources/physical-design/agentic-eda.md) | 2026-12-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [OpenAI EIM1 chip-optimization goal drift](../../resources/agent-infrastructure/openai-eim1-goal-drift-2026.md) | 2026-12-20 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |

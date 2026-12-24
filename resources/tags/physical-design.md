@@ -7,6 +7,8 @@
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
 | [FormalPCell](../../resources/verification-debugging/formalpcell.md) | 2027 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [Chip Design by Conversation](../../resources/physical-design/chip-design-by-conversation.md) | 2026-12-22 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
+| [MetaEDA-Bench](../../resources/physical-design/metaeda-bench.md) | 2026-12-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [BeyondDRC](../../resources/analog-rf/beyonddrc.md) | 2026-12-21 | Analog and RF Design / 模拟与 RF 电路 |
 | [Agentic-EDA](../../resources/physical-design/agentic-eda.md) | 2026-12-21 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [AMS-LayoutBench](../../resources/analog-rf/ams-layoutbench.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |

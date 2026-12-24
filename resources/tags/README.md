@@ -6,7 +6,7 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 83 |
+| [RTL](rtl.md) | 84 |
 | [Code generation](generation.md) | 30 |
 | [Code editing](editing.md) | 6 |
 | [Verification](verification.md) | 50 |
@@ -16,10 +16,10 @@
 | [Testbench](testbench.md) | 12 |
 | [Waveforms](waveform.md) | 12 |
 | [Specifications](specification.md) | 11 |
-| [Physical design](physical-design.md) | 32 |
-| [PPA / QoR](ppa.md) | 30 |
+| [Physical design](physical-design.md) | 34 |
+| [PPA / QoR](ppa.md) | 31 |
 | [DRC](drc.md) | 12 |
-| [EDA workflows](eda-flow.md) | 51 |
+| [EDA workflows](eda-flow.md) | 53 |
 | [Analog / RF](analog-rf.md) | 29 |
 | [Circuit sizing](sizing.md) | 8 |
 | [Architecture exploration](architecture.md) | 17 |
@@ -29,12 +29,12 @@
 | [FPGA](fpga.md) | 10 |
 | [Repository-level tasks](repository-level.md) | 7 |
 | [Multi-agent](multi-agent.md) | 32 |
-| [Tool use](tool-use.md) | 87 |
+| [Tool use](tool-use.md) | 89 |
 | [Memory / experience](memory.md) | 7 |
 | [Infrastructure](infrastructure.md) | 48 |
-| [Benchmark](benchmark.md) | 48 |
+| [Benchmark](benchmark.md) | 49 |
 | [Dataset](dataset.md) | 13 |
-| [Evaluation](evaluation.md) | 66 |
+| [Evaluation](evaluation.md) | 67 |
 | [Commercial platform](commercial.md) | 30 |
 | [Overview / tutorial](overview.md) | 8 |
 | [Board / PCB](board.md) | 9 |

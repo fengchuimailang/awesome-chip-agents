@@ -6,7 +6,7 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 83 |
+| [RTL](rtl.md) | 84 |
 | [代码生成](generation.md) | 30 |
 | [代码编辑](editing.md) | 6 |
 | [验证](verification.md) | 50 |
@@ -16,10 +16,10 @@
 | [测试平台](testbench.md) | 12 |
 | [波形分析](waveform.md) | 12 |
 | [规格推断](specification.md) | 11 |
-| [物理设计](physical-design.md) | 32 |
-| [PPA / QoR](ppa.md) | 30 |
+| [物理设计](physical-design.md) | 34 |
+| [PPA / QoR](ppa.md) | 31 |
 | [DRC](drc.md) | 12 |
-| [EDA 流程](eda-flow.md) | 51 |
+| [EDA 流程](eda-flow.md) | 53 |
 | [模拟 / RF](analog-rf.md) | 29 |
 | [电路尺寸优化](sizing.md) | 8 |
 | [架构探索](architecture.md) | 17 |
@@ -29,12 +29,12 @@
 | [FPGA](fpga.md) | 10 |
 | [仓库级任务](repository-level.md) | 7 |
 | [多 Agent](multi-agent.md) | 32 |
-| [工具调用](tool-use.md) | 87 |
+| [工具调用](tool-use.md) | 89 |
 | [记忆与经验](memory.md) | 7 |
 | [基础设施](infrastructure.md) | 48 |
-| [基准](benchmark.md) | 48 |
+| [基准](benchmark.md) | 49 |
 | [数据集](dataset.md) | 13 |
-| [评测](evaluation.md) | 66 |
+| [评测](evaluation.md) | 67 |
 | [商业平台](commercial.md) | 30 |
 | [综述 / 教程](overview.md) | 8 |
 | [板级 / PCB](board.md) | 9 |
