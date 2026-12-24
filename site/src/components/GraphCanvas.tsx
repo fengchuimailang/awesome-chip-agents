@@ -7,6 +7,8 @@ import { label, text, type Locale } from '@/model';
 
 type Props = { view: GraphView; selected: string; locale: Locale; onSelect: (id: string) => void; frameKey: string; expanded: boolean; onFullscreen: () => void };
 
+const labelStyle = (zoom: number) => ({ labelFontSize: 12 / zoom, labelLineHeight: 16 / zoom, labelMaxWidth: 150 / zoom, labelBackgroundPadding: [2 / zoom, 4 / zoom] as [number, number] });
+
 export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expanded, onFullscreen }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const [graph, setGraph] = useState<Graph | null>(null);
@@ -15,6 +17,10 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
   const callback = useRef(onSelect);
   callback.current = onSelect;
   const queue = useRef(Promise.resolve());
+  const syncRef = useRef<() => void>(() => {});
+  const hovered = useRef('');
+  const zoom = useRef(1);
+  const lod = useRef<{ rank: Map<string, number>; adjacent: Set<string>; order: string[] }>({ rank: new Map(), adjacent: new Set(), order: [] });
   const positions = useRef(new Map<string, { x: number; y: number }>());
   const previousLayout = useRef(-1);
   const previousTopology = useRef('');
@@ -23,6 +29,7 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
 
   useEffect(() => {
     let cancelled = false;
+    let frame = 0;
     let instance: Graph | undefined;
     let observer: ResizeObserver | undefined;
     void import('@antv/g6').then(({ Graph }) => {
@@ -30,7 +37,7 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       instance = new Graph({
         container: container.current, width: container.current.clientWidth, height: container.current.clientHeight,
-        animation: false, padding: 40, zoomRange: [0.15, 4],
+        animation: false, padding: 60, zoomRange: [0.15, 4],
         layout: { type: 'd3-force', iterations: 180, alphaDecay: 0.07, link: { distance: 110, strength: 0.35 },
           manyBody: { strength: -200 }, collide: { radius: 36, strength: 0.8 }, animation: !reduceMotion },
         behaviors: ['drag-canvas', 'zoom-canvas', reduceMotion ? 'drag-element' : 'drag-element-force'],
@@ -39,6 +46,41 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
       instance.on('node:click', event => callback.current(String((event as IElementEvent).target.id)));
       instance.on('edge:click', event => callback.current(String((event as IElementEvent).target.id)));
       instance.on('canvas:click', () => callback.current(''));
+      const syncLabels = () => {
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+          frame = 0;
+          queue.current = queue.current.catch(() => {}).then(async () => {
+            if (instance!.destroyed) return;
+            zoom.current = instance!.getZoom();
+            const budget = zoom.current >= 2.5 ? Infinity : Math.max(10, Math.round(zoom.current * 60));
+            const patches: { id: string; style: { labelText: string } & ReturnType<typeof labelStyle> }[] = [];
+            const nodes = new Map(instance!.getNodeData().map(node => [node.id, node] as const));
+            const kept: { x: number; y: number; w: number; h: number }[] = [];
+            for (const id of lod.current.order) {
+              const node = nodes.get(id);
+              if (!node) continue;
+              const forced = hovered.current === id || lod.current.adjacent.has(id);
+              const text = String(node.data?.label ?? '');
+              let visible = forced || (lod.current.rank.get(id) ?? Infinity) < budget;
+              if (visible) {
+                const point = instance!.getClientByCanvas([Number(node.style?.x), Number(node.style?.y)]);
+                const width = Math.min(150, text.length * 6.5 + 8);
+                const box = { x: point[0] - width / 2, y: point[1] + 8, w: width, h: Math.max(1, Math.ceil(text.length * 6.5 / 150)) * 16 + 6 };
+                if (!forced && kept.some(k => box.x < k.x + k.w && k.x < box.x + box.w && box.y < k.y + k.h && k.y < box.y + box.h)) visible = false;
+                else kept.push(box);
+              }
+              const labelText = visible ? text : '';
+              if ((node.style?.labelText ?? '') !== labelText || node.style?.labelFontSize !== 12 / zoom.current) patches.push({ id, style: { labelText, ...labelStyle(zoom.current) } });
+            }
+            if (patches.length) { instance!.updateNodeData(patches); await instance!.draw(); }
+          }).catch(() => {});
+        });
+      };
+      syncRef.current = syncLabels;
+      instance.on('aftertransform', syncLabels);
+      instance.on('node:pointerenter', event => { hovered.current = String((event as IElementEvent).target.id); syncLabels(); });
+      instance.on('node:pointerleave', () => { hovered.current = ''; syncLabels(); });
       observer = new ResizeObserver(() => {
         if (instance && !instance.destroyed && container.current) {
           instance.resize(container.current.clientWidth, container.current.clientHeight);
@@ -48,7 +90,7 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
       observer.observe(container.current);
       setGraph(instance);
     }).catch(() => { if (!cancelled) setState('error'); });
-    return () => { cancelled = true; observer?.disconnect(); instance?.destroy(); };
+    return () => { cancelled = true; cancelAnimationFrame(frame); observer?.disconnect(); instance?.destroy(); };
   }, []);
 
   useEffect(() => {
@@ -64,6 +106,14 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
       for (const edge of view.edges) if (edge.id === selected || edge.source === selected || edge.target === selected) {
         adjacent.add(edge.id); adjacent.add(edge.source); adjacent.add(edge.target);
       }
+      const degree = new Map<string, number>();
+      for (const edge of view.edges) {
+        degree.set(edge.source, (degree.get(edge.source) || 0) + 1);
+        degree.set(edge.target, (degree.get(edge.target) || 0) + 1);
+      }
+      const rank = new Map([...view.nodes].sort((a, b) => (degree.get(b.id) || 0) - (degree.get(a.id) || 0) || a.id.localeCompare(b.id)).map((node, i) => [node.id, i] as const));
+      lod.current = { rank, adjacent, order: [...rank.keys()] };
+      const budget = zoom.current >= 2.5 ? Infinity : Math.max(10, Math.round(zoom.current * 60));
       const topology = JSON.stringify([view.nodes.map(node => node.id).sort(), view.edges.map(edge => [edge.id, edge.source, edge.target]).sort()]);
       const force = previousLayout.current !== revision || previousTopology.current !== topology;
       const data: GraphData = {
@@ -77,15 +127,16 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
             const radius = near ? 80 : 15 * Math.sqrt(i + 1);
             position = { x: (near?.x ?? centerX) + radius * Math.cos(i * 2.4), y: (near?.y ?? centerY) + radius * Math.sin(i * 2.4) };
           }
-          return { id: node.id, data: { kind: node.kind }, style: {
+          const labelText = label(node.label, locale);
+          return { id: node.id, data: { kind: node.kind, label: labelText }, style: {
             ...position, size: node.kind === 'resource' ? 24 : 18,
             fill: entityColors[node.kind], stroke: entityColors[node.kind],
             lineWidth: view.status[node.id] === 'added' ? 5 : selected === node.id ? 4 : 1,
             lineDash: view.status[node.id] === 'context' ? [3, 2] : undefined,
             halo: selected === node.id, haloStroke: entityColors[node.kind], haloLineWidth: 8,
             opacity: selected && !adjacent.has(node.id) ? 0.25 : 1,
-            labelText: label(node.label, locale), labelPlacement: 'bottom', labelFontSize: 12,
-            labelFill: '#19352d', labelMaxWidth: 140, labelWordWrap: true, labelMaxLines: 2,
+            labelText: adjacent.has(node.id) || (rank.get(node.id) ?? Infinity) < budget ? labelText : '', labelPlacement: 'bottom', ...labelStyle(zoom.current),
+            labelFill: '#19352d', labelWordWrap: true, labelMaxLines: 2,
             labelBackground: true, labelBackgroundFill: '#ffffff', labelBackgroundOpacity: 0.85,
           } };
         }),
@@ -111,7 +162,7 @@ export function GraphCanvas({ view, selected, locale, onSelect, frameKey, expand
         await graph.fitView({}, false);
         previousFrame.current = frameKey;
       }
-      if (!cancelled && !graph.destroyed) setState('ready');
+      if (!cancelled && !graph.destroyed) { setState('ready'); syncRef.current(); }
     }).catch(() => { if (!cancelled && !graph.destroyed) setState('error'); });
     return () => { cancelled = true; };
   }, [graph, view, selected, locale, revision, frameKey]);

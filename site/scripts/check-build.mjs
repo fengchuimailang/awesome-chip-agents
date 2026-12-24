@@ -1,13 +1,13 @@
 import assert from 'node:assert/strict';
 import { readFile, access } from 'node:fs/promises';
 import { join } from 'node:path';
-import { profileScales, resourceProfile } from '../src/lib/resource-profile.ts';
+import { cardProfile, profileScales } from '../src/lib/resource-profile.ts';
 
 const data = JSON.parse(await readFile('src/generated/catalog.json', 'utf8'));
 const base = process.env.SITE_BASE || '/';
 const socialImage = 'social-preview.png';
 const scales = profileScales(data.resources);
-const profiles = data.resources.filter(resource => resourceProfile(resource, scales));
+const profiles = data.resources.filter(resource => cardProfile(resource, scales));
 await access(join('dist', socialImage));
 let count = 0;
 for (const locale of ['en', 'zh']) {

@@ -6,7 +6,7 @@ import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyTitle } from '
 import { Separator } from '@/components/ui/separator';
 import { GitHubIcon } from '@/components/GitHubIcon';
 import { ChipIllustration } from '@/components/ChipIllustration';
-import { External, ResourceCard, ResourceTags, resourceProfileScales } from '@/components/resource';
+import { External, ReadingPathBadge, ResourceCard, ResourceTags, resourceProfileScales } from '@/components/resource';
 import { Listing } from '@/components/Listing';
 import { OrganizationsPage } from '@/components/OrganizationsPage';
 import { PeoplePage } from '@/components/PeoplePage';
@@ -38,7 +38,7 @@ function DownloadMetrics({ resource, locale }: { resource: Resource; locale: Loc
         {source.asset_pattern && <small>{l('Asset pattern: ', '附件匹配：')}{source.asset_pattern}</small>}
         {s.asset_count !== undefined && <small>{s.asset_count} {l('matching assets across ', '个匹配附件，来自 ')}{s.release_count} {l('releases', '个版本')}</small>}
         {s.url && <External href={s.url} locale={locale} resource={resource.id} kind="metric_source">{l('Data source', '数据来源')}</External>}
-        <small>{l('Fetched (UTC): ', '采集时间（UTC）：')}{s.fetched_at || '—'}{s.fetch_error ? l(' · Refresh failed; previous snapshot retained', ' · 刷新失败，保留已有快照') : ''}</small>
+        <small>{l('Fetched (UTC): ', '采集时间（UTC）：')}{s.fetched_at ? <time dateTime={s.fetched_at} title={s.fetched_at}>{s.fetched_at.slice(0, 10)}</time> : '—'}{s.fetch_error ? l(' · Refresh failed; previous snapshot retained', ' · 刷新失败，保留已有快照') : ''}</small>
       </div>)}
     <p className="fine-print">{l('Package or file downloads are not unique people or MCP installations. Website clicks are measured separately.', '包或文件的下载量不等于独立用户或 MCP 安装次数。本站链接点击另行统计。')}</p>
   </Panel>;
@@ -55,7 +55,7 @@ function PaperMetrics({ resource, locale }: { resource: Resource; locale: Locale
       {p.doi && <small>DOI: <External href={'https://doi.org/' + p.doi} locale={locale} resource={resource.id} kind="paper">{p.doi}</External></small>}
       {p.citation_count === undefined && <p>{p.status === 'not-found' ? l('No exact DOI match in OpenAlex at collection time.', '采集时 OpenAlex 未收录该 DOI。') : !p.doi ? l('No supported DOI or arXiv identifier recorded.', '暂未记录支持采集的 DOI 或 arXiv 编号。') : l('No successful citation snapshot yet.', '暂未获得有效的引用快照。')}</p>}
       {p.indexed_in && <small>{l('Indexed in: ', '收录来源：')}{p.indexed_in}</small>}
-      <small>{l('Fetched (UTC): ', '采集时间（UTC）：')}{p.fetched_at || '—'}</small>
+      <small>{l('Fetched (UTC): ', '采集时间（UTC）：')}{p.fetched_at ? <time dateTime={p.fetched_at} title={p.fetched_at}>{p.fetched_at.slice(0, 10)}</time> : '—'}</small>
       {p.fetch_error && <small>{l('Refresh failed; previous snapshot retained.', '刷新失败，保留已有快照。')}</small>}
     </div>
     <p className="fine-print">{l('Exact DOI match, including preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.', '按 DOI 精确匹配，包含预印本。引用量受收录范围和发表时间影响，不代表质量评分或已通过同行评审。')}</p>
@@ -78,15 +78,18 @@ function Detail({ page }: { page: Page }) {
     'year-only': l('Publication year only; month not verified.', '仅记录发表年份，月份待核实。'),
     unknown: l('Publication date not recorded.', '尚未记录发布日期。'),
   };
+  const summary = label(r.summary, locale);
+  const showLead = !label(r.description, locale).includes(summary);
   return <>
     <DetailBack locale={locale} /><nav className="breadcrumb" aria-label={l('Breadcrumb', '当前位置')}><a href={route({ locale, kind: 'catalog' })}>{l('Resources', '资源库')}</a><span>/</span><a href={route({ locale, kind: 'direction', id: r.direction })}>{label(catalog.taxonomy.directions[r.direction], locale)}</a></nav>
     <div className="detail-heading"><p className="eyebrow">{r.types.map(type => label(catalog.taxonomy.types[type], locale)).join(' / ')}</p><h1>{r.name}</h1>
-      {r.title !== r.name && <p className="original-title">{r.title}</p>}<p className="lead">{label(r.summary, locale)}</p>
+      {r.title !== r.name && <p className="original-title">{r.title}</p>}{showLead && <p className="lead">{summary}</p>}
+      <ReadingPathBadge resource={r} locale={locale} />
       <ResourceTags tags={r.tags} locale={locale} /><DetailActions resource={r} locale={locale} />
       <a className="graph-detail-link" href={route({ locale, kind: 'graph' }) + '?selected=' + encodeURIComponent('resource:' + r.id) + '&direction=' + r.direction}><NetworkIcon aria-hidden="true" />{l('Explore in the progress graph', '在进展图谱中探索')} →</a>
     </div>
     <Separator />
-    <div className="detail-layout"><article className="prose">
+    <div className="detail-layout detail-layout-stacked"><article className="prose">
       <Suspense fallback={<p>{label(r.summary, locale)}</p>}><MarkdownContent link={(href, children) => {
         const url = markdownHref(href);
         return /^https?:/.test(url) ? <External href={url} locale={locale} resource={r.id} kind="description">{children}</External> : <a href={url}>{children}</a>;
@@ -97,17 +100,17 @@ function Detail({ page }: { page: Page }) {
         <p className="fine-print">{l('Published: ', '发布：')}{r.date || l('Unknown', '日期待核实')}<br />{notes[r.date_basis]}</p>
       </Panel>
       <PaperMetrics resource={r} locale={locale} />
-      <Panel title={l('Repository activity', '仓库动态')}>
-        {r.repositories.length ? r.repositories.map(repo => <div className="repo-stat" key={repo.name}>
+      {!!r.repositories.length && <Panel title={l('Repository activity', '仓库动态')}>
+        {r.repositories.map(repo => <div className="repo-stat" key={repo.name}>
           <External href={'https://github.com/' + repo.name} locale={locale} resource={r.id} kind="repository">{repo.name}</External>
           <strong className="star-count"><StarIcon aria-hidden="true" /><span className="sr-only">GitHub Stars: </span>{repo.stars === undefined ? l('Unavailable', '暂无数据') : repo.stars.toLocaleString(locale)}</strong>
-          <small>{l('Last push (UTC): ', '最近推送（UTC）：')}{repo.pushed_at || '—'}</small>
-          <small>{l('Fetched (UTC): ', '采集（UTC）：')}{repo.fetched_at || '—'}</small>
+          <small>{l('Last push (UTC): ', '最近推送（UTC）：')}{repo.pushed_at ? <time dateTime={repo.pushed_at} title={repo.pushed_at}>{repo.pushed_at.slice(0, 10)}</time> : '—'}</small>
+          <small>{l('Fetched (UTC): ', '采集（UTC）：')}{repo.fetched_at ? <time dateTime={repo.fetched_at} title={repo.fetched_at}>{repo.fetched_at.slice(0, 10)}</time> : '—'}</small>
           {repo.fetch_error && <small className="status">{l('Refresh failed; previous snapshot retained', '刷新失败，保留已有快照')}</small>}
           {repo.archived && <small>{l('Archived', '已归档')}</small>}
-        </div>) : <p>{l('No related public repository recorded.', '暂未记录相关公开仓库。')}</p>}
-      </Panel>
-      <DownloadMetrics resource={r} locale={locale} />
+        </div>)}
+      </Panel>}
+      {!!r.downloads.length && <DownloadMetrics resource={r} locale={locale} />}
       {catalog.repository && <Panel title={l('Help improve this entry', '一起完善这条资源')}>
         <External href={repoLink('/edit/HEAD/' + r.path)} locale={locale} resource={r.id} kind="edit">{l('Edit on GitHub', '在 GitHub 上编辑')}</External>
         <External href={repoLink('/issues/new?template=resource-suggestion.yml&title=' + encodeURIComponent('Resource correction: ' + r.name))} locale={locale} resource={r.id} kind="contribute">{l('Report a correction', '反馈错误或补充')}</External>
@@ -184,7 +187,7 @@ function Metrics({ locale }: { locale: Locale }) {
         <li>{l('GitHub Stars reflects repository attention; citations reflect accumulated references in OpenAlex. Tools show repository signals, papers show citation signals, and entries with both show both.', 'GitHub Stars 反映仓库关注度，论文引用反映 OpenAlex 收录的引用积累。工具显示仓库指标，论文显示引用指标，两者都有时同时展示。')}</li>
         <li>{l('Each bar uses its own fixed reference across the whole catalog. Large counts are compressed so smaller projects stay visible. Filtering, sorting and pagination do not change the scale. A full bar is the current catalog maximum, not a perfect score.', '两种横条分别使用全站固定参照，并压缩大数值差距，让小项目也能被看见。筛选、排序和翻页不会改变尺度；满条代表当前收录资源中的最大值。')}</li>
         <li>{l('Current references: ', '当前参照：')}GitHub Stars {resourceProfileScales.stars.toLocaleString(locale)} · {l('Citations ', '论文引用 ')}{resourceProfileScales.citations.toLocaleString(locale)}{l('. Stars use the first linked repository, as does sorting.', '。Stars 与排序一致，使用首个展示仓库的数据。')}</li>
-        <li>{l('Zero is a measured count with an empty solid track. A dashed track marked “Unavailable” means no count was collected. Failed refreshes retain and label saved values; snapshot dates use UTC.', '数字 0 和空实线条代表实际计数为零；虚线条与“暂无数据”代表尚无计数。刷新失败会标注保留的旧值，快照日期使用 UTC。')}</li>
+        <li>{l('Zero is a measured count with an empty solid track. Detail pages mark uncollected counts with a dashed track and “Unavailable”; catalog cards omit uncollected axes and hide the panel when nothing is recorded. Failed refreshes retain and label saved values; snapshot dates use UTC.', '数字 0 和空实线条代表实际计数为零；详情页用虚线条与“暂无数据”标注尚未采集的计数，目录卡片省略未采集的指标，完全没有记录时不显示速览面板。刷新失败会标注保留的旧值，快照日期使用 UTC。')}</li>
         <li>{l('A code link records availability of a repository link; it does not confirm reproducibility. Last push is the repository push date in the saved snapshot. Paper age, field size and index coverage affect counts: compare similar resources and read the work before judging it.', '“有代码链接”只说明已记录仓库链接；最近推送是快照记录的仓库推送日期。发表时间、领域规模和收录覆盖都会影响计数，建议结合相近资源与原文判断。')}</li>
       </ul>
     </CardContent></Card>

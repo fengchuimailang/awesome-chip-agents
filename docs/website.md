@@ -4,7 +4,7 @@
 
 ### Shared content
 
-The bilingual [progress graph](knowledge-graph.md) adds G6 force-directed exploration, publication-time filters and evidence inspection. It is exported from the same catalog, plus cached primary-source author/owner metadata and reviewed semantic enrichment. No database or server is required.
+The bilingual [progress graph](knowledge-graph.md) adds G6 force-directed exploration, publication-time filters and evidence inspection. Canvas labels follow a zoom budget: the overview labels only the most-connected entities, zooming in reveals more, and hover or selection always labels the focused node and its neighbors. It is exported from the same catalog, plus cached primary-source author/owner metadata and reviewed semantic enrichment. No database or server is required.
 
 Edit `resources/` metadata and English/Chinese descriptions, plus the fixed vocabulary in `data/taxonomy.json`. Run `python3 scripts/catalog.py` to update Markdown. Website builds call `scripts/export_site.py`, reuse the same catalog validation, and export descriptions, links, relationships, and metric snapshots to ignored `site/src/generated/catalog.json`. Generated JSON, HTML, and dependencies are not committed.
 
@@ -18,9 +18,9 @@ The interactive catalog shows 24 entries per page, with card and compact list vi
 
 The home page starts newcomers on a five-step route from `data/reading-paths.json`, also rendered in both README files. Each step explains its purpose and reading focus. The catalog supports `sort=citations` (OpenAlex), `sort=stars` (the first repository shown), and `evidence=code` or `evidence=citations`. Missing counts sort after measured zeros. Citation cards and details show the source and collection date; failed refreshes retain and label previous values. See the [citation and reading-path policy](../CONTRIBUTING.md#paper-citations-and-reading-paths--论文引用与阅读路线).
 
-Resource profiles show compact Stars and citation bars only for applicable links, alongside recorded code-link availability and the repository’s last push or archive status. Raw counts, source links, UTC collection dates, and refresh failures remain visible. Each axis uses `log(1 + count) / log(1 + max(1, catalog maximum))`; references come from the full catalog and never change with filters or pagination. Stars use the first displayed repository, matching sorting. Zero has an empty solid track; unavailable counts have a dashed track and explicit label. These are discovery signals, not quality scores. Reading-path entries link back to their numbered step. The metrics page explains interpretation and current references.
+Resource profiles show compact Stars and citation bars only for applicable links, alongside recorded code-link availability and the repository’s last push or archive status. Raw counts, source links, UTC collection dates, and refresh failures remain visible. Each axis uses `log(1 + count) / log(1 + max(1, catalog maximum))`; references come from the full catalog and never change with filters or pagination. Stars use the first displayed repository, matching sorting. Zero has an empty solid track; unavailable counts have a dashed track and explicit label on detail pages, while catalog cards omit uncollected axes and hide the panel when no count, code link, or refresh failure is recorded. These are discovery signals, not quality scores. Reading-path entries link back to their numbered step. The metrics page explains interpretation and current references.
 
-Detail links carry a validated local `from` route to return to the same results. Optional tab-scoped session storage restores the scroll position; browsing works when storage is unavailable. Copy-link actions share the clean resource URL, excluding return context, and show a selectable URL if clipboard access fails. The first-contribution shortcut opens GitHub issues labeled `good first issue`.
+Resource details lead with the description and place evidence panels in a two-column grid below it; repository and download panels appear only when recorded, and a lead summary already contained verbatim in the description is omitted. Collection timestamps display as UTC dates, with the full instant in the element's `dateTime` and title. Detail links carry a validated local `from` route to return to the same results. Optional tab-scoped session storage restores the scroll position; browsing works when storage is unavailable. Copy-link actions share the clean resource URL, excluding return context, and show a selectable URL if clipboard access fails. The first-contribution shortcut opens GitHub issues labeled `good first issue`.
 
 See [frontend commands](../site/README.md) and the [website design system](design-system.md) for shared shadcn components, typography, and responsive layout rules. Resource editing remains standard-library-only Python; frontend development additionally requires Node.js 24.
 
@@ -76,7 +76,7 @@ References: [Vite prerendering](https://vite.dev/guide/ssr.html#pre-rendering-ss
 
 ### 内容同步
 
-双语[进展图谱](knowledge-graph.md)支持 G6 力导向浏览、发布时间筛选及关联依据查看。数据来自同一目录、已缓存的原始作者／owner 元数据和经过审阅的语义补充，无需数据库或常驻服务。
+双语[进展图谱](knowledge-graph.md)支持 G6 力导向浏览、发布时间筛选及关联依据查看。画布标签按缩放预算显示：总览只标注连接最多的实体，放大后逐步显示更多，悬停或选中时始终标注焦点节点及其相邻节点。数据来自同一目录、已缓存的原始作者／owner 元数据和经过审阅的语义补充，无需数据库或常驻服务。
 
 日常编辑 `resources/` 的 metadata、中英文介绍及 `data/taxonomy.json` 固定词表。运行 `python3 scripts/catalog.py` 更新 Markdown。网站构建调用 `scripts/export_site.py`，复用同一份目录校验，导出正文、链接、关联资源和指标快照到不提交的 `site/src/generated/catalog.json`。生成的 JSON、HTML 和依赖不提交仓库。
 
@@ -90,9 +90,9 @@ References: [Vite prerendering](https://vite.dev/guide/ssr.html#pre-rendering-ss
 
 首页用 `data/reading-paths.json` 的五步路线引导新用户，并同步到中英文 README；每步说明阅读目的与重点。资源库支持按引用数（`sort=citations`，OpenAlex）或首个展示仓库的 Stars（`sort=stars`）排序，以及有代码链接（`evidence=code`）或有引用数据（`evidence=citations`）筛选。缺失计数排在实际零值之后。引用卡片与详情显示来源和采集日期，刷新失败保留并标注旧值。详见[引用与阅读路线规则](../CONTRIBUTING.md#paper-citations-and-reading-paths--论文引用与阅读路线)。
 
-资源速览按适用链接展示 Stars 与引用数短横条，以及已记录的代码链接、仓库最近推送或归档状态。保留原始计数、来源链接、UTC 采集日期和刷新失败提示。每个指标使用 `log(1 + count) / log(1 + max(1, 全站最大值))`，参照全站完整目录，不随筛选或翻页改变；Stars 与排序一致，使用首个展示仓库。实际零值使用空实线条，缺失数据使用虚线条与明确文字。指标用于辅助发现，不构成质量评分。阅读路线中的资源提供对应步骤入口；统计说明页解释含义与当前参照。
+资源速览按适用链接展示 Stars 与引用数短横条，以及已记录的代码链接、仓库最近推送或归档状态。保留原始计数、来源链接、UTC 采集日期和刷新失败提示。每个指标使用 `log(1 + count) / log(1 + max(1, 全站最大值))`，参照全站完整目录，不随筛选或翻页改变；Stars 与排序一致，使用首个展示仓库。实际零值使用空实线条；详情页的缺失数据使用虚线条与明确文字，目录卡片省略未采集的指标，没有任何计数、代码链接或刷新失败记录时不显示速览面板。指标用于辅助发现，不构成质量评分。阅读路线中的资源提供对应步骤入口；统计说明页解释含义与当前参照。
 
-详情链接通过经过校验的站内 `from` 路径返回原结果；可选的标签页会话存储用于恢复滚动位置，存储不可用时仍可浏览。复制链接使用不含返回上下文的资源地址，剪贴板访问失败时显示可选中复制的地址。首次贡献入口打开 GitHub 中标记为 `good first issue` 的任务。
+资源详情先展示正文，证据面板在其下方以两列网格排布；仓库与下载面板仅在已有记录时显示，导语与正文逐字重复时不再重复展示。采集时间以 UTC 日期显示，完整时刻保留在元素的 `dateTime` 与 title 中。详情链接通过经过校验的站内 `from` 路径返回原结果；可选的标签页会话存储用于恢复滚动位置，存储不可用时仍可浏览。复制链接使用不含返回上下文的资源地址，剪贴板访问失败时显示可选中复制的地址。首次贡献入口打开 GitHub 中标记为 `good first issue` 的任务。
 
 命令见[网站说明](../site/README.md)，shadcn 公共组件、字号和响应式规则见[网站设计规范](design-system.md)。普通资源编辑仍只依赖 Python 标准库；前端开发另外需要 Node.js 24。
 

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
-import { metricWidth, profileScales, resourceProfile } from '../src/lib/resource-profile.ts';
+import { cardProfile, metricWidth, profileScales, resourceProfile } from '../src/lib/resource-profile.ts';
 
 const { resources } = JSON.parse(await readFile(new URL('../src/generated/catalog.json', import.meta.url), 'utf8'));
 const fixture = changes => ({ ...resources[0], links: [], repositories: [], paper: { doi: null }, ...changes });
@@ -51,10 +51,33 @@ test('profiles select applicable evidence and retain failed snapshots without cl
   assert.deepEqual(otherHost.metrics, []);
 });
 
+test('card profiles omit uncollected axes and hide panels without recorded evidence', () => {
+  const scales = { stars: 100, citations: 10 };
+  assert.equal(cardProfile(fixture({}), scales), null);
+  assert.equal(cardProfile(fixture({ links: [paper] }), scales), null);
+  const failed = cardProfile(fixture({ links: [paper], paper: { fetch_error: 'offline' } }), scales);
+  assert.deepEqual(failed.metrics.map(m => m.kind), ['citations']);
+  assert.equal(failed.metrics[0].value, undefined);
+  const codeOnly = cardProfile(fixture({ links: [code], repositories: [{ pushed_at: '2026-01-02T03:04:05Z' }] }), scales);
+  assert.deepEqual(codeOnly.metrics, []);
+  assert.equal(codeOnly.code, true);
+  assert.equal(codeOnly.pushedAt, '2026-01-02T03:04:05Z');
+  const measured = cardProfile(fixture({ links: [code, paper], repositories: [{ stars: 0 }], paper: { citation_count: 7 } }), scales);
+  assert.deepEqual(measured.metrics.map(m => m.value), [0, 7]);
+  const partial = cardProfile(fixture({ links: [code, paper], repositories: [{ stars: 3 }] }), scales);
+  assert.deepEqual(partial.metrics.map(m => m.kind), ['stars']);
+});
+
 test('real catalog profiles provide finite widths and retain recorded counts and provenance', () => {
   const scales = profileScales(resources);
   for (const resource of resources) {
     const profile = resourceProfile(resource, scales);
+    const card = cardProfile(resource, scales);
+    if (card) {
+      assert.ok(profile, resource.id);
+      assert.ok(card.metrics.length || card.code, resource.id);
+      for (const metric of card.metrics) assert.ok(metric.value !== undefined || metric.refreshFailed, resource.id);
+    }
     if (!profile) continue;
     for (const metric of profile.metrics) {
       const snapshot = metric.kind === 'stars' ? resource.repositories[0] : resource.paper;

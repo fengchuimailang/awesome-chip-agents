@@ -45,3 +45,14 @@ export function resourceProfile(resource: Resource, scales: ProfileScales) {
   }
   return { metrics, code: !!code, pushedAt: repository?.pushed_at, archived: !!repository?.archived };
 }
+
+export type ResourceProfileData = NonNullable<ReturnType<typeof resourceProfile>>;
+
+// Cards omit uncollected axes; detail pages keep the explicit unavailable labels.
+export function cardProfile(resource: Resource, scales: ProfileScales): ResourceProfileData | null {
+  const profile = resourceProfile(resource, scales);
+  if (!profile) return null;
+  const metrics = profile.metrics.filter(metric => metric.value !== undefined || metric.refreshFailed);
+  if (!metrics.length && !profile.code) return null;
+  return { ...profile, metrics };
+}

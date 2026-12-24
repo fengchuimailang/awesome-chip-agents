@@ -304,6 +304,10 @@
 .prose td, .prose th { border: 1px solid var(--border); padding: 0.75rem; }
 .prose img { max-width: 100%; height: auto; }
 .detail-sidebar { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.detail-layout-stacked { display: block; }
+.detail-layout-stacked .prose { max-width: 55rem; }
+.detail-layout-stacked .detail-sidebar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 2.5rem; align-items: start; }
+.detail-heading .reading-badge { display: inline-flex; margin-bottom: 1rem; }
 .detail-panel { overflow-wrap: anywhere; box-shadow: var(--surface-shadow), 0 0 0 1px var(--border); }
 .detail-panel p:not(.fine-print) { color: var(--muted-foreground); font-size: var(--text-sm); }
 .detail-panel a { color: var(--primary); font-size: var(--text-sm); line-height: 1.75; }
@@ -410,6 +414,7 @@
   .page-shell > section:not(.hero) { margin-bottom: 3.5rem; }
   .catalog-section, .metrics-page { padding-top: 2rem; }
   .detail-layout { grid-template-columns: 1fr; gap: 2rem; padding-top: 2rem; }
+  .detail-layout-stacked .detail-sidebar { grid-template-columns: 1fr; margin-top: 2rem; }
   .detail-heading { padding-block: 1.5rem 2rem; }
 }
 @media (max-width: 380px) {
