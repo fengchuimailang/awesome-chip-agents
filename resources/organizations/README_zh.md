@@ -24,7 +24,8 @@
 | [hsc-research](hsc-research.md) | GitHub 组织账号 | 1 |
 | [huawei-csl](huawei-csl.md) | GitHub 组织账号 | 5 |
 | [庆应义塾大学计算与传感研究组](keio-csg.md) | GitHub 组织账号 | 1 |
-| [lamda-bbo](lamda-bbo.md) | GitHub 组织账号 | 1 |
+| [lamda-bbo](lamda-bbo.md) | GitHub 组织账号 | 2 |
+| [MiniMax-AI](minimax-ai.md) | GitHub 组织账号 | 1 |
 | [Neosyn-Logic](neosyn-logic.md) | GitHub 组织账号 | 1 |
 | [NoetixAI](noetixai.md) | GitHub 组织账号 | 1 |
 | [NVIDIA 研究中心](nvlabs.md) | 研究实验室 | 6 |

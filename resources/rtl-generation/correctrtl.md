@@ -55,10 +55,10 @@
 
 ## Paper citations / 论文引用
 
-- **OpenAlex：** [1 citations / 次引用](https://openalex.org/W7223014252)
+- **OpenAlex：** [3 citations / 次引用](https://openalex.org/W7223014252)
 - **DOI：** [10.48550/arxiv.2610.24977](https://doi.org/10.48550/arxiv.2610.24977)
-- **Fetched (UTC) / 采集时间：** 2026-11-24T02:53:34Z
-- **Indexed in / 收录来源：** arXiv (Cornell University)
+- **Fetched (UTC) / 采集时间：** 2026-12-27T20:30:04Z
+- **Indexed in / 收录来源：** arXiv
 
 Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
 
@@ -68,7 +68,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [hkust-zhiyao/CorrectRTL](https://github.com/hkust-zhiyao/CorrectRTL) | 6 | 2026-10-20T01:33:57Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
+| [hkust-zhiyao/CorrectRTL](https://github.com/hkust-zhiyao/CorrectRTL) | 7 | 2026-10-20T01:33:57Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

@@ -64,7 +64,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [cascode-ai/analog-canvas](https://github.com/cascode-ai/analog-canvas) | 239 | 2026-12-21T03:16:18Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
+| [cascode-ai/analog-canvas](https://github.com/cascode-ai/analog-canvas) | 254 | 2026-12-24T16:13:11Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 
@@ -74,7 +74,7 @@ Stars 与推送时间来自 GitHub API 快照；推送可能涉及任一分支�
 
 | Source / 来源 | Downloads / 下载量 | Scope / 范围 | Fetched (UTC) / 采集 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [github-releases: cascode-ai/analog-canvas](https://github.com/cascode-ai/analog-canvas/releases) | 12,778 | Available assets / 当前可用附件; tag prefix: mcp- | 2026-12-20T19:52:33Z | Snapshot / 快照 |
+| [github-releases: cascode-ai/analog-canvas](https://github.com/cascode-ai/analog-canvas/releases) | 14,193 | Available assets / 当前可用附件; tag prefix: mcp- | 2026-12-27T20:29:00Z | Snapshot / 快照 |
 
 Package and release-asset download counts use different scopes; they are not unique users, verified MCP installations, or website link clicks.
 

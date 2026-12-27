@@ -47,9 +47,9 @@
 
 ## Paper citations / 论文引用
 
-- **OpenAlex：** [29 citations / 次引用](https://openalex.org/W4410443382)
+- **OpenAlex：** [35 citations / 次引用](https://openalex.org/W4410443382)
 - **DOI：** [10.1145/3736167](https://doi.org/10.1145/3736167)
-- **Fetched (UTC) / 采集时间：** 2026-11-24T02:53:34Z
+- **Fetched (UTC) / 采集时间：** 2026-12-27T20:30:04Z
 - **Indexed in / 收录来源：** ACM Transactions on Design Automation of Electronic Systems
 
 Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.

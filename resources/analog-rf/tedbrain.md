@@ -42,7 +42,7 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [ted-team/openpdk](https://github.com/ted-team/openpdk) | 9 | 2026-12-19T00:32:44Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
+| [ted-team/openpdk](https://github.com/ted-team/openpdk) | 13 | 2026-12-25T08:02:57Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

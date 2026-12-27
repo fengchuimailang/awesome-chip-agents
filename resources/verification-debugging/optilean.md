@@ -54,7 +54,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [huawei-csl/optilean](https://github.com/huawei-csl/optilean) | 15 | 2026-12-19T21:30:25Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
+| [huawei-csl/optilean](https://github.com/huawei-csl/optilean) | 15 | 2026-12-26T23:26:02Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

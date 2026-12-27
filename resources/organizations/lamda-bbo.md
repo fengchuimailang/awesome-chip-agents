@@ -12,6 +12,7 @@
 | Repository / 仓库 | Resources / 资源 |
 | --- | --- |
 | [lamda-bbo/agentic-bbo](https://github.com/lamda-bbo/agentic-bbo) | [AgenticBBO-Bench](../architecture-hls-codesign/agentic-bbo-bench.md) |
+| [lamda-bbo/Agentic-EDA](https://github.com/lamda-bbo/Agentic-EDA) | [Agentic-EDA](../physical-design/agentic-eda.md) |
 
 ## Paper-scoped affiliations / 论文署名机构
 
@@ -20,6 +21,7 @@ No reviewed affiliation recorded. / 暂未记录经过审阅的署名机构关�
 ## Evidence / 来源依据
 
 - [https://api.github.com/repos/lamda-bbo/agentic-bbo](https://api.github.com/repos/lamda-bbo/agentic-bbo) — owner.id / owner.login / owner.type (primary · 2026-11-29T22:39:54Z)
+- [https://api.github.com/repos/lamda-bbo/Agentic-EDA](https://api.github.com/repos/lamda-bbo/Agentic-EDA) — owner.id / owner.login / owner.type (primary · 2026-12-27T20:30:39Z)
 
 Cards aggregate recorded graph evidence; they are not a complete directory of an organization's work.
 

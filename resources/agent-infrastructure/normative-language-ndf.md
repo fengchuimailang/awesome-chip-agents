@@ -42,8 +42,8 @@
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [hengliao1972/normative_language](https://github.com/hengliao1972/normative_language) | — | — | — | Unavailable / 暂不可用 |
-| [huawei-csl/verilax](https://github.com/huawei-csl/verilax) | 2 | 2026-12-18T05:05:39Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
+| [hengliao1972/normative_language](https://github.com/hengliao1972/normative_language) | 32 | 2026-07-28T07:13:10Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
+| [huawei-csl/verilax](https://github.com/huawei-csl/verilax) | 3 | 2026-12-21T13:53:25Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

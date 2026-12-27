@@ -49,10 +49,10 @@
 
 ## Paper citations / 论文引用
 
-- **OpenAlex：** [3 citations / 次引用](https://openalex.org/W7221785929)
+- **OpenAlex：** [8 citations / 次引用](https://openalex.org/W7221785929)
 - **DOI：** [10.48550/arxiv.2610.17184](https://doi.org/10.48550/arxiv.2610.17184)
-- **Fetched (UTC) / 采集时间：** 2026-11-24T02:53:34Z
-- **Indexed in / 收录来源：** arXiv (Cornell University)
+- **Fetched (UTC) / 采集时间：** 2026-12-27T20:30:04Z
+- **Indexed in / 收录来源：** arXiv
 
 Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
 

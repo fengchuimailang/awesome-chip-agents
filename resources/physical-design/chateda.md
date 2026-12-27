@@ -53,9 +53,9 @@
 
 ## Paper citations / 论文引用
 
-- **OpenAlex：** [335 citations / 次引用](https://openalex.org/W4393305455)
+- **OpenAlex：** [384 citations / 次引用](https://openalex.org/W4393305455)
 - **DOI：** [10.1109/tcad.2024.3383347](https://doi.org/10.1109/tcad.2024.3383347)
-- **Fetched (UTC) / 采集时间：** 2026-11-24T02:53:34Z
+- **Fetched (UTC) / 采集时间：** 2026-12-27T20:30:04Z
 - **Indexed in / 收录来源：** IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
 
 Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
@@ -66,7 +66,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [wuhy68/ChatEDA](https://github.com/wuhy68/ChatEDA) | 66 | 2025-05-21T03:15:48Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
+| [wuhy68/ChatEDA](https://github.com/wuhy68/ChatEDA) | 67 | 2025-05-21T03:15:48Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

@@ -49,7 +49,7 @@
 
 - **OpenAlex：** Exact DOI not indexed / 未收录该 DOI
 - **DOI：** [10.48550/arxiv.2607.20638](https://doi.org/10.48550/arxiv.2607.20638)
-- **Fetched (UTC) / 采集时间：** 2026-11-24T02:53:34Z
+- **Fetched (UTC) / 采集时间：** 2026-12-27T20:30:04Z
 
 Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
 

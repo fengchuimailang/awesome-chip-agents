@@ -6,7 +6,7 @@
 - **Card type / 卡片类型：** Paper signature (unverified identity) / 论文署名（未核实身份）
 - **Paper scope / 论文范围：** [VerilogCoder](../rtl-generation/verilogcoder.md)
 - **Author position / 作者位次：** 3 / 3
-- **Recorded (UTC) / 采集时间：** 2026-11-26T09:22:14Z
+- **Recorded (UTC) / 采集时间：** 2026-12-27T20:30:35Z
 
 ## Authored resources / 署名资源
 
@@ -26,7 +26,7 @@ Affiliations are scoped to the named paper's author block; they do not establish
 
 ## Evidence / 来源依据
 
-- [https://arxiv.org/abs/2408.08927](https://arxiv.org/abs/2408.08927) — citation_author (first three names in source order) (primary · 2026-11-26T09:22:14Z)
+- [https://arxiv.org/abs/2408.08927](https://arxiv.org/abs/2408.08927) — citation_author (first three names in source order) (primary · 2026-12-27T20:30:35Z)
 
 Identity mappings are reviewed against primary evidence; same-name authors stay separate until verified. This card is not a complete bibliography.
 

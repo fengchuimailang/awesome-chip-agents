@@ -5,7 +5,7 @@
 
 - **Kind / 类型：** GitHub organization / GitHub 组织账号
 - **GitHub：** [stable-lab](https://github.com/stable-lab)
-- **Recorded (UTC) / 采集时间：** 2026-11-26T09:22:20Z
+- **Recorded (UTC) / 采集时间：** 2026-12-27T20:30:43Z
 
 ## Repositories and resources / 仓库与资源
 
@@ -19,7 +19,7 @@ No reviewed affiliation recorded. / 暂未记录经过审阅的署名机构关�
 
 ## Evidence / 来源依据
 
-- [https://api.github.com/repos/stable-lab/MAGE](https://api.github.com/repos/stable-lab/MAGE) — owner.id / owner.login / owner.type (primary · 2026-11-26T09:22:20Z)
+- [https://api.github.com/repos/stable-lab/MAGE](https://api.github.com/repos/stable-lab/MAGE) — owner.id / owner.login / owner.type (primary · 2026-12-27T20:30:43Z)
 
 Cards aggregate recorded graph evidence; they are not a complete directory of an organization's work.
 

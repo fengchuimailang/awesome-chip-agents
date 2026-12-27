@@ -36,11 +36,22 @@
 - **Source / 原始来源：** [Official benchmark, results and layout explorer](https://metaeda-bench.com/)
 - **Repository / 仓库：** [Benchmark tasks, evaluator and scoring tools](https://github.com/hahnyuan/MetaEDA-Bench)
 
+## Paper citations / 论文引用
+
+- **OpenAlex：** [0 citations / 次引用](https://openalex.org/W7253974594)
+- **DOI：** [10.48550/arxiv.2612.35130](https://doi.org/10.48550/arxiv.2612.35130)
+- **Fetched (UTC) / 采集时间：** 2026-12-27T20:30:04Z
+- **Indexed in / 收录来源：** arXiv
+
+Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
+
+按 DOI 精确匹配 OpenAlex，包含 arXiv 预印本。引用量受收录范围和发表时间影响，不代表质量评分或已通过同行评审。
+
 ## Repository activity / 仓库动态
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [hahnyuan/MetaEDA-Bench](https://github.com/hahnyuan/MetaEDA-Bench) | — | — | — | Unavailable / 暂不可用 |
+| [hahnyuan/MetaEDA-Bench](https://github.com/hahnyuan/MetaEDA-Bench) | 14 | 2026-12-23T12:35:16Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 

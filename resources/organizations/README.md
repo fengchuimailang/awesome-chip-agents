@@ -24,7 +24,8 @@ Organizations are verified GitHub organization accounts and reviewed institution
 | [hsc-research](hsc-research.md) | GitHub organization | 1 |
 | [huawei-csl](huawei-csl.md) | GitHub organization | 5 |
 | [Keio-CSG](keio-csg.md) | GitHub organization | 1 |
-| [lamda-bbo](lamda-bbo.md) | GitHub organization | 1 |
+| [lamda-bbo](lamda-bbo.md) | GitHub organization | 2 |
+| [MiniMax-AI](minimax-ai.md) | GitHub organization | 1 |
 | [Neosyn-Logic](neosyn-logic.md) | GitHub organization | 1 |
 | [NoetixAI](noetixai.md) | GitHub organization | 1 |
 | [NVIDIA Research](nvlabs.md) | Research lab | 6 |

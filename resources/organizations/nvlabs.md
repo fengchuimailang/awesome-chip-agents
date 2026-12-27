@@ -30,8 +30,8 @@ Affiliations are scoped to the named paper's author block; they do not establish
 ## Evidence / 来源依据
 
 - [https://arxiv.org/html/2408.08927v2#p1.1](https://arxiv.org/html/2408.08927v2#p1.1) — Paper v2 author block and NVIDIA Research affiliation; revision dated 2025-03-05 (primary · 2026-11-26T09:22:52Z)
-- [https://api.github.com/repos/NVlabs/RTLFixer](https://api.github.com/repos/NVlabs/RTLFixer) — owner.id / owner.login / owner.type (primary · 2026-11-26T09:22:17Z)
-- [https://api.github.com/repos/NVlabs/VerilogCoder](https://api.github.com/repos/NVlabs/VerilogCoder) — owner.id / owner.login / owner.type (primary · 2026-11-26T09:22:19Z)
+- [https://api.github.com/repos/NVlabs/RTLFixer](https://api.github.com/repos/NVlabs/RTLFixer) — owner.id / owner.login / owner.type (primary · 2026-12-27T20:30:40Z)
+- [https://api.github.com/repos/NVlabs/VerilogCoder](https://api.github.com/repos/NVlabs/VerilogCoder) — owner.id / owner.login / owner.type (primary · 2026-12-27T20:30:40Z)
 - [https://api.github.com/repos/NVlabs/ACE-RTL](https://api.github.com/repos/NVlabs/ACE-RTL) — owner.id / owner.login / owner.type (primary · 2026-11-29T22:39:56Z)
 - [https://api.github.com/repos/NVlabs/cvdp_benchmark](https://api.github.com/repos/NVlabs/cvdp_benchmark) — owner.id / owner.login / owner.type (primary · 2026-11-29T22:39:56Z)
 - [https://api.github.com/repos/NVlabs/verilog-eval](https://api.github.com/repos/NVlabs/verilog-eval) — owner.id / owner.login / owner.type (primary · 2026-11-29T22:39:57Z)

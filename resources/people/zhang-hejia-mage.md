@@ -6,7 +6,7 @@
 - **Card type / 卡片类型：** Paper signature (unverified identity) / 论文署名（未核实身份）
 - **Paper scope / 论文范围：** [MAGE](../rtl-generation/mage.md)
 - **Author position / 作者位次：** 2 / 5
-- **Recorded (UTC) / 采集时间：** 2026-11-26T09:22:08Z
+- **Recorded (UTC) / 采集时间：** 2026-12-27T20:30:20Z
 
 ## Authored resources / 署名资源
 
@@ -22,7 +22,7 @@ No reviewed affiliation recorded. / 暂未记录经过审阅的署名机构关�
 
 ## Evidence / 来源依据
 
-- [https://arxiv.org/abs/2412.07822](https://arxiv.org/abs/2412.07822) — citation_author (first three names in source order) (primary · 2026-11-26T09:22:08Z)
+- [https://arxiv.org/abs/2412.07822](https://arxiv.org/abs/2412.07822) — citation_author (first three names in source order) (primary · 2026-12-27T20:30:20Z)
 
 Identity mappings are reviewed against primary evidence; same-name authors stay separate until verified. This card is not a complete bibliography.
 

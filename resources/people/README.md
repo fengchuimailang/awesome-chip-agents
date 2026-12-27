@@ -55,6 +55,7 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Chang, Kaiyan](chang-kaiyan-hwre-bench.md) | 1 | — |
 | [Chen, Guanyuan](chen-guanyuan-veripower.md) | 1 | — |
 | [Chen, Ming](chen-ming-agentic-bbo-bench.md) | 1 | — |
+| [Chen, Ming](chen-ming-agentic-eda.md) | 1 | — |
 | [Chen, Siyang](chen-siyang-slayout.md) | 1 | — |
 | [Chen, Zhenghao](chen-zhenghao-chatfcm.md) | 1 | — |
 | [Chen, Zhengrui](chen-zhengrui-fluxeda.md) | 1 | — |
@@ -69,6 +70,7 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Ding, Yi](ding-yi-formulaic.md) | 1 | — |
 | [Ding, Zijian](ding-zijian-afra.md) | 1 | — |
 | [Ding, Zijian](ding-zijian-ahrr.md) | 1 | — |
+| [Dong, Shaohua](dong-shaohua-chip-design-by-conversation.md) | 1 | — |
 | [Drechsler, Rolf](drechsler-rolf-autobench.md) | 1 | — |
 | [Emani, Murali](emani-murali-archagent.md) | 1 | — |
 | [Ernst, Jan Ole](ernst-jan-ole-drambench.md) | 1 | — |
@@ -76,6 +78,7 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Farazi, Musa Tur](farazi-musa-tur-kolpona.md) | 1 | — |
 | [Feng, Kejian](feng-kejian-veribugbench.md) | 1 | — |
 | [Feng, Yunfei](feng-yunfei-rfchipagent.md) | 1 | — |
+| [Gao, Chengrui](gao-chengrui-agentic-eda.md) | 1 | — |
 | [Gao, Zhengqi](gao-zhengqi-slic.md) | 1 | — |
 | [Garcia-Gasulla, Dario](garcia-gasulla-dario-turtle.md) | 1 | — |
 | [Ghose, Amur](ghose-amur-orfs-agent.md) | 1 | — |
@@ -108,6 +111,7 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Jana, Sayanti](jana-sayanti-neva.md) | 1 | — |
 | [Javidnia, Neusha](javidnia-neusha-rtldetective.md) | 1 | — |
 | [Jiang, Tianqi](jiang-tianqi-veri-sure.md) | 1 | — |
+| [Jie, Lu](jie-lu-beyonddrc.md) | 1 | — |
 | [Jin, Yier](jin-yier-veripower.md) | 1 | — |
 | [Kahng, Andrew B.](kahng-andrew-b-orfs-agent.md) | 1 | — |
 | [Karpati, Thomas](karpati-thomas-back-to-the-future.md) | 1 | — |
@@ -129,6 +133,8 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Li, Chengran](li-chengran-aichipbench.md) | 1 | — |
 | [Li, Chongxiao](li-chongxiao-theoremv.md) | 1 | — |
 | [Li, Nanbing](li-nanbing-gradus.md) | 1 | — |
+| [Li, Xintian](li-xintian-beyonddrc.md) | 1 | — |
+| [Li, Yinshuai](li-yinshuai-triptych.md) | 1 | — |
 | [Li, Yu](li-yu-fluxeda.md) | 1 | — |
 | [Li, Yundeng](li-yundeng-analogtriage.md) | 1 | — |
 | [Liang, Tristan](liang-tristan-tacs-rf.md) | 1 | — |
@@ -169,12 +175,14 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Peng, Qian](peng-qian-secrtl-bench.md) | 1 | — |
 | [Pinckney, Nathaniel](pinckney-nathaniel-horizon.md) | 1 | — |
 | [Qin, Jiayin](qin-jiayin-lace.md) | 1 | — |
+| [Qiu, Liangwei](qiu-liangwei-triptych.md) | 1 | — |
 | [Qiu, Ruidi](qiu-ruidi-autobench.md) | 1 | — |
 | [Qiu, Weibo](qiu-weibo-hwe-bench-schematic.md) | 1 | — |
 | [Quadri, Filippo](quadri-filippo-aion.md) | 1 | — |
 | [R., Shivaranjani G.](r-shivaranjani-g-grade-rtl.md) | 1 | — |
 | [Rangarajan, Raj](rangarajan-raj-rfchipagent.md) | 1 | — |
 | [Reda, Sherief](reda-sherief-covr.md) | 1 | — |
+| [Ren, Yi](ren-yi-metaeda-bench.md) | 1 | — |
 | [Ren, Yuhao](ren-yuhao-goalevolve.md) | 1 | — |
 | [Rupawalla, Daniel](rupawalla-daniel-deeppcb.md) | 1 | — |
 | [Saberi, Dmitri Michelangelo](saberi-dmitri-michelangelo-drambench.md) | 1 | — |
@@ -193,6 +201,7 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Sun, Yizhou](sun-yizhou-ahrr.md) | 1 | — |
 | [Susan, Hepziba](susan-hepziba-grade-rtl.md) | 1 | — |
 | [Tan, Rong-Xi](tan-rong-xi-agentic-bbo-bench.md) | 1 | — |
+| [Tan, Rong-Xi](tan-rong-xi-agentic-eda.md) | 1 | — |
 | [Tan, Yan](tan-yan-layered-formal-guidance.md) | 1 | — |
 | [Tang, Jinwei](tang-jinwei-posteda-bench.md) | 1 | — |
 | [Thakur, Shailja](thakur-shailja-autochip.md) | 1 | — |
@@ -219,7 +228,9 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Wang, Pengkun](wang-pengkun-chipomni.md) | 1 | — |
 | [Wang, Yiting](wang-yiting-mcp4eda.md) | 1 | — |
 | [Wang, Yonghao](wang-yonghao-meta-rtl.md) | 1 | — |
+| [Wang, Yonghao](wang-yonghao-netpilot.md) | 1 | — |
 | [Wang, Yujing](wang-yujing-rtluminate.md) | 1 | — |
+| [Wang, Yutao](wang-yutao-netpilot.md) | 1 | — |
 | [Wang, Zhiyuan](wang-zhiyuan-amschem.md) | 1 | — |
 | [Wei, Yangbo](wei-yangbo-trace-analog-sizing.md) | 1 | — |
 | [Wu, Jiajun](wu-jiajun-veriscope.md) | 1 | — |
@@ -229,12 +240,14 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Xiao, Zhihan](xiao-zhihan-fpga-gen.md) | 1 | — |
 | [Xie, Peichen](xie-peichen-leanhardware.md) | 1 | — |
 | [Xiong, Xinzhuang](xiong-xinzhuang-meta-rtl.md) | 1 | — |
+| [Xu, Jinyan](xu-jinyan-triptych.md) | 1 | — |
 | [Xu, Kangwei](xu-kangwei-correcthdl.md) | 1 | — |
 | [Xu, Nuo](xu-nuo-posteda-bench.md) | 1 | — |
 | [Xu, Vincent](xu-vincent-ams-layoutbench.md) | 1 | — |
 | [Xu, Wendong](xu-wendong-chiprogrambench.md) | 1 | — |
 | [Xu, Yan](xu-yan-slic.md) | 1 | — |
 | [Xu, Yansong](xu-yansong-gradus.md) | 1 | — |
+| [Xue, Chenhao](xue-chenhao-metaeda-bench.md) | 1 | — |
 | [Xue, Ke](xue-ke-agentic-bbo-bench.md) | 1 | — |
 | [Yan, Zhiyuan](yan-zhiyuan-assertllm-agent.md) | 1 | — |
 | [Yang, Je](yang-je-back-to-the-future.md) | 1 | — |
@@ -251,6 +264,7 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Youngman, Matthew](youngman-matthew-latch.md) | 1 | — |
 | [Yu, Cunxi](yu-cunxi-horizon.md) | 1 | — |
 | [Yu, Zhongkai](yu-zhongkai-chipbench.md) | 1 | — |
+| [Yuan, Zhihang](yuan-zhihang-metaeda-bench.md) | 1 | — |
 | [Yuxin, Zhao](yuxin-zhao-verima.md) | 1 | — |
 | [Zhang, Fuqi](zhang-fuqi-lace.md) | 1 | — |
 | [Zhang, Hejia](zhang-hejia-mage.md) | 1 | — |
@@ -260,6 +274,7 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Zhang, Wei](zhang-wei-veriscope.md) | 1 | — |
 | [Zhang, Yunfan](zhang-yunfan-trace-analog-sizing.md) | 1 | — |
 | [Zhang, Zhiqin](zhang-zhiqin-analogtriage.md) | 1 | — |
+| [Zhang, Zhishuai](zhang-zhishuai-beyonddrc.md) | 1 | — |
 | [Zhao, Xinlin](zhao-xinlin-veribugbench.md) | 1 | — |
 | [Zhao, Yujie](zhao-yujie-mage.md) | 1 | — |
 | [Zhao, Yuqin](zhao-yuqin-latch.md) | 1 | — |
@@ -274,6 +289,7 @@ Paper-scoped author signatures, one per paper. These are the romanized names as 
 | [Zhou, Peilong](zhou-peilong-hwre-bench.md) | 1 | — |
 | [Zhou, Taiyu](zhou-taiyu-veri-sure.md) | 1 | — |
 | [Zhou, Yanze](zhou-yanze-trace-analog-sizing.md) | 1 | — |
+| [Zhou, Zebang](zhou-zebang-netpilot.md) | 1 | — |
 | [Zhu, Jiang](zhu-jiang-hiersva.md) | 1 | — |
 | [Zhu, Yaoyu](zhu-yaoyu-codev-series.md) | 1 | — |
 | [Zimmer, Michael](zimmer-michael-spec2rtl-agent.md) | 1 | — |

@@ -54,10 +54,10 @@
 
 ## Paper citations / 论文引用
 
-- **OpenAlex：** [252 citations / 次引用](https://openalex.org/W4388555899)
+- **OpenAlex：** [279 citations / 次引用](https://openalex.org/W4388555899)
 - **DOI：** [10.48550/arxiv.2311.04887](https://doi.org/10.48550/arxiv.2311.04887)
-- **Fetched (UTC) / 采集时间：** 2026-11-24T02:53:34Z
-- **Indexed in / 收录来源：** arXiv (Cornell University)
+- **Fetched (UTC) / 采集时间：** 2026-12-27T20:30:04Z
+- **Indexed in / 收录来源：** arXiv
 
 Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverage and paper age; they are not quality scores or evidence of peer review.
 
@@ -67,7 +67,7 @@ Exact DOI match in OpenAlex, including arXiv preprints. Counts depend on coverag
 
 | Repository / 仓库 | Stars | Last push (UTC) / 最近推送 | Fetched (UTC) / 采集时间 | Status / 状态 |
 | --- | ---: | --- | --- | --- |
-| [shailja-thakur/AutoChip](https://github.com/shailja-thakur/AutoChip) | 64 | 2025-03-10T22:21:29Z | 2026-12-21T04:29:38Z | Snapshot / 快照 |
+| [shailja-thakur/AutoChip](https://github.com/shailja-thakur/AutoChip) | 66 | 2025-03-10T22:21:29Z | 2026-12-27T20:28:48Z | Snapshot / 快照 |
 
 Stars and push times are GitHub API snapshots. A push may update any branch and does not establish a functional release or research quality.
 
