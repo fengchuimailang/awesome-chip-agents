@@ -6,12 +6,12 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 84 |
-| [代码生成](generation.md) | 30 |
+| [RTL](rtl.md) | 85 |
+| [代码生成](generation.md) | 31 |
 | [代码编辑](editing.md) | 6 |
-| [验证](verification.md) | 50 |
-| [调试](debugging.md) | 23 |
-| [形式验证](formal.md) | 26 |
+| [验证](verification.md) | 51 |
+| [调试](debugging.md) | 24 |
+| [形式验证](formal.md) | 27 |
 | [仿真](simulation.md) | 33 |
 | [测试平台](testbench.md) | 12 |
 | [波形分析](waveform.md) | 12 |

@@ -6,12 +6,12 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 84 |
-| [Code generation](generation.md) | 30 |
+| [RTL](rtl.md) | 85 |
+| [Code generation](generation.md) | 31 |
 | [Code editing](editing.md) | 6 |
-| [Verification](verification.md) | 50 |
-| [Debugging](debugging.md) | 23 |
-| [Formal verification](formal.md) | 26 |
+| [Verification](verification.md) | 51 |
+| [Debugging](debugging.md) | 24 |
+| [Formal verification](formal.md) | 27 |
 | [Simulation](simulation.md) | 33 |
 | [Testbench](testbench.md) | 12 |
 | [Waveforms](waveform.md) | 12 |
