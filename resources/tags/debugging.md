@@ -6,6 +6,8 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [rtl-debug-agent](../../resources/verification-debugging/rtl-debug-agent.md) | 2026-12-28 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [RTLSleuth](../../resources/verification-debugging/rtlsleuth.md) | 2026-12-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [DeRTL](../../resources/rtl-generation/dert-rtl.md) | 2026-12 | RTL Generation and Editing / RTL 生成与编辑 |
 | [RTLuminate](../../resources/rtl-generation/rtluminate.md) | 2026-11-30 | RTL Generation and Editing / RTL 生成与编辑 |

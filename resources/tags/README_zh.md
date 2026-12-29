@@ -6,15 +6,15 @@
 
 | 标签 | 资源数 |
 | --- | ---: |
-| [RTL](rtl.md) | 85 |
+| [RTL](rtl.md) | 87 |
 | [代码生成](generation.md) | 31 |
 | [代码编辑](editing.md) | 6 |
 | [验证](verification.md) | 51 |
-| [调试](debugging.md) | 24 |
+| [调试](debugging.md) | 26 |
 | [形式验证](formal.md) | 27 |
-| [仿真](simulation.md) | 33 |
+| [仿真](simulation.md) | 35 |
 | [测试平台](testbench.md) | 12 |
-| [波形分析](waveform.md) | 12 |
+| [波形分析](waveform.md) | 14 |
 | [规格推断](specification.md) | 11 |
 | [物理设计](physical-design.md) | 34 |
 | [PPA / QoR](ppa.md) | 31 |
@@ -29,7 +29,7 @@
 | [FPGA](fpga.md) | 10 |
 | [仓库级任务](repository-level.md) | 7 |
 | [多 Agent](multi-agent.md) | 32 |
-| [工具调用](tool-use.md) | 89 |
+| [工具调用](tool-use.md) | 91 |
 | [记忆与经验](memory.md) | 7 |
 | [基础设施](infrastructure.md) | 48 |
 | [基准](benchmark.md) | 49 |

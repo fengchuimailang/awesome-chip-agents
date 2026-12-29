@@ -6,15 +6,15 @@
 
 | Tag | Resources |
 | --- | ---: |
-| [RTL](rtl.md) | 85 |
+| [RTL](rtl.md) | 87 |
 | [Code generation](generation.md) | 31 |
 | [Code editing](editing.md) | 6 |
 | [Verification](verification.md) | 51 |
-| [Debugging](debugging.md) | 24 |
+| [Debugging](debugging.md) | 26 |
 | [Formal verification](formal.md) | 27 |
-| [Simulation](simulation.md) | 33 |
+| [Simulation](simulation.md) | 35 |
 | [Testbench](testbench.md) | 12 |
-| [Waveforms](waveform.md) | 12 |
+| [Waveforms](waveform.md) | 14 |
 | [Specifications](specification.md) | 11 |
 | [Physical design](physical-design.md) | 34 |
 | [PPA / QoR](ppa.md) | 31 |
@@ -29,7 +29,7 @@
 | [FPGA](fpga.md) | 10 |
 | [Repository-level tasks](repository-level.md) | 7 |
 | [Multi-agent](multi-agent.md) | 32 |
-| [Tool use](tool-use.md) | 89 |
+| [Tool use](tool-use.md) | 91 |
 | [Memory / experience](memory.md) | 7 |
 | [Infrastructure](infrastructure.md) | 48 |
 | [Benchmark](benchmark.md) | 49 |

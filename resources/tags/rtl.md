@@ -6,6 +6,8 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [rtl-debug-agent](../../resources/verification-debugging/rtl-debug-agent.md) | 2026-12-28 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [RTLSleuth](../../resources/verification-debugging/rtlsleuth.md) | 2026-12-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [Chip Design by Conversation](../../resources/physical-design/chip-design-by-conversation.md) | 2026-12-22 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [OpenAI Voyager chip-design results](../../resources/architecture-hls-codesign/openai-voyager-chip-design-2026.md) | 2026-12-21 | Architecture, HLS and Hardware/Software Co-design / 架构探索、HLS 与软硬件协同设计 |
 | [Triptych](../../resources/verification-debugging/triptych.md) | 2026-12-16 | Verification, Debugging and Specifications / 验证、调试与规格推断 |

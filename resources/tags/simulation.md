@@ -6,6 +6,8 @@
 
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
+| [rtl-debug-agent](../../resources/verification-debugging/rtl-debug-agent.md) | 2026-12-28 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [RTLSleuth](../../resources/verification-debugging/rtlsleuth.md) | 2026-12-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [TRACE](../../resources/analog-rf/trace-analog-sizing.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
 | [AnalogTriage](../../resources/analog-rf/analogtriage.md) | 2026-12-15 | Analog and RF Design / 模拟与 RF 电路 |
 | [Graph-grounded Analog Testbench Agent](../../resources/analog-rf/graph-grounded-analog-testbench.md) | 2026-12-09 | Analog and RF Design / 模拟与 RF 电路 |

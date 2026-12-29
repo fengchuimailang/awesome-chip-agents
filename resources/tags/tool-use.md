@@ -7,6 +7,8 @@
 | Resource / 资源 | Date / 日期 | Direction / 方向 |
 | --- | --- | --- |
 | [FormalPCell](../../resources/verification-debugging/formalpcell.md) | 2027 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [rtl-debug-agent](../../resources/verification-debugging/rtl-debug-agent.md) | 2026-12-28 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
+| [RTLSleuth](../../resources/verification-debugging/rtlsleuth.md) | 2026-12-27 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
 | [MiniMax / EDA partnerships](../../resources/agent-infrastructure/minimax-eda-partnerships-2026.md) | 2026-12-22 | Agent Infrastructure and Overviews / Agent 基础设施与综述 |
 | [Chip Design by Conversation](../../resources/physical-design/chip-design-by-conversation.md) | 2026-12-22 | Physical Design and EDA Flows / 物理设计与 EDA 流程 |
 | [NetPilot](../../resources/verification-debugging/netpilot.md) | 2026-12-21 | Verification, Debugging and Specifications / 验证、调试与规格推断 |
